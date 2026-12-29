@@ -10,7 +10,7 @@
     <header class="bg-[#172638] text-white border-b border-slate-800">
         <div class="max-w-4xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
             <div class="flex items-center gap-3">
-                <div class="flex h-9 w-9 items-center justify-center rounded-lg bg-[#135B91] font-bold">DC</div>
+                <img src="{{ asset('images/logo-dadoscomunidade.png') }}" alt="DadosComunidade" class="h-9 w-9 rounded-lg bg-white p-0.5 object-contain">
                 <div>
                     <p class="text-sm font-semibold">DadosComunidade</p>
                     <p class="text-[11px] text-slate-300">Timor-Leste</p>

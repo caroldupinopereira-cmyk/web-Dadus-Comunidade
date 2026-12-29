@@ -20,7 +20,7 @@
     <!-- Desktop Sidebar (256px) -->
     <aside class="hidden lg:flex lg:w-64 lg:flex-col lg:fixed lg:inset-y-0 bg-[#172638] text-white border-r border-slate-800 print:hidden">
         <div class="flex h-16 items-center gap-3 px-5 border-b border-white/10">
-            <div class="flex h-9 w-9 items-center justify-center rounded-lg bg-[#135B91] font-bold text-white">DC</div>
+            <img src="{{ asset('images/logo-dadoscomunidade.png') }}" alt="DadosComunidade" class="h-9 w-9 rounded-lg bg-white p-0.5 object-contain shrink-0">
             <div class="min-w-0">
                 <p class="text-sm font-semibold tracking-tight truncate">DadosComunidade</p>
                 <p class="text-[11px] text-slate-400 truncate">Timor-Leste</p>

@@ -8,8 +8,11 @@
 </head>
 <body class="min-h-screen bg-slate-100 text-slate-900 flex items-center justify-center p-4">
     <main class="w-full max-w-md bg-white rounded-xl shadow-sm border border-slate-200 p-6 space-y-6">
-        <div class="flex items-center justify-between">
-            <h1 class="text-xl font-semibold text-[#135B91]">{{ __('auth.login_title') }}</h1>
+        <div class="flex items-center justify-between gap-3">
+            <div class="flex items-center gap-2.5">
+                <img src="{{ asset('images/logo-dadoscomunidade.png') }}" alt="DadosComunidade" class="h-9 w-9 rounded-lg object-contain">
+                <h1 class="text-xl font-semibold text-[#135B91]">{{ __('auth.login_title') }}</h1>
+            </div>
             <form method="POST" action="{{ route('locale.switch') }}">
                 @csrf
                 <label for="locale" class="sr-only">Language</label>
