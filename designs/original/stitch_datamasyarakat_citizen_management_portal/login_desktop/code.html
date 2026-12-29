@@ -1,0 +1,285 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign In — DataMasyarakat Timor-Leste</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-primary': '#135B91',
+        'brand-secondary': '#172638',
+        'brand-success': '#16A34A',
+        'brand-warning': '#F59E0B',
+        'brand-error': '#DC2626',
+        'light-primary': '#135B91',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#E9F1FF',
+        'light-on-primary-container': '#003256',
+        'light-secondary': '#172638',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D4E4FC',
+        'light-on-secondary-container': '#0D1C2E',
+        'light-background': '#F5F7FA',
+        'light-on-background': '#0B1C30',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#0B1C30',
+        'light-surface-container-low': '#F8FAFC',
+        'light-surface-container': '#EFF4FF',
+        'light-surface-container-high': '#E2E8F0',
+        'light-on-surface-variant': '#64748B',
+        'light-outline': '#94A3B8',
+        'light-outline-variant': '#E2E8F0',
+        'light-success': '#006E2D',
+        'light-on-success': '#FFFFFF',
+        'light-success-container': '#DCFCE7',
+        'light-on-success-container': '#002109',
+        'light-warning': '#855300',
+        'light-on-warning': '#FFFFFF',
+        'light-warning-container': '#FEF3C7',
+        'light-on-warning-container': '#2A1700',
+        'light-error': '#DC2626',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FEE2E2',
+        'light-on-error-container': '#690005',
+        'dark-primary': '#9BCBFF',
+        'dark-on-primary': '#003256',
+        'dark-primary-container': '#135B91',
+        'dark-on-primary-container': '#E9F1FF',
+        'dark-secondary': '#B8C8DF',
+        'dark-on-secondary': '#172638',
+        'dark-secondary-container': '#233144',
+        'dark-on-secondary-container': '#D4E4FC',
+        'dark-background': '#0B1420',
+        'dark-on-background': '#E2E8F0',
+        'dark-surface': '#111D2D',
+        'dark-on-surface': '#F1F5F9',
+        'dark-surface-container-low': '#162436',
+        'dark-surface-container': '#1B2B3F',
+        'dark-surface-container-high': '#23364D',
+        'dark-on-surface-variant': '#94A3B8',
+        'dark-outline': '#64748B',
+        'dark-outline-variant': '#28394F',
+        'dark-success': '#62DF7D',
+        'dark-on-success': '#003914',
+        'dark-success-container': '#005320',
+        'dark-on-success-container': '#C5FFC8',
+        'dark-warning': '#FFB95F',
+        'dark-on-warning': '#472A00',
+        'dark-warning-container': '#653E00',
+        'dark-on-warning-container': '#FFEEDE',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000B',
+        'dark-on-error-container': '#FFDAD6',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '32px',
+        'page-margin': '24px',
+        'page-margin-mobile': '16px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>[hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-background dark:bg-dark-background text-light-on-background dark:text-dark-on-background font-body antialiased">
+  <div class="min-h-[1024px] grid grid-cols-1 lg:grid-cols-12" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Institutional Left Panel -->
+    <aside class="lg:col-span-5 bg-brand-secondary text-light-on-secondary p-page-margin-mobile lg:p-gutter-xl flex flex-col justify-between gap-gutter-xl">
+      <div class="flex flex-col gap-gutter-xl">
+        <div class="flex items-center gap-gutter-sm">
+          <div class="w-10 h-10 rounded bg-brand-primary text-light-on-primary flex items-center justify-center shrink-0">
+            <i data-lucide="landmark" class="w-5 h-5" aria-hidden="true"></i>
+          </div>
+          <div>
+            <div data-design-text-token="title-md" class="font-title text-title-md text-light-on-primary">DataMasyarakat</div>
+            <div data-design-text-token="label-sm" class="font-label text-label-sm text-dark-secondary">República Democrática de Timor-Leste</div>
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-gutter-md max-w-md pt-4 lg:pt-8">
+          <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-light-on-primary text-balance">
+            National Citizen &amp; Household Registry
+          </h1>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-background text-pretty">
+            Unified civil administration portal for municipal registrars, verification officers, and national statistical governance across all 14 municípios.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 gap-gutter-md max-w-md">
+          <div class="flex items-start gap-gutter-sm p-gutter-md rounded-md bg-dark-surface-container border border-dark-outline-variant">
+            <i data-lucide="shield-check" class="w-5 h-5 text-dark-primary shrink-0 mt-0.5" aria-hidden="true"></i>
+            <div class="flex flex-col gap-1">
+              <div data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-primary">Role-based access &amp; masked PII</div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-dark-secondary">Sensitive identity numbers are masked by default and every inspection is recorded in the audit log.</p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-gutter-sm p-gutter-md rounded-md bg-dark-surface-container border border-dark-outline-variant">
+            <i data-lucide="map-pinned" class="w-5 h-5 text-dark-primary shrink-0 mt-0.5" aria-hidden="true"></i>
+            <div class="flex flex-col gap-1">
+              <div data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-primary">Neutral administrative reporting</div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-dark-secondary">Structured hierarchy from Município, Posto Administrativo, Suco, and Aldeia down to household level.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pt-gutter-md border-t border-dark-outline-variant flex items-center justify-between gap-gutter-sm">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-secondary">Ministry of State Administration</span>
+        <span data-design-text-token="mono-md" class="font-mono text-mono-md text-dark-secondary tabular-nums">v2.4 · TL-GOV</span>
+      </div>
+    </aside>
+
+    <!-- Sign-in Main Area -->
+    <main class="lg:col-span-7 flex flex-col justify-between p-page-margin-mobile lg:p-gutter-xl">
+      <div class="flex items-center justify-end gap-gutter-sm">
+        <button id="theme-toggle-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle light or dark mode" class="inline-flex items-center justify-center w-9 h-9 rounded bg-light-surface dark:bg-dark-surface text-light-on-surface-variant dark:text-dark-on-surface-variant border border-light-outline-variant dark:border-dark-outline-variant hover:text-light-on-surface dark:hover:text-dark-on-surface">
+          <i data-lucide="moon" class="w-4 h-4 dark:hidden"></i>
+          <i data-lucide="sun" class="w-4 h-4 hidden dark:inline-block"></i>
+        </button>
+      </div>
+
+      <div class="w-full max-w-md mx-auto my-auto py-gutter-lg">
+        <div class="bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant rounded-lg p-gutter-lg lg:p-gutter-xl shadow-sm flex flex-col gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface">Sign in to DataMasyarakat</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+              Enter your official government credentials to access the civil registry.
+            </p>
+          </div>
+
+          <form id="login-form" class="flex flex-col gap-gutter-md" novalidate>
+            <label data-component-id="input-field-default" data-component-type="input-field" data-component-variant="default" class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Official email or Officer ID</span>
+              <input id="email-input" type="email" value="ana.gusmao@administracao.gov.tl" placeholder="name@administracao.gov.tl" required class="w-full rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface px-3 py-2.5 font-body text-body-md text-light-on-surface dark:text-dark-on-surface placeholder:text-light-on-surface-variant dark:placeholder:text-dark-on-surface-variant focus:border-light-primary dark:focus:border-dark-primary focus:ring-1 focus:ring-light-primary dark:focus:ring-dark-primary">
+            </label>
+
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <label for="password-input" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Password</label>
+                <a href="#" class="font-label text-label-sm text-light-primary dark:text-dark-primary hover:underline">
+                  <span data-design-text-token="label-sm">Forgot password?</span>
+                </a>
+              </div>
+              <div class="relative">
+                <input id="password-input" type="password" value="••••••••••••" placeholder="Enter your password" required class="w-full rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface pl-3 pr-10 py-2.5 font-body text-body-md text-light-on-surface dark:text-dark-on-surface placeholder:text-light-on-surface-variant dark:placeholder:text-dark-on-surface-variant focus:border-light-primary dark:focus:border-dark-primary focus:ring-1 focus:ring-light-primary dark:focus:ring-dark-primary">
+                <button id="toggle-password-btn" type="button" aria-label="Toggle password visibility" class="absolute inset-y-0 right-2.5 flex items-center text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface">
+                  <i id="eye-icon" data-lucide="eye" class="w-4 h-4"></i>
+                </button>
+              </div>
+            </div>
+
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <label class="inline-flex items-center gap-gutter-sm cursor-pointer">
+                <input type="checkbox" checked class="rounded border-light-outline dark:border-dark-outline text-light-primary dark:text-dark-primary bg-light-surface dark:bg-dark-surface">
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface dark:text-dark-on-surface">Keep session active on this workstation</span>
+              </label>
+            </div>
+
+            <div id="login-feedback" hidden class="p-gutter-sm rounded bg-light-success-container dark:bg-dark-success-container text-light-on-success-container dark:text-dark-on-success-container flex items-center gap-gutter-sm">
+              <i data-lucide="check-circle-2" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+              <span data-design-text-token="label-md" class="font-label text-label-md">Credentials verified. Redirecting to Díli Municipal Dashboard...</span>
+            </div>
+
+            <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2.5 rounded bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-lg whitespace-nowrap hover:opacity-95">
+              <i data-lucide="log-in" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+              <span data-design-text-token="label-lg">Sign in to registry</span>
+            </button>
+          </form>
+
+          <div class="pt-gutter-md border-t border-light-outline-variant dark:border-dark-outline-variant flex items-start gap-gutter-sm">
+            <i data-lucide="lock" class="w-4 h-4 text-light-on-surface-variant dark:text-dark-on-surface-variant shrink-0 mt-0.5" aria-hidden="true"></i>
+            <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
+              Authorized government personnel only. Access is monitored and logged for citizen data protection.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <footer class="flex flex-wrap items-center justify-between gap-gutter-sm text-light-on-background dark:text-dark-on-surface-variant">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">© 2026 DataMasyarakat Timor-Leste</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Helpdesk: support@administracao.gov.tl</span>
+      </footer>
+    </main>
+  </div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      lucide.createIcons();
+      document.getElementById('theme-toggle-btn')?.addEventListener('click', () => {
+        document.documentElement.classList.toggle('dark');
+      });
+
+      const pwdInput = document.getElementById('password-input');
+      document.getElementById('toggle-password-btn')?.addEventListener('click', () => {
+        if (!pwdInput) return;
+        pwdInput.type = pwdInput.type === 'password' ? 'text' : 'password';
+      });
+
+      document.getElementById('login-form')?.addEventListener('submit', (e) => {
+        e.preventDefault();
+        document.getElementById('login-feedback')?.removeAttribute('hidden');
+      });
+    });
+  </script>
+
+
+</body></html>

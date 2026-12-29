@@ -1,0 +1,256 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Excel Data Template (.xlsx) — DataMasyarakat Timor-Leste</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-primary': '#135B91',
+        'brand-secondary': '#172638',
+        'brand-success': '#16A34A',
+        'brand-warning': '#F59E0B',
+        'brand-error': '#DC2626',
+        'light-primary': '#135B91',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#E9F1FF',
+        'light-on-primary-container': '#003256',
+        'light-secondary': '#172638',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D4E4FC',
+        'light-on-secondary-container': '#0D1C2E',
+        'light-background': '#F5F7FA',
+        'light-on-background': '#0B1C30',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#0B1C30',
+        'light-surface-container-low': '#F8FAFC',
+        'light-surface-container': '#EFF4FF',
+        'light-surface-container-high': '#E2E8F0',
+        'light-on-surface-variant': '#64748B',
+        'light-outline': '#94A3B8',
+        'light-outline-variant': '#E2E8F0',
+        'light-success': '#006E2D',
+        'light-on-success': '#FFFFFF',
+        'light-success-container': '#DCFCE7',
+        'light-on-success-container': '#002109',
+        'light-warning': '#855300',
+        'light-on-warning': '#FFFFFF',
+        'light-warning-container': '#FEF3C7',
+        'light-on-warning-container': '#2A1700',
+        'light-error': '#DC2626',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FEE2E2',
+        'light-on-error-container': '#690005',
+        'dark-primary': '#9BCBFF',
+        'dark-on-primary': '#003256',
+        'dark-primary-container': '#135B91',
+        'dark-on-primary-container': '#E9F1FF',
+        'dark-secondary': '#B8C8DF',
+        'dark-on-secondary': '#172638',
+        'dark-secondary-container': '#233144',
+        'dark-on-secondary-container': '#D4E4FC',
+        'dark-background': '#0B1420',
+        'dark-on-background': '#E2E8F0',
+        'dark-surface': '#111D2D',
+        'dark-on-surface': '#F1F5F9',
+        'dark-surface-container-low': '#162436',
+        'dark-surface-container': '#1B2B3F',
+        'dark-surface-container-high': '#23364D',
+        'dark-on-surface-variant': '#94A3B8',
+        'dark-outline': '#64748B',
+        'dark-outline-variant': '#28394F',
+        'dark-success': '#62DF7D',
+        'dark-on-success': '#003914',
+        'dark-success-container': '#005320',
+        'dark-on-success-container': '#C5FFC8',
+        'dark-warning': '#FFB95F',
+        'dark-on-warning': '#472A00',
+        'dark-warning-container': '#653E00',
+        'dark-on-warning-container': '#FFEEDE',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000B',
+        'dark-on-error-container': '#FFDAD6',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '32px',
+        'page-margin': '24px',
+        'page-margin-mobile': '16px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="w-full bg-light-surface border border-light-outline-variant rounded-md overflow-hidden">
+    <!-- Workbook Header Bar -->
+    <div class="bg-brand-secondary text-light-on-primary px-gutter-md py-2.5 flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-sm">
+        <div class="w-7 h-7 rounded bg-light-success text-light-on-primary flex items-center justify-center shrink-0">
+          <i data-lucide="file-spreadsheet" class="w-4 h-4" aria-hidden="true"></i>
+        </div>
+        <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-primary">DataMasyarakat_CitizenRegistry_Dili_Q4_2026.xlsx</span>
+      </div>
+      <div class="flex items-center gap-gutter-md">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-secondary">PII Masking: Enabled</span>
+        <span data-design-text-token="mono-md" class="font-mono text-mono-md text-dark-secondary tabular-nums">6 custom columns</span>
+      </div>
+    </div>
+
+    <!-- Metadata Ribbon -->
+    <div class="bg-light-surface-container-low border-b border-light-outline-variant px-gutter-md py-2 flex flex-wrap items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-md">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Sheet: <strong class="text-light-on-surface">Citizen_Registry</strong></span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Filter: <strong class="text-light-on-surface">Díli · All Postos</strong></span>
+      </div>
+      <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">Generated 28 Dec 2026 · Ana Maria Gusmão</span>
+    </div>
+
+    <!-- Spreadsheet Grid -->
+    <div class="overflow-x-auto">
+      <table class="w-full text-left border-collapse">
+        <thead>
+          <!-- Excel Column Letters -->
+          <tr class="bg-light-surface-container border-b border-light-outline-variant text-light-on-surface-variant">
+            <th scope="col" class="w-10 px-2 py-1 text-center font-mono text-mono-md border-r border-light-outline-variant">#</th>
+            <th scope="col" class="px-3 py-1 text-center font-mono text-mono-md border-r border-light-outline-variant">A</th>
+            <th scope="col" class="px-3 py-1 text-center font-mono text-mono-md border-r border-light-outline-variant">B</th>
+            <th scope="col" class="px-3 py-1 text-center font-mono text-mono-md border-r border-light-outline-variant">C</th>
+            <th scope="col" class="px-3 py-1 text-center font-mono text-mono-md border-r border-light-outline-variant">D</th>
+            <th scope="col" class="px-3 py-1 text-center font-mono text-mono-md border-r border-light-outline-variant">E</th>
+            <th scope="col" class="px-3 py-1 text-center font-mono text-mono-md">F</th>
+          </tr>
+          <!-- Dataset Column Headers -->
+          <tr class="bg-brand-primary text-light-on-primary border-b border-light-outline-variant">
+            <th scope="col" class="px-2 py-2 text-center font-mono text-mono-md bg-brand-secondary text-dark-secondary border-r border-dark-outline-variant">1</th>
+            <th scope="col" class="px-3 py-2 font-label text-label-sm border-r border-dark-outline-variant">Full_Name</th>
+            <th scope="col" class="px-3 py-2 font-label text-label-sm border-r border-dark-outline-variant">BI_Number_Masked</th>
+            <th scope="col" class="px-3 py-2 font-label text-label-sm border-r border-dark-outline-variant">Numero_Eleitoral</th>
+            <th scope="col" class="px-3 py-2 font-label text-label-sm border-r border-dark-outline-variant">DOB_Gender</th>
+            <th scope="col" class="px-3 py-2 font-label text-label-sm border-r border-dark-outline-variant">Municipio_Posto</th>
+            <th scope="col" class="px-3 py-2 font-label text-label-sm">Suco_Aldeia</th>
+          </tr>
+        </thead>
+        <tbody class="divide-y divide-light-outline-variant">
+          <tr>
+            <td class="px-2 py-2 text-center font-mono text-mono-md bg-light-surface-container-low text-light-on-surface-variant border-r border-light-outline-variant tabular-nums">2</td>
+            <td class="px-3 py-2 font-body text-body-md text-light-on-surface border-r border-light-outline-variant">Mateus da Costa Soares</td>
+            <td class="px-3 py-2 font-mono text-mono-md text-light-on-surface border-r border-light-outline-variant tabular-nums">TL-••••-4821</td>
+            <td class="px-3 py-2 font-mono text-mono-md text-light-on-surface border-r border-light-outline-variant tabular-nums">EL-••••-8821</td>
+            <td class="px-3 py-2 font-body text-body-md text-light-on-surface-variant border-r border-light-outline-variant tabular-nums">1988-05-14 · M</td>
+            <td class="px-3 py-2 font-body text-body-md text-light-on-surface border-r border-light-outline-variant">Díli / Dom Aleixo</td>
+            <td class="px-3 py-2 font-body text-body-md text-light-on-surface-variant">Comoro / Fomento II</td>
+          </tr>
+          <tr class="bg-light-surface-container-low/50">
+            <td class="px-2 py-2 text-center font-mono text-mono-md bg-light-surface-container-low text-light-on-surface-variant border-r border-light-outline-variant tabular-nums">3</td>
+            <td class="px-3 py-2 font-body text-body-md text-light-on-surface border-r border-light-outline-variant">Maria da Costa Soares</td>
+            <td class="px-3 py-2 font-mono text-mono-md text-light-on-surface border-r border-light-outline-variant tabular-nums">TL-••••-4821</td>
+            <td class="px-3 py-2 font-mono text-mono-md text-light-on-surface border-r border-light-outline-variant tabular-nums">EL-••••-4412</td>
+            <td class="px-3 py-2 font-body text-body-md text-light-on-surface-variant border-r border-light-outline-variant tabular-nums">1994-05-18 · F</td>
+            <td class="px-3 py-2 font-body text-body-md text-light-on-surface border-r border-light-outline-variant">Díli / Vera Cruz</td>
+            <td class="px-3 py-2 font-body text-body-md text-light-on-surface-variant">Caicoli / Sacoco</td>
+          </tr>
+          <tr>
+            <td class="px-2 py-2 text-center font-mono text-mono-md bg-light-surface-container-low text-light-on-surface-variant border-r border-light-outline-variant tabular-nums">4</td>
+            <td class="px-3 py-2 font-body text-body-md text-light-on-surface border-r border-light-outline-variant">Domingas Freitas</td>
+            <td class="px-3 py-2 font-mono text-mono-md text-light-on-surface border-r border-light-outline-variant tabular-nums">TL-••••-3302</td>
+            <td class="px-3 py-2 font-mono text-mono-md text-light-on-surface border-r border-light-outline-variant tabular-nums">EL-••••-3350</td>
+            <td class="px-3 py-2 font-body text-body-md text-light-on-surface-variant border-r border-light-outline-variant tabular-nums">2001-01-19 · F</td>
+            <td class="px-3 py-2 font-body text-body-md text-light-on-surface border-r border-light-outline-variant">Díli / Vera Cruz</td>
+            <td class="px-3 py-2 font-body text-body-md text-light-on-surface-variant">Colmera / Aldeia 03</td>
+          </tr>
+          <tr class="bg-light-surface-container-low/50">
+            <td class="px-2 py-2 text-center font-mono text-mono-md bg-light-surface-container-low text-light-on-surface-variant border-r border-light-outline-variant tabular-nums">5</td>
+            <td class="px-3 py-2 font-body text-body-md text-light-on-surface border-r border-light-outline-variant">Manuel Gusmão Pereira</td>
+            <td class="px-3 py-2 font-mono text-mono-md text-light-on-surface border-r border-light-outline-variant tabular-nums">TL-••••-6190</td>
+            <td class="px-3 py-2 font-mono text-mono-md text-light-on-surface border-r border-light-outline-variant tabular-nums">EL-••••-6109</td>
+            <td class="px-3 py-2 font-body text-body-md text-light-on-surface-variant border-r border-light-outline-variant tabular-nums">1982-11-04 · M</td>
+            <td class="px-3 py-2 font-body text-body-md text-light-on-surface border-r border-light-outline-variant">Díli / Cristo Rei</td>
+            <td class="px-3 py-2 font-body text-body-md text-light-on-surface-variant">Becora / Becusi Centro</td>
+          </tr>
+          <tr>
+            <td class="px-2 py-2 text-center font-mono text-mono-md bg-light-surface-container-low text-light-on-surface-variant border-r border-light-outline-variant tabular-nums">6</td>
+            <td class="px-3 py-2 font-body text-body-md text-light-on-surface border-r border-light-outline-variant">Rosa Maria Amaral</td>
+            <td class="px-3 py-2 font-mono text-mono-md text-light-on-surface border-r border-light-outline-variant tabular-nums">TL-••••-2084</td>
+            <td class="px-3 py-2 font-mono text-mono-md text-light-on-surface border-r border-light-outline-variant tabular-nums">EL-••••-2041</td>
+            <td class="px-3 py-2 font-body text-body-md text-light-on-surface-variant border-r border-light-outline-variant tabular-nums">1997-03-27 · F</td>
+            <td class="px-3 py-2 font-body text-body-md text-light-on-surface border-r border-light-outline-variant">Díli / Nain Feto</td>
+            <td class="px-3 py-2 font-body text-body-md text-light-on-surface-variant">Santa Cruz / Audian</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Excel Sheet Tabs & Status Footer -->
+    <div class="bg-light-surface-container-low border-t border-light-outline-variant px-gutter-md py-2 flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-xs">
+        <span data-design-text-token="label-sm" class="px-3 py-1 rounded bg-light-surface border border-light-outline-variant font-label text-label-sm text-light-primary">Citizen_Registry</span>
+        <span data-design-text-token="label-sm" class="px-3 py-1 rounded font-label text-label-sm text-light-on-surface-variant">Export_Metadata</span>
+      </div>
+      <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface-variant tabular-nums">Rows: 324,810 · Format: XLSX (UTF-8)</span>
+    </div>
+  </div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => { lucide.createIcons(); });
+  </script>
+
+
+</body></html>

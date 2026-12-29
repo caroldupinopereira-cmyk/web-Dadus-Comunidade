@@ -1,0 +1,63 @@
+{
+  "retrieved_date": "2026-12-29",
+  "selected_primary": {
+    "title": "Republication of Diploma Ministerial 31/2026, Declaração de Retificação 3/2026",
+    "publication_date": "2026-07-24",
+    "url": "https://www.mj.gov.tl/jornal/public/docs/2026/serie_1/SERIE_I_NO_29_B.pdf",
+    "file": "sources/jornal-2026-29-b-corrected.pdf",
+    "use": "Named Suco and Aldeia and table relations; candidate extraction, not authority approval"
+  },
+  "supporting_sources": [
+    {
+      "title": "Original DM 31/2026",
+      "publication_date": "2026-07-03",
+      "url": "https://www.mj.gov.tl/jornal/public/docs/2026/serie_1/SERIE_I_NO_26_D.pdf",
+      "file": "sources/jornal-2026-26-d.pdf",
+      "use": "Historical comparison; corrected edition takes precedence"
+    },
+    {
+      "title": "DM 86/2023 in Jornal 49D",
+      "publication_date": "2023-12-29",
+      "url": "https://www.mj.gov.tl/jornal/public/docs/2023/serie_1/SERIE_I_NO_49_D.pdf",
+      "file": "sources/jornal-2023-49-d-postos.pdf",
+      "use": "Posto names, article 32, pp37-39; Lautem on p38"
+    },
+    {
+      "title": "Lautem municipal authority, Posto Lautem",
+      "url": "https://lautem.gov.tl/municipality-post-administrative/lautem/",
+      "use": "Ten named Sucos only; no officer details retained in geographic records"
+    },
+    {
+      "title": "Official MAE publication index",
+      "url": "https://www.mj.gov.tl/jornal/?q=node/4909",
+      "use": "Locate 2026 publication and July republication"
+    },
+    {
+      "title": "Government administrative first-level context",
+      "publication_date": "2023-09-19",
+      "url": "https://timor-leste.gov.tl/?lang=en&p=34208",
+      "use": "Context for first-level types; confirm latest legal status before production"
+    }
+  ],
+  "not_selected_as_primary": [
+    {
+      "url": "https://openadmindata.org/tl/",
+      "reason": "13 top-level units,65 posts,442 sucos; older coverage and no aldeia level in the displayed hierarchy"
+    },
+    {
+      "url": "https://inetl-ip.gov.tl/wp-content/uploads/2025/09/Timor-Leste-In-Number-2023-Revisi-New.pdf",
+      "reason": "Statistical reference from a different snapshot; do not mix counts into July2026 named annex"
+    }
+  ],
+  "research_tools": {
+    "pypdf": "6.13.3",
+    "pdfplumber": "0.11.11",
+    "temporary_package_directories": [
+      "tmp/region-pdf-tools",
+      "tmp/research-python"
+    ],
+    "application_dependencies_changed": false
+  },
+  "licensing_note": "No third-party open-data licence assigned to the government PDFs. Retain attribution; confirm reuse terms before external redistribution. Extracted geographic names are factual reference data.",
+  "currentness_limit": "Latest consolidated named annex found in this search; not a guarantee against all subsequent amendments."
+}

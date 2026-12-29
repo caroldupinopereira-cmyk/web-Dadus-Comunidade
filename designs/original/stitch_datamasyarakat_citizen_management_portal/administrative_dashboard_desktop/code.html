@@ -1,0 +1,607 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Administrative Dashboard — DataMasyarakat Timor-Leste</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-primary': '#135B91',
+        'brand-secondary': '#172638',
+        'brand-success': '#16A34A',
+        'brand-warning': '#F59E0B',
+        'brand-error': '#DC2626',
+        'light-primary': '#135B91',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#E9F1FF',
+        'light-on-primary-container': '#003256',
+        'light-secondary': '#172638',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D4E4FC',
+        'light-on-secondary-container': '#0D1C2E',
+        'light-background': '#F5F7FA',
+        'light-on-background': '#0B1C30',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#0B1C30',
+        'light-surface-container-low': '#F8FAFC',
+        'light-surface-container': '#EFF4FF',
+        'light-surface-container-high': '#E2E8F0',
+        'light-on-surface-variant': '#64748B',
+        'light-outline': '#94A3B8',
+        'light-outline-variant': '#E2E8F0',
+        'light-success': '#006E2D',
+        'light-on-success': '#FFFFFF',
+        'light-success-container': '#DCFCE7',
+        'light-on-success-container': '#002109',
+        'light-warning': '#855300',
+        'light-on-warning': '#FFFFFF',
+        'light-warning-container': '#FEF3C7',
+        'light-on-warning-container': '#2A1700',
+        'light-error': '#DC2626',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FEE2E2',
+        'light-on-error-container': '#690005',
+        'dark-primary': '#9BCBFF',
+        'dark-on-primary': '#003256',
+        'dark-primary-container': '#135B91',
+        'dark-on-primary-container': '#E9F1FF',
+        'dark-secondary': '#B8C8DF',
+        'dark-on-secondary': '#172638',
+        'dark-secondary-container': '#233144',
+        'dark-on-secondary-container': '#D4E4FC',
+        'dark-background': '#0B1420',
+        'dark-on-background': '#E2E8F0',
+        'dark-surface': '#111D2D',
+        'dark-on-surface': '#F1F5F9',
+        'dark-surface-container-low': '#162436',
+        'dark-surface-container': '#1B2B3F',
+        'dark-surface-container-high': '#23364D',
+        'dark-on-surface-variant': '#94A3B8',
+        'dark-outline': '#64748B',
+        'dark-outline-variant': '#28394F',
+        'dark-success': '#62DF7D',
+        'dark-on-success': '#003914',
+        'dark-success-container': '#005320',
+        'dark-on-success-container': '#C5FFC8',
+        'dark-warning': '#FFB95F',
+        'dark-on-warning': '#472A00',
+        'dark-warning-container': '#653E00',
+        'dark-on-warning-container': '#FFEEDE',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000B',
+        'dark-on-error-container': '#FFDAD6',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '32px',
+        'page-margin': '24px',
+        'page-margin-mobile': '16px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>[hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-background dark:bg-dark-background text-light-on-background dark:text-dark-on-background font-body antialiased">
+  <div class="min-h-[1024px] flex" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Persistent Collapsible Sidebar -->
+    <aside id="sidebar" class="hidden lg:flex w-64 shrink-0 bg-brand-secondary text-light-on-secondary flex-col justify-between min-h-[1024px] border-r border-dark-outline-variant transition-all duration-surface-enter ease-surface-enter" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div class="flex flex-col gap-gutter-lg p-gutter-md">
+        <!-- Brand Header -->
+        <div class="flex items-center justify-between gap-gutter-sm px-2 pt-1">
+          <div class="flex items-center gap-gutter-sm min-w-0">
+            <div class="w-9 h-9 rounded bg-brand-primary text-light-on-primary flex items-center justify-center shrink-0">
+              <i data-lucide="landmark" class="w-5 h-5" aria-hidden="true"></i>
+            </div>
+            <div class="sidebar-label min-w-0">
+              <div data-design-text-token="title-md" class="font-title text-title-md text-light-on-primary">DataMasyarakat</div>
+              <div data-design-text-token="label-sm" class="font-label text-label-sm text-dark-secondary">Timor-Leste</div>
+            </div>
+          </div>
+          <button id="collapse-sidebar-btn" type="button" aria-label="Toggle sidebar" class="p-1.5 rounded text-dark-secondary hover:text-light-on-primary hover:bg-dark-surface-container transition-colors duration-state-change shrink-0">
+            <i data-lucide="panel-left-close" class="w-4 h-4"></i>
+          </button>
+        </div>
+
+        <!-- Navigation Groups -->
+        <nav aria-label="Primary navigation" class="flex flex-col gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="sidebar-label px-2.5 font-label text-label-sm text-dark-on-surface-variant">Overview</span>
+            <a href="#" aria-current="page" class="flex items-center gap-gutter-sm px-2.5 py-2 rounded bg-brand-primary text-light-on-primary font-label text-label-lg">
+              <i data-lucide="layout-dashboard" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+              <span data-design-text-token="label-lg" class="sidebar-label">Dashboard</span>
+            </a>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="sidebar-label px-2.5 font-label text-label-sm text-dark-on-surface-variant">Registry</span>
+            <a href="#" class="flex items-center gap-gutter-sm px-2.5 py-2 rounded text-dark-on-background hover:bg-dark-surface-container font-body text-body-md transition-colors duration-state-change">
+              <i data-lucide="users" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+              <span data-design-text-token="body-md" class="sidebar-label">Citizens</span>
+            </a>
+            <a href="#" class="flex items-center gap-gutter-sm px-2.5 py-2 rounded text-dark-on-background hover:bg-dark-surface-container font-body text-body-md">
+              <i data-lucide="search" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+              <span data-design-text-token="body-md">Search &amp; lookup</span>
+            </a>
+            <a href="#" class="flex items-center gap-gutter-sm px-2.5 py-2 rounded text-dark-on-background hover:bg-dark-surface-container font-body text-body-md transition-colors duration-state-change">
+              <i data-lucide="home" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+              <span data-design-text-token="body-md" class="sidebar-label">Households</span>
+            </a>
+            <a href="#" class="flex items-center justify-between gap-gutter-sm px-2.5 py-2 rounded text-dark-on-background hover:bg-dark-surface-container font-body text-body-md transition-colors duration-state-change">
+              <span class="flex items-center gap-gutter-sm">
+                <i data-lucide="shield-check" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+                <span data-design-text-token="body-md" class="sidebar-label">Verification</span>
+              </span>
+              <!-- COMPONENT: badge-numeric -->
+              <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="sidebar-label inline-flex items-center justify-center min-w-5 h-5 px-1.5 rounded-full bg-light-warning-container text-light-on-warning-container font-label text-label-sm tabular-nums">
+                <span data-design-text-token="label-sm">18</span>
+              </span>
+            </a>
+            <a href="#" class="flex items-center gap-gutter-sm px-2.5 py-2 rounded text-dark-on-background hover:bg-dark-surface-container font-body text-body-md transition-colors duration-state-change">
+              <i data-lucide="map-pin" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+              <span data-design-text-token="body-md" class="sidebar-label">Regions</span>
+            </a>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="sidebar-label px-2.5 font-label text-label-sm text-dark-on-surface-variant">Governance</span>
+            <a href="#" class="flex items-center gap-gutter-sm px-2.5 py-2 rounded text-dark-on-background hover:bg-dark-surface-container font-body text-body-md transition-colors duration-state-change">
+              <i data-lucide="bar-chart-3" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+              <span data-design-text-token="body-md" class="sidebar-label">Reports</span>
+            </a>
+            <a href="#" class="flex items-center gap-gutter-sm px-2.5 py-2 rounded text-dark-on-background hover:bg-dark-surface-container font-body text-body-md">
+              <i data-lucide="file-spreadsheet" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+              <span data-design-text-token="body-md">Export center</span>
+            </a>
+            <a href="#" class="flex items-center gap-gutter-sm px-2.5 py-2 rounded text-dark-on-background hover:bg-dark-surface-container font-body text-body-md transition-colors duration-state-change">
+              <i data-lucide="user-cog" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+              <span data-design-text-token="body-md" class="sidebar-label">Users &amp; roles</span>
+            </a>
+            <a href="#" class="flex items-center gap-gutter-sm px-2.5 py-2 rounded text-dark-on-background hover:bg-dark-surface-container font-body text-body-md transition-colors duration-state-change">
+              <i data-lucide="file-clock" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+              <span data-design-text-token="body-md" class="sidebar-label">Audit logs</span>
+            </a>
+            <a href="#" class="flex items-center gap-gutter-sm px-2.5 py-2 rounded text-dark-on-background hover:bg-dark-surface-container font-body text-body-md transition-colors duration-state-change">
+              <i data-lucide="settings" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+              <span data-design-text-token="body-md" class="sidebar-label">Settings</span>
+            </a>
+          </div>
+        </nav>
+      </div>
+
+      <!-- Authenticated Officer Footer -->
+      <div class="p-gutter-md border-t border-dark-outline-variant">
+        <div class="flex items-center gap-gutter-sm">
+          <div class="w-9 h-9 rounded-full bg-dark-surface-container-high text-light-on-primary flex items-center justify-center shrink-0 font-label text-label-md">
+            AG
+          </div>
+          <div class="sidebar-label min-w-0">
+            <div data-design-text-token="label-md" class="font-label text-label-md text-light-on-primary truncate">Ana Maria Gusmão</div>
+            <div data-design-text-token="label-sm" class="font-label text-label-sm text-dark-secondary truncate">Díli Municipal Registrar</div>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="flex-1 flex flex-col min-w-0">
+      <!-- Sticky Top Header -->
+      <header class="sticky top-0 z-20 min-h-16 bg-light-surface dark:bg-dark-surface border-b border-light-outline-variant dark:border-dark-outline-variant px-page-margin-mobile lg:px-page-margin py-2 flex flex-wrap items-center justify-between gap-gutter-sm">
+        <!-- Breadcrumbs -->
+        <nav aria-label="Breadcrumb" class="flex items-center gap-gutter-sm">
+          <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Timor-Leste</span>
+          <i data-lucide="chevron-right" class="w-4 h-4 text-light-on-surface-variant dark:text-dark-on-surface-variant" aria-hidden="true"></i>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">Overview</span>
+        </nav>
+
+        <!-- Global Header Actions -->
+        <div class="flex items-center gap-gutter-sm">
+          <div class="hidden md:flex items-center gap-gutter-xs px-3 py-1.5 rounded bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant">
+            <i data-lucide="calendar" class="w-4 h-4 text-light-on-surface-variant dark:text-dark-on-surface-variant" aria-hidden="true"></i>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">28 Dec 2026</span>
+          </div>
+
+          <!-- COMPONENT: button-icon -->
+          <button id="theme-toggle-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle light or dark mode" class="inline-flex items-center justify-center w-9 h-9 rounded bg-light-surface dark:bg-dark-surface text-light-on-surface-variant dark:text-dark-on-surface-variant border border-light-outline-variant dark:border-dark-outline-variant hover:text-light-on-surface dark:hover:text-dark-on-surface hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-low transition-colors duration-state-change">
+            <i data-lucide="moon" class="w-4 h-4 dark:hidden"></i>
+            <i data-lucide="sun" class="w-4 h-4 hidden dark:inline-block"></i>
+          </button>
+
+          <!-- COMPONENT: button-with-icon -->
+          <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2 rounded bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-lg hover:opacity-95 transition-opacity duration-state-change whitespace-nowrap">
+            <i data-lucide="user-plus" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+            <span data-design-text-token="label-lg">Register citizen</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Page Content -->
+      <main class="flex-1 p-page-margin-mobile lg:p-page-margin max-w-7xl w-full mx-auto flex flex-col gap-gutter-lg">
+        <!-- Institutional Welcome Banner -->
+        <section class="rounded-md bg-brand-secondary text-light-on-primary p-gutter-lg flex flex-col md:flex-row md:items-center justify-between gap-gutter-md border border-dark-outline-variant">
+          <div class="flex items-start gap-gutter-md">
+            <div class="w-12 h-12 rounded-md bg-brand-primary text-light-on-primary flex items-center justify-center shrink-0">
+              <i data-lucide="building-2" class="w-6 h-6" aria-hidden="true"></i>
+            </div>
+            <div>
+              <p data-design-text-token="label-sm" class="font-label text-label-sm text-dark-primary">República Democrática de Timor-Leste</p>
+              <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-primary mt-0.5 text-balance">DataMasyarakat National Registry</h1>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-dark-secondary mt-1">Unified civil registration across 14 Municípios, 67 Postos Administrativos, and 452 Sucos.</p>
+            </div>
+          </div>
+          <div class="flex items-center gap-gutter-sm shrink-0">
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-dark-surface-container text-dark-on-surface font-label text-label-sm">
+              <i data-lucide="shield-check" class="w-3.5 h-3.5 text-brand-success" aria-hidden="true"></i>
+              <span data-design-text-token="label-sm">Neutral Administrative Mode</span>
+            </span>
+          </div>
+        </section>
+
+        <!-- 4 KPI Stat Cards -->
+        <section aria-label="Key registry metrics" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md items-stretch">
+          <!-- COMPONENT: card-elevated -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant rounded-md p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md">
+            <header class="flex items-start justify-between gap-gutter-sm">
+              <div class="min-w-0">
+                <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Total citizens</p>
+                <h2 data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile lg:text-display-lg text-light-on-surface dark:text-dark-on-surface tabular-nums mt-gutter-xs">1,341,250</h2>
+              </div>
+              <div class="w-10 h-10 rounded bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container flex items-center justify-center shrink-0">
+                <i data-lucide="users" class="w-5 h-5" aria-hidden="true"></i>
+              </div>
+            </header>
+            <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-success dark:text-dark-success">+1,420 this month</p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant rounded-md p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md">
+            <header class="flex items-start justify-between gap-gutter-sm">
+              <div class="min-w-0">
+                <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Verified records</p>
+                <h2 data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile lg:text-display-lg text-light-on-surface dark:text-dark-on-surface tabular-nums mt-gutter-xs">1,284,910</h2>
+              </div>
+              <div class="w-10 h-10 rounded bg-light-success-container dark:bg-dark-success-container text-light-on-success-container dark:text-dark-on-success-container flex items-center justify-center shrink-0">
+                <i data-lucide="check-circle-2" class="w-5 h-5" aria-hidden="true"></i>
+              </div>
+            </header>
+            <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">95.8% verified</p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant rounded-md p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md">
+            <header class="flex items-start justify-between gap-gutter-sm">
+              <div class="min-w-0">
+                <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Pending review</p>
+                <h2 data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile lg:text-display-lg text-light-on-surface dark:text-dark-on-surface tabular-nums mt-gutter-xs">42,180</h2>
+              </div>
+              <div class="w-10 h-10 rounded bg-light-warning-container dark:bg-dark-warning-container text-light-on-warning-container dark:text-dark-on-warning-container flex items-center justify-center shrink-0">
+                <i data-lucide="clock" class="w-5 h-5" aria-hidden="true"></i>
+              </div>
+            </header>
+            <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-warning dark:text-dark-warning tabular-nums">18 duplicate flags</p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant rounded-md p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md">
+            <header class="flex items-start justify-between gap-gutter-sm">
+              <div class="min-w-0">
+                <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Total households</p>
+                <h2 data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile lg:text-display-lg text-light-on-surface dark:text-dark-on-surface tabular-nums mt-gutter-xs">268,450</h2>
+              </div>
+              <div class="w-10 h-10 rounded bg-light-secondary-container dark:bg-dark-secondary-container text-light-on-secondary-container dark:text-dark-on-secondary-container flex items-center justify-center shrink-0">
+                <i data-lucide="home" class="w-5 h-5" aria-hidden="true"></i>
+              </div>
+            </header>
+            <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">Avg. 5.0 per household</p>
+          </article>
+        </section>
+
+        <!-- Middle Analytics Row: Municipality Breakdown + Registration Trends -->
+        <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-md">
+          <!-- Municipality Breakdown -->
+          <div class="lg:col-span-7 bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant rounded-md p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <div>
+                <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface">Registration by Município</h2>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Top 6 municipalities by verified citizen records</p>
+              </div>
+              <a href="#" class="font-label text-label-md text-light-primary dark:text-dark-primary hover:underline">View all 14</a>
+            </div>
+
+            <div class="flex flex-col gap-gutter-md">
+              <div class="flex flex-col gap-1.5">
+                <div class="flex items-center justify-between">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Díli</span>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">325,735 (24.3%)</span>
+                </div>
+                <div class="w-full h-2.5 rounded-full bg-light-surface-container-high dark:bg-dark-surface-container-high overflow-hidden">
+                  <div class="h-full bg-light-primary dark:bg-dark-primary rounded-full" style="width: 86%"></div>
+                </div>
+              </div>
+
+              <div class="flex flex-col gap-1.5">
+                <div class="flex items-center justify-between">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Ermera</span>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">137,750 (10.3%)</span>
+                </div>
+                <div class="w-full h-2.5 rounded-full bg-light-surface-container-high dark:bg-dark-surface-container-high overflow-hidden">
+                  <div class="h-full bg-light-primary dark:bg-dark-primary rounded-full" style="width: 56%"></div>
+                </div>
+              </div>
+
+              <div class="flex flex-col gap-1.5">
+                <div class="flex items-center justify-between">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Baucau</span>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">134,873 (10.1%)</span>
+                </div>
+                <div class="w-full h-2.5 rounded-full bg-light-surface-container-high dark:bg-dark-surface-container-high overflow-hidden">
+                  <div class="h-full bg-light-primary dark:bg-dark-primary rounded-full" style="width: 54%"></div>
+                </div>
+              </div>
+
+              <div class="flex flex-col gap-1.5">
+                <div class="flex items-center justify-between">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Bobonaro</span>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">106,643 (8.0%)</span>
+                </div>
+                <div class="w-full h-2.5 rounded-full bg-light-surface-container-high dark:bg-dark-surface-container-high overflow-hidden">
+                  <div class="h-full bg-light-primary dark:bg-dark-primary rounded-full" style="width: 44%"></div>
+                </div>
+              </div>
+
+              <div class="flex flex-col gap-1.5">
+                <div class="flex items-center justify-between">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Viqueque</span>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">80,174 (6.0%)</span>
+                </div>
+                <div class="w-full h-2.5 rounded-full bg-light-surface-container-high dark:bg-dark-surface-container-high overflow-hidden">
+                  <div class="h-full bg-light-primary dark:bg-dark-primary rounded-full" style="width: 34%"></div>
+                </div>
+              </div>
+
+              <div class="flex flex-col gap-1.5">
+                <div class="flex items-center justify-between">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Lautém</span>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">70,022 (5.2%)</span>
+                </div>
+                <div class="w-full h-2.5 rounded-full bg-light-surface-container-high dark:bg-dark-surface-container-high overflow-hidden">
+                  <div class="h-full bg-light-primary dark:bg-dark-primary rounded-full" style="width: 29%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Registration Trends -->
+          <div class="lg:col-span-5 bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant rounded-md p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md">
+            <div>
+              <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface">Registration trends</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Monthly new citizen records (Jul – Dec 2026)</p>
+            </div>
+
+            <div class="grid grid-cols-6 items-end gap-gutter-sm h-48 pt-gutter-md border-b border-light-outline-variant dark:border-dark-outline-variant">
+              <div class="flex flex-col items-center justify-end gap-gutter-xs h-full">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">1.1k</span>
+                <div class="w-full max-w-8 rounded-t bg-light-primary-container dark:bg-dark-primary-container" style="height: 52%"></div>
+              </div>
+              <div class="flex flex-col items-center justify-end gap-gutter-xs h-full">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">1.3k</span>
+                <div class="w-full max-w-8 rounded-t bg-light-primary-container dark:bg-dark-primary-container" style="height: 64%"></div>
+              </div>
+              <div class="flex flex-col items-center justify-end gap-gutter-xs h-full">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">1.2k</span>
+                <div class="w-full max-w-8 rounded-t bg-light-primary-container dark:bg-dark-primary-container" style="height: 58%"></div>
+              </div>
+              <div class="flex flex-col items-center justify-end gap-gutter-xs h-full">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">1.6k</span>
+                <div class="w-full max-w-8 rounded-t bg-light-primary-container dark:bg-dark-primary-container" style="height: 78%"></div>
+              </div>
+              <div class="flex flex-col items-center justify-end gap-gutter-xs h-full">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">1.5k</span>
+                <div class="w-full max-w-8 rounded-t bg-light-primary-container dark:bg-dark-primary-container" style="height: 72%"></div>
+              </div>
+              <div class="flex flex-col items-center justify-end gap-gutter-xs h-full">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary dark:text-dark-primary tabular-nums font-semibold">1.9k</span>
+                <div class="w-full max-w-8 rounded-t bg-light-primary dark:bg-dark-primary" style="height: 92%"></div>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-6 text-center">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Jul</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Aug</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Sep</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Oct</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Nov</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface dark:text-dark-on-surface font-semibold">Dec</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- Bottom Row: Quick Actions + Recent Administrative Activities -->
+        <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-md">
+          <!-- Quick Actions -->
+          <div class="lg:col-span-5 flex flex-col gap-gutter-sm">
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface">Quick actions</h2>
+            <div class="flex flex-col gap-gutter-sm">
+              <!-- COMPONENT: card-interactive -->
+              <a href="#" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant rounded-md p-gutter-md flex items-center justify-between gap-gutter-md hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change">
+                <div class="flex items-center gap-gutter-md">
+                  <div class="w-10 h-10 rounded bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container flex items-center justify-center shrink-0">
+                    <i data-lucide="user-plus" class="w-5 h-5" aria-hidden="true"></i>
+                  </div>
+                  <div>
+                    <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Register new citizen</h3>
+                    <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Start 4-step identity &amp; Suco intake</p>
+                  </div>
+                </div>
+                <i data-lucide="chevron-right" class="w-4 h-4 text-light-on-surface-variant dark:text-dark-on-surface-variant shrink-0" aria-hidden="true"></i>
+              </a>
+
+              <a href="#" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant rounded-md p-gutter-md flex items-center justify-between gap-gutter-md hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change">
+                <div class="flex items-center gap-gutter-md">
+                  <div class="w-10 h-10 rounded bg-light-warning-container dark:bg-dark-warning-container text-light-on-warning-container dark:text-dark-on-warning-container flex items-center justify-center shrink-0">
+                    <i data-lucide="shield-alert" class="w-5 h-5" aria-hidden="true"></i>
+                  </div>
+                  <div>
+                    <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Review verification queue</h3>
+                    <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">18 records with potential duplicate BI</p>
+                  </div>
+                </div>
+                <i data-lucide="chevron-right" class="w-4 h-4 text-light-on-surface-variant dark:text-dark-on-surface-variant shrink-0" aria-hidden="true"></i>
+              </a>
+
+              <a href="#" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant rounded-md p-gutter-md flex items-center justify-between gap-gutter-md hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change">
+                <div class="flex items-center gap-gutter-md">
+                  <div class="w-10 h-10 rounded bg-light-secondary-container dark:bg-dark-secondary-container text-light-on-secondary-container dark:text-dark-on-secondary-container flex items-center justify-center shrink-0">
+                    <i data-lucide="home" class="w-5 h-5" aria-hidden="true"></i>
+                  </div>
+                  <div>
+                    <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Create household</h3>
+                    <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Assign head of household &amp; Aldeia</p>
+                  </div>
+                </div>
+                <i data-lucide="chevron-right" class="w-4 h-4 text-light-on-surface-variant dark:text-dark-on-surface-variant shrink-0" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Recent Administrative Activities -->
+          <div class="lg:col-span-7 flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between">
+              <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface">Recent administrative activities</h2>
+              <a href="#" class="font-label text-label-md text-light-primary dark:text-dark-primary hover:underline">View audit log</a>
+            </div>
+
+            <div class="bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant rounded-md divide-y divide-light-outline-variant dark:divide-dark-outline-variant shadow-sm">
+              <div class="p-gutter-md flex items-start justify-between gap-gutter-md">
+                <div class="flex items-start gap-gutter-sm">
+                  <div class="w-8 h-8 rounded-full bg-light-success-container dark:bg-dark-success-container text-light-on-success-container dark:text-dark-on-success-container flex items-center justify-center shrink-0 mt-0.5">
+                    <i data-lucide="check" class="w-4 h-4" aria-hidden="true"></i>
+                  </div>
+                  <div>
+                    <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface dark:text-dark-on-surface">
+                      <span class="font-semibold">Ana Maria Gusmão</span> verified citizen record <span class="font-mono text-mono-md">TL-••••-4821</span>
+                    </p>
+                    <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant mt-0.5">Díli · Dom Aleixo · Comoro · Aldeia Fomento II</p>
+                  </div>
+                </div>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums shrink-0">10:42</span>
+              </div>
+
+              <div class="p-gutter-md flex items-start justify-between gap-gutter-md">
+                <div class="flex items-start gap-gutter-sm">
+                  <div class="w-8 h-8 rounded-full bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container flex items-center justify-center shrink-0 mt-0.5">
+                    <i data-lucide="user-plus" class="w-4 h-4" aria-hidden="true"></i>
+                  </div>
+                  <div>
+                    <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface dark:text-dark-on-surface">
+                      <span class="font-semibold">José Manuel Soares</span> registered household <span class="font-mono text-mono-md">HH-BAU-0914</span>
+                    </p>
+                    <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant mt-0.5">Baucau · Baucau Vila · Bahu · Aldeia Ro-Ulo</p>
+                  </div>
+                </div>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums shrink-0">09:18</span>
+              </div>
+
+              <div class="p-gutter-md flex items-start justify-between gap-gutter-md">
+                <div class="flex items-start gap-gutter-sm">
+                  <div class="w-8 h-8 rounded-full bg-light-warning-container dark:bg-dark-warning-container text-light-on-warning-container dark:text-dark-on-warning-container flex items-center justify-center shrink-0 mt-0.5">
+                    <i data-lucide="alert-triangle" class="w-4 h-4" aria-hidden="true"></i>
+                  </div>
+                  <div>
+                    <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface dark:text-dark-on-surface">
+                      System flagged potential duplicate BI <span class="font-mono text-mono-md">TL-••••-7719</span> for manual review
+                    </p>
+                    <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant mt-0.5">Ermera · Gleno · Poetete · Aldeia Biluli</p>
+                  </div>
+                </div>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums shrink-0">Yesterday</span>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      lucide.createIcons();
+
+      const themeBtn = document.getElementById('theme-toggle-btn');
+      if (themeBtn) {
+        themeBtn.addEventListener('click', () => {
+          document.documentElement.classList.toggle('dark');
+        });
+      }
+
+      const collapseBtn = document.getElementById('collapse-sidebar-btn');
+      const sidebar = document.getElementById('sidebar');
+      if (collapseBtn && sidebar) {
+        collapseBtn.addEventListener('click', () => {
+          const isCollapsed = sidebar.classList.contains('w-20');
+          sidebar.classList.toggle('w-64', isCollapsed);
+          sidebar.classList.toggle('w-20', !isCollapsed);
+          sidebar.querySelectorAll('.sidebar-label').forEach((el) => {
+            el.classList.toggle('hidden', !isCollapsed);
+          });
+        });
+      }
+    });
+  </script>
+
+
+</body></html>

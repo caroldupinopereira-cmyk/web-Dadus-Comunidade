@@ -1,0 +1,322 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Citizen Registration — DataMasyarakat Timor-Leste</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-primary': '#135B91',
+        'brand-secondary': '#172638',
+        'brand-success': '#16A34A',
+        'brand-warning': '#F59E0B',
+        'brand-error': '#DC2626',
+        'light-primary': '#135B91',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#E9F1FF',
+        'light-on-primary-container': '#003256',
+        'light-secondary': '#172638',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D4E4FC',
+        'light-on-secondary-container': '#0D1C2E',
+        'light-background': '#F5F7FA',
+        'light-on-background': '#0B1C30',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#0B1C30',
+        'light-surface-container-low': '#F8FAFC',
+        'light-surface-container': '#EFF4FF',
+        'light-surface-container-high': '#E2E8F0',
+        'light-on-surface-variant': '#64748B',
+        'light-outline': '#94A3B8',
+        'light-outline-variant': '#E2E8F0',
+        'light-success': '#006E2D',
+        'light-on-success': '#FFFFFF',
+        'light-success-container': '#DCFCE7',
+        'light-on-success-container': '#002109',
+        'light-warning': '#855300',
+        'light-on-warning': '#FFFFFF',
+        'light-warning-container': '#FEF3C7',
+        'light-on-warning-container': '#2A1700',
+        'light-error': '#DC2626',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FEE2E2',
+        'light-on-error-container': '#690005',
+        'dark-primary': '#9BCBFF',
+        'dark-on-primary': '#003256',
+        'dark-primary-container': '#135B91',
+        'dark-on-primary-container': '#E9F1FF',
+        'dark-secondary': '#B8C8DF',
+        'dark-on-secondary': '#172638',
+        'dark-secondary-container': '#233144',
+        'dark-on-secondary-container': '#D4E4FC',
+        'dark-background': '#0B1420',
+        'dark-on-background': '#E2E8F0',
+        'dark-surface': '#111D2D',
+        'dark-on-surface': '#F1F5F9',
+        'dark-surface-container-low': '#162436',
+        'dark-surface-container': '#1B2B3F',
+        'dark-surface-container-high': '#23364D',
+        'dark-on-surface-variant': '#94A3B8',
+        'dark-outline': '#64748B',
+        'dark-outline-variant': '#28394F',
+        'dark-success': '#62DF7D',
+        'dark-on-success': '#003914',
+        'dark-success-container': '#005320',
+        'dark-on-success-container': '#C5FFC8',
+        'dark-warning': '#FFB95F',
+        'dark-on-warning': '#472A00',
+        'dark-warning-container': '#653E00',
+        'dark-on-warning-container': '#FFEEDE',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000B',
+        'dark-on-error-container': '#FFDAD6',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '32px',
+        'page-margin': '24px',
+        'page-margin-mobile': '16px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>[hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-background dark:bg-dark-background text-light-on-background dark:text-dark-on-background font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Task Flow Contextual Header -->
+    <header class="sticky top-0 z-20 h-16 bg-light-surface dark:bg-dark-surface border-b border-light-outline-variant dark:border-dark-outline-variant px-page-margin flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-md">
+        <a href="#" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface">
+          <i data-lucide="arrow-left" class="w-4 h-4" aria-hidden="true"></i>
+          <span data-design-text-token="label-lg">Back to Citizens</span>
+        </a>
+        <span class="text-light-outline-variant dark:text-dark-outline-variant">/</span>
+        <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">New citizen registration</span>
+      </div>
+
+      <div class="flex items-center gap-gutter-sm">
+        <button id="theme-toggle-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle theme" class="inline-flex items-center justify-center w-9 h-9 rounded bg-light-surface dark:bg-dark-surface text-light-on-surface-variant dark:text-dark-on-surface-variant border border-light-outline-variant dark:border-dark-outline-variant">
+          <i data-lucide="moon" class="w-4 h-4 dark:hidden"></i>
+          <i data-lucide="sun" class="w-4 h-4 hidden dark:inline-block"></i>
+        </button>
+      </div>
+    </header>
+
+    <!-- Split Multi-Step Registration Container (Inspired by Onboarding Reference) -->
+    <main class="flex-1 p-page-margin flex items-center justify-center">
+      <div class="w-full max-w-5xl bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant rounded-lg shadow-sm overflow-hidden grid grid-cols-1 lg:grid-cols-12">
+        <!-- Left Deep-Blue Vertical Stepper Panel -->
+        <aside class="lg:col-span-4 bg-brand-primary text-light-on-primary p-gutter-xl flex flex-col justify-between gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-xl">
+            <div class="flex items-center gap-gutter-sm">
+              <div class="w-9 h-9 rounded bg-brand-secondary text-light-on-primary flex items-center justify-center">
+                <i data-lucide="landmark" class="w-5 h-5" aria-hidden="true"></i>
+              </div>
+              <div>
+                <div data-design-text-token="title-md" class="font-title text-title-md text-light-on-primary">DataMasyarakat</div>
+                <div data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary-container">Civil Intake Portal</div>
+              </div>
+            </div>
+
+            <ol class="flex flex-col gap-gutter-lg" aria-label="Registration steps">
+              <li class="flex items-start gap-gutter-sm">
+                <div class="w-8 h-8 rounded-full bg-light-on-primary text-brand-primary flex items-center justify-center shrink-0">
+                  <i data-lucide="check" class="w-4 h-4" aria-hidden="true"></i>
+                </div>
+                <div>
+                  <div data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-primary">Identity &amp; civil status</div>
+                  <div data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary-container">Full name, BI number, and birth date</div>
+                </div>
+              </li>
+
+              <li class="flex items-start gap-gutter-sm">
+                <div class="w-8 h-8 rounded-full bg-light-on-primary text-brand-primary flex items-center justify-center shrink-0 font-label text-label-md">
+                  2
+                </div>
+                <div>
+                  <div data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-primary">Administrative hierarchy</div>
+                  <div data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary-container">Município → Posto → Suco → Aldeia</div>
+                </div>
+              </li>
+
+              <li class="flex items-start gap-gutter-sm">
+                <div class="w-8 h-8 rounded-full border border-light-primary-container text-light-on-primary flex items-center justify-center shrink-0 font-label text-label-md">
+                  3
+                </div>
+                <div>
+                  <div data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-primary">Household assignment</div>
+                  <div data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary-container">Link to existing or new household</div>
+                </div>
+              </li>
+
+              <li class="flex items-start gap-gutter-sm">
+                <div class="w-8 h-8 rounded-full border border-light-primary-container text-light-on-primary flex items-center justify-center shrink-0 font-label text-label-md">
+                  4
+                </div>
+                <div>
+                  <div data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-primary">Review &amp; verification</div>
+                  <div data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary-container">Confirm data accuracy &amp; privacy notice</div>
+                </div>
+              </li>
+            </ol>
+          </div>
+
+          <div data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary-container">
+            República Democrática de Timor-Leste · Civil Registry
+          </div>
+        </aside>
+
+        <!-- Right Form Content Panel -->
+        <section class="lg:col-span-8 p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-lg">
+            <div>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary dark:text-dark-primary">Step 2 of 4</span>
+              <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface mt-1">Administrative hierarchy</h1>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant mt-1">Select the citizen&#39;s official place of residence from Município down to Aldeia.</p>
+            </div>
+
+            <!-- Duplicate Record Warning Banner -->
+            <div role="alert" class="rounded-md bg-light-warning-container dark:bg-dark-warning-container border border-light-warning dark:border-dark-warning p-gutter-md flex items-start gap-gutter-sm">
+              <i data-lucide="alert-triangle" class="w-5 h-5 text-light-on-warning-container dark:text-dark-on-warning-container shrink-0 mt-0.5" aria-hidden="true"></i>
+              <div>
+                <div data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-warning-container dark:text-dark-on-warning-container">Possible duplicate record detected</div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-warning-container dark:text-dark-on-warning-container mt-0.5">
+                  A citizen named <span class="font-semibold">Mateus da Costa Soares</span> (DOB 14 May 1988) already exists in <span class="font-semibold">Díli · Comoro</span>. Confirm this is a distinct individual before submitting.
+                </p>
+              </div>
+            </div>
+
+            <!-- Cascading Administrative Region Dropdowns -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+              <label class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Município</span>
+                <select id="reg-municipio" class="w-full rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface px-3 py-2.5 font-body text-body-md text-light-on-surface dark:text-dark-on-surface">
+                  <option value="Díli" selected>Díli</option>
+                  <option value="Baucau">Baucau</option>
+                  <option value="Ermera">Ermera</option>
+                  <option value="Bobonaro">Bobonaro</option>
+                </select>
+              </label>
+
+              <label class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Posto Administrativo</span>
+                <select id="reg-posto" class="w-full rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface px-3 py-2.5 font-body text-body-md text-light-on-surface dark:text-dark-on-surface">
+                  <option value="Dom Aleixo" selected>Dom Aleixo</option>
+                  <option value="Vera Cruz">Vera Cruz</option>
+                  <option value="Cristo Rei">Cristo Rei</option>
+                  <option value="Nain Feto">Nain Feto</option>
+                </select>
+              </label>
+
+              <label class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Suco</span>
+                <select id="reg-suco" class="w-full rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface px-3 py-2.5 font-body text-body-md text-light-on-surface dark:text-dark-on-surface">
+                  <option value="Comoro" selected>Comoro</option>
+                  <option value="Fatuhada">Fatuhada</option>
+                  <option value="Kampung Alor">Kampung Alor</option>
+                  <option value="Bairro Pité">Bairro Pité</option>
+                </select>
+              </label>
+
+              <label class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Aldeia</span>
+                <select id="reg-aldeia" class="w-full rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface px-3 py-2.5 font-body text-body-md text-light-on-surface dark:text-dark-on-surface">
+                  <option value="Fomento II" selected>Aldeia Fomento II</option>
+                  <option value="Fomento I">Aldeia Fomento I</option>
+                  <option value="12 de Outubro">Aldeia 12 de Outubro</option>
+                  <option value="Golgota">Aldeia Golgota</option>
+                </select>
+              </label>
+
+              <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="md:col-span-2 flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Street / Neighborhood landmark</span>
+                <input type="text" value="Avenida Nicolau Lobato, near Escola Primária Comoro" class="w-full rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface px-3 py-2.5 font-body text-body-md text-light-on-surface dark:text-dark-on-surface">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Optional local reference for field verification officers</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- Form Footer Navigation -->
+          <div class="pt-gutter-md border-t border-light-outline-variant dark:border-dark-outline-variant flex flex-col-reverse sm:flex-row items-stretch sm:items-center justify-between gap-gutter-sm">
+            <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2.5 rounded bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-lg whitespace-nowrap">
+              <i data-lucide="arrow-left" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+              <span data-design-text-token="label-lg">Previous step</span>
+            </button>
+
+            <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-2.5 rounded bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-lg whitespace-nowrap">
+              <span data-design-text-token="label-lg">Continue to Household</span>
+              <i data-lucide="arrow-right" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+            </button>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      lucide.createIcons();
+      document.getElementById('theme-toggle-btn')?.addEventListener('click', () => document.documentElement.classList.toggle('dark'));
+    });
+  </script>
+
+
+</body></html>

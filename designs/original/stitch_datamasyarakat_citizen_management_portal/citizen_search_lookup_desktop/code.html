@@ -1,0 +1,696 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Search &amp; Lookup — DataMasyarakat Timor-Leste</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-primary': '#135B91',
+        'brand-secondary': '#172638',
+        'brand-success': '#16A34A',
+        'brand-warning': '#F59E0B',
+        'brand-error': '#DC2626',
+        'light-primary': '#135B91',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#E9F1FF',
+        'light-on-primary-container': '#003256',
+        'light-secondary': '#172638',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D4E4FC',
+        'light-on-secondary-container': '#0D1C2E',
+        'light-background': '#F5F7FA',
+        'light-on-background': '#0B1C30',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#0B1C30',
+        'light-surface-container-low': '#F8FAFC',
+        'light-surface-container': '#EFF4FF',
+        'light-surface-container-high': '#E2E8F0',
+        'light-on-surface-variant': '#64748B',
+        'light-outline': '#94A3B8',
+        'light-outline-variant': '#E2E8F0',
+        'light-success': '#006E2D',
+        'light-on-success': '#FFFFFF',
+        'light-success-container': '#DCFCE7',
+        'light-on-success-container': '#002109',
+        'light-warning': '#855300',
+        'light-on-warning': '#FFFFFF',
+        'light-warning-container': '#FEF3C7',
+        'light-on-warning-container': '#2A1700',
+        'light-error': '#DC2626',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FEE2E2',
+        'light-on-error-container': '#690005',
+        'dark-primary': '#9BCBFF',
+        'dark-on-primary': '#003256',
+        'dark-primary-container': '#135B91',
+        'dark-on-primary-container': '#E9F1FF',
+        'dark-secondary': '#B8C8DF',
+        'dark-on-secondary': '#172638',
+        'dark-secondary-container': '#233144',
+        'dark-on-secondary-container': '#D4E4FC',
+        'dark-background': '#0B1420',
+        'dark-on-background': '#E2E8F0',
+        'dark-surface': '#111D2D',
+        'dark-on-surface': '#F1F5F9',
+        'dark-surface-container-low': '#162436',
+        'dark-surface-container': '#1B2B3F',
+        'dark-surface-container-high': '#23364D',
+        'dark-on-surface-variant': '#94A3B8',
+        'dark-outline': '#64748B',
+        'dark-outline-variant': '#28394F',
+        'dark-success': '#62DF7D',
+        'dark-on-success': '#003914',
+        'dark-success-container': '#005320',
+        'dark-on-success-container': '#C5FFC8',
+        'dark-warning': '#FFB95F',
+        'dark-on-warning': '#472A00',
+        'dark-warning-container': '#653E00',
+        'dark-on-warning-container': '#FFEEDE',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000B',
+        'dark-on-error-container': '#FFDAD6',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '32px',
+        'page-margin': '24px',
+        'page-margin-mobile': '16px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>[hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-background dark:bg-dark-background text-light-on-background dark:text-dark-on-background font-body antialiased">
+  <div class="min-h-[1024px] flex" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Persistent Collapsible Sidebar (Shell Parity) -->
+    <aside id="sidebar" class="hidden lg:flex w-64 shrink-0 bg-brand-secondary text-light-on-secondary flex-col justify-between min-h-[1024px] border-r border-dark-outline-variant" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div class="flex flex-col gap-gutter-lg p-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm px-2 pt-1">
+          <div class="flex items-center gap-gutter-sm min-w-0">
+            <div class="w-9 h-9 rounded bg-brand-primary text-light-on-primary flex items-center justify-center shrink-0">
+              <i data-lucide="landmark" class="w-5 h-5" aria-hidden="true"></i>
+            </div>
+            <div class="min-w-0">
+              <div data-design-text-token="title-md" class="font-title text-title-md text-light-on-primary">DataMasyarakat</div>
+              <div data-design-text-token="label-sm" class="font-label text-label-sm text-dark-secondary">Timor-Leste</div>
+            </div>
+          </div>
+          <button type="button" aria-label="Toggle sidebar" class="p-1.5 rounded text-dark-secondary hover:text-light-on-primary hover:bg-dark-surface-container shrink-0">
+            <i data-lucide="panel-left-close" class="w-4 h-4"></i>
+          </button>
+        </div>
+
+        <nav aria-label="Primary navigation" class="flex flex-col gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="px-2.5 font-label text-label-sm text-dark-on-surface-variant">Overview</span>
+            <a href="#" class="flex items-center gap-gutter-sm px-2.5 py-2 rounded text-dark-on-background hover:bg-dark-surface-container font-body text-body-md">
+              <i data-lucide="layout-dashboard" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+              <span data-design-text-token="body-md">Dashboard</span>
+            </a>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="px-2.5 font-label text-label-sm text-dark-on-surface-variant">Registry</span>
+            <a href="#" class="flex items-center gap-gutter-sm px-2.5 py-2 rounded text-dark-on-background hover:bg-dark-surface-container font-body text-body-md">
+              <i data-lucide="users" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+              <span data-design-text-token="body-md">Citizens</span>
+            </a>
+            <a href="#" aria-current="page" class="flex items-center gap-gutter-sm px-2.5 py-2 rounded bg-brand-primary text-light-on-primary font-label text-label-lg">
+              <i data-lucide="search" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+              <span data-design-text-token="label-lg">Search &amp; lookup</span>
+            </a>
+            <a href="#" class="flex items-center gap-gutter-sm px-2.5 py-2 rounded text-dark-on-background hover:bg-dark-surface-container font-body text-body-md">
+              <i data-lucide="home" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+              <span data-design-text-token="body-md">Households</span>
+            </a>
+            <a href="#" class="flex items-center justify-between gap-gutter-sm px-2.5 py-2 rounded text-dark-on-background hover:bg-dark-surface-container font-body text-body-md">
+              <span class="flex items-center gap-gutter-sm">
+                <i data-lucide="shield-check" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+                <span data-design-text-token="body-md">Verification</span>
+              </span>
+              <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center justify-center min-w-5 h-5 px-1.5 rounded-full bg-light-warning-container text-light-on-warning-container font-label text-label-sm tabular-nums">
+                <span data-design-text-token="label-sm">18</span>
+              </span>
+            </a>
+            <a href="#" class="flex items-center gap-gutter-sm px-2.5 py-2 rounded text-dark-on-background hover:bg-dark-surface-container font-body text-body-md">
+              <i data-lucide="map-pin" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+              <span data-design-text-token="body-md">Regions</span>
+            </a>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="px-2.5 font-label text-label-sm text-dark-on-surface-variant">Governance</span>
+            <a href="#" class="flex items-center gap-gutter-sm px-2.5 py-2 rounded text-dark-on-background hover:bg-dark-surface-container font-body text-body-md">
+              <i data-lucide="bar-chart-3" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+              <span data-design-text-token="body-md">Reports</span>
+            </a>
+            <a href="#" class="flex items-center gap-gutter-sm px-2.5 py-2 rounded text-dark-on-background hover:bg-dark-surface-container font-body text-body-md">
+              <i data-lucide="file-spreadsheet" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+              <span data-design-text-token="body-md">Export center</span>
+            </a>
+            <a href="#" class="flex items-center gap-gutter-sm px-2.5 py-2 rounded text-dark-on-background hover:bg-dark-surface-container font-body text-body-md">
+              <i data-lucide="user-cog" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+              <span data-design-text-token="body-md">Users &amp; roles</span>
+            </a>
+            <a href="#" class="flex items-center gap-gutter-sm px-2.5 py-2 rounded text-dark-on-background hover:bg-dark-surface-container font-body text-body-md">
+              <i data-lucide="file-clock" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+              <span data-design-text-token="body-md">Audit logs</span>
+            </a>
+            <a href="#" class="flex items-center gap-gutter-sm px-2.5 py-2 rounded text-dark-on-background hover:bg-dark-surface-container font-body text-body-md">
+              <i data-lucide="settings" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+              <span data-design-text-token="body-md">Settings</span>
+            </a>
+          </div>
+        </nav>
+      </div>
+
+      <div class="p-gutter-md border-t border-dark-outline-variant">
+        <div class="flex items-center gap-gutter-sm">
+          <div class="w-9 h-9 rounded-full bg-dark-surface-container-high text-light-on-primary flex items-center justify-center shrink-0 font-label text-label-md">AG</div>
+          <div class="min-w-0">
+            <div data-design-text-token="label-md" class="font-label text-label-md text-light-on-primary truncate">Ana Maria Gusmão</div>
+            <div data-design-text-token="label-sm" class="font-label text-label-sm text-dark-secondary truncate">Díli Municipal Registrar</div>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <div class="flex-1 flex flex-col min-w-0">
+      <!-- Sticky Top Header (Shell Parity) -->
+      <header class="sticky top-0 z-20 min-h-16 bg-light-surface dark:bg-dark-surface border-b border-light-outline-variant dark:border-dark-outline-variant px-page-margin-mobile lg:px-page-margin py-2 flex flex-wrap items-center justify-between gap-gutter-sm">
+        <nav aria-label="Breadcrumb" class="flex items-center gap-gutter-sm">
+          <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Timor-Leste</span>
+          <i data-lucide="chevron-right" class="w-4 h-4 text-light-on-surface-variant dark:text-dark-on-surface-variant" aria-hidden="true"></i>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">Search &amp; lookup</span>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <div class="hidden md:flex items-center gap-gutter-xs px-3 py-1.5 rounded bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant">
+            <i data-lucide="calendar" class="w-4 h-4 text-light-on-surface-variant dark:text-dark-on-surface-variant" aria-hidden="true"></i>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">28 Dec 2026</span>
+          </div>
+
+          <button id="theme-toggle-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle light or dark mode" class="inline-flex items-center justify-center w-9 h-9 rounded bg-light-surface dark:bg-dark-surface text-light-on-surface-variant dark:text-dark-on-surface-variant border border-light-outline-variant dark:border-dark-outline-variant hover:text-light-on-surface dark:hover:text-dark-on-surface">
+            <i data-lucide="moon" class="w-4 h-4 dark:hidden"></i>
+            <i data-lucide="sun" class="w-4 h-4 hidden dark:inline-block"></i>
+          </button>
+
+          <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2 rounded bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-lg whitespace-nowrap">
+            <i data-lucide="user-plus" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+            <span data-design-text-token="label-lg">Register citizen</span>
+          </button>
+        </div>
+      </header>
+
+      <main class="flex-1 p-page-margin-mobile lg:p-page-margin max-w-7xl w-full mx-auto flex flex-col gap-gutter-lg">
+        <!-- Page Header -->
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-gutter-md">
+          <div>
+            <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface">Citizen search &amp; registry lookup</h1>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface dark:text-dark-on-surface mt-0.5">
+              Search by full name, Número Eleitoral, or Bilhete de Identidade (BI), and filter by Município, Posto Administrativo, Suco, and Aldeia.
+            </p>
+          </div>
+
+          <div class="flex items-center gap-gutter-sm">
+            <button id="toggle-mask-btn" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center gap-gutter-sm px-gutter-md py-2 rounded bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-lg hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-low whitespace-nowrap">
+              <i data-lucide="eye" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+              <span id="mask-btn-label" data-design-text-token="label-lg">Reveal masked IDs</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Search & Full 4-Level Cascading Administrative Filter Card -->
+        <section aria-label="Search and cascading administrative filters" class="bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant rounded-md p-gutter-md lg:p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+          <!-- Primary Identity Search Row -->
+          <div class="flex flex-col md:flex-row md:items-end gap-gutter-sm">
+            <div class="flex-1">
+              <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Search by Name, Número Eleitoral, or BI</span>
+                <div class="relative">
+                  <span aria-hidden="true" class="absolute inset-y-0 left-3 flex items-center text-light-on-surface-variant dark:text-dark-on-surface-variant pointer-events-none">
+                    <i data-lucide="search" class="w-4 h-4"></i>
+                  </span>
+                  <input id="identity-search" type="search" placeholder="e.g. Mateus da Costa, EL-0104-8821, or TL-2021-4821..." class="w-full rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface pl-9 pr-3 py-2.5 font-body text-body-md text-light-on-surface dark:text-dark-on-surface placeholder:text-light-on-surface-variant dark:placeholder:text-dark-on-surface-variant">
+                </div>
+              </label>
+            </div>
+
+            <button id="reset-filters-btn" type="button" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2.5 rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-low font-label text-label-md text-light-on-surface dark:text-dark-on-surface hover:bg-light-surface-container whitespace-nowrap">
+              <i data-lucide="rotate-ccw" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+              <span data-design-text-token="label-md">Reset filters</span>
+            </button>
+          </div>
+
+          <!-- 4-Level Cascading Administrative Region Dropdowns -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant">
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Município</span>
+              <select id="filter-municipio" class="w-full rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface px-3 py-2 font-body text-body-md text-light-on-surface dark:text-dark-on-surface">
+                <option value>All Municípios</option>
+                <option value="Díli">Díli</option>
+                <option value="Baucau">Baucau</option>
+                <option value="Ermera">Ermera</option>
+                <option value="Bobonaro">Bobonaro</option>
+              </select>
+            </label>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Posto Administrativo</span>
+              <select id="filter-posto" class="w-full rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface px-3 py-2 font-body text-body-md text-light-on-surface dark:text-dark-on-surface">
+                <option value>All Postos</option>
+              </select>
+            </label>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Suco</span>
+              <select id="filter-suco" class="w-full rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface px-3 py-2 font-body text-body-md text-light-on-surface dark:text-dark-on-surface">
+                <option value>All Sucos</option>
+              </select>
+            </label>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Aldeia</span>
+              <select id="filter-aldeia" class="w-full rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface px-3 py-2 font-body text-body-md text-light-on-surface dark:text-dark-on-surface">
+                <option value>All Aldeias</option>
+              </select>
+            </label>
+          </div>
+        </section>
+
+        <!-- Search Results Table -->
+        <section data-component-id="table-interactive" data-component-type="table" data-component-variant="interactive" class="bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant rounded-md overflow-hidden shadow-sm">
+          <div class="px-gutter-md py-3 bg-light-surface-container-low dark:bg-dark-surface-container-low border-b border-light-outline-variant dark:border-dark-outline-variant flex flex-wrap items-center justify-between gap-gutter-sm">
+            <span id="results-count" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface tabular-nums">Showing 6 of 6 citizen records</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Synced with Registration Form fields</span>
+          </div>
+
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead class="bg-light-surface-container-low dark:bg-dark-surface-container-low border-b border-light-outline-variant dark:border-dark-outline-variant">
+                <tr>
+                  <th scope="col" class="px-gutter-md py-3 font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                    <span data-design-text-token="label-md">BI &amp; Número Eleitoral</span>
+                  </th>
+                  <th scope="col" class="px-gutter-md py-3 font-label text-label-md text-light-on-surface dark:text-dark-on-surface">
+                    <span data-design-text-token="label-md">Full name</span>
+                  </th>
+                  <th scope="col" class="px-gutter-md py-3 font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                    <span data-design-text-token="label-md">Administrative region</span>
+                  </th>
+                  <th scope="col" class="px-gutter-md py-3 font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                    <span data-design-text-token="label-md">Household</span>
+                  </th>
+                  <th scope="col" class="px-gutter-md py-3 font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                    <span data-design-text-token="label-md">Status</span>
+                  </th>
+                  <th scope="col" class="px-gutter-md py-3 text-right font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                    <span data-design-text-token="label-md">Action</span>
+                  </th>
+                </tr>
+              </thead>
+              <tbody id="lookup-tbody" class="divide-y divide-light-outline-variant dark:divide-dark-outline-variant">
+                <tr class="citizen-row hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-low" data-name="Mateus da Costa Soares" data-bi="TL-2021-4821" data-eleitoral="EL-0104-8821" data-municipio="Díli" data-posto="Dom Aleixo" data-suco="Comoro" data-aldeia="Fomento II">
+                  <td class="px-gutter-md py-3.5 font-mono text-mono-md tabular-nums">
+                    <div class="masked-id text-light-on-surface dark:text-dark-on-surface" data-masked="BI: TL-••••-4821" data-unmasked="BI: TL-2021-4821" data-design-text-token="mono-md">BI: TL-••••-4821</div>
+                    <div class="masked-id text-light-on-surface-variant dark:text-dark-on-surface-variant" data-masked="EL: EL-••••-8821" data-unmasked="EL: EL-0104-8821" data-design-text-token="mono-md">EL: EL-••••-8821</div>
+                  </td>
+                  <td class="px-gutter-md py-3.5">
+                    <div data-design-text-token="body-md" class="font-body text-body-md font-medium text-light-on-surface dark:text-dark-on-surface">Mateus da Costa Soares</div>
+                    <div data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">DOB: 14 May 1988 · Male</div>
+                  </td>
+                  <td class="px-gutter-md py-3.5">
+                    <div data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface dark:text-dark-on-surface">Díli · Dom Aleixo</div>
+                    <div data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Suco Comoro · Aldeia Fomento II</div>
+                  </td>
+                  <td class="px-gutter-md py-3.5 font-mono text-mono-md text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">
+                    <span data-design-text-token="mono-md">HH-DIL-1042</span>
+                  </td>
+                  <td class="px-gutter-md py-3.5">
+                    <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full whitespace-nowrap bg-light-success-container dark:bg-dark-success-container text-light-on-success-container dark:text-dark-on-success-container font-label text-label-sm">
+                      <i data-lucide="check-circle-2" class="w-3.5 h-3.5" aria-hidden="true"></i>
+                      <span data-design-text-token="label-sm">Verified</span>
+                    </span>
+                  </td>
+                  <td class="px-gutter-md py-3.5 text-right">
+                    <a href="#" class="font-label text-label-md text-light-primary dark:text-dark-primary hover:underline whitespace-nowrap">View detail</a>
+                  </td>
+                </tr>
+
+                <tr class="citizen-row hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-low" data-name="Maria da Costa Soares" data-bi="TL-1994-4821" data-eleitoral="EL-0109-4412" data-municipio="Díli" data-posto="Vera Cruz" data-suco="Caicoli" data-aldeia="Sacoco">
+                  <td class="px-gutter-md py-3.5 font-mono text-mono-md tabular-nums">
+                    <div class="masked-id text-light-on-surface dark:text-dark-on-surface" data-masked="BI: TL-••••-4821" data-unmasked="BI: TL-1994-4821" data-design-text-token="mono-md">BI: TL-••••-4821</div>
+                    <div class="masked-id text-light-on-surface-variant dark:text-dark-on-surface-variant" data-masked="EL: EL-••••-4412" data-unmasked="EL: EL-0109-4412" data-design-text-token="mono-md">EL: EL-••••-4412</div>
+                  </td>
+                  <td class="px-gutter-md py-3.5">
+                    <div data-design-text-token="body-md" class="font-body text-body-md font-medium text-light-on-surface dark:text-dark-on-surface">Maria da Costa Soares</div>
+                    <div data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">DOB: 18 May 1994 · Female</div>
+                  </td>
+                  <td class="px-gutter-md py-3.5">
+                    <div data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface dark:text-dark-on-surface">Díli · Vera Cruz</div>
+                    <div data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Suco Caicoli · Aldeia Sacoco</div>
+                  </td>
+                  <td class="px-gutter-md py-3.5 font-mono text-mono-md text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">
+                    <span data-design-text-token="mono-md">HH-DL-01482</span>
+                  </td>
+                  <td class="px-gutter-md py-3.5">
+                    <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full whitespace-nowrap bg-light-success-container dark:bg-dark-success-container text-light-on-success-container dark:text-dark-on-success-container font-label text-label-sm">
+                      <i data-lucide="check-circle-2" class="w-3.5 h-3.5" aria-hidden="true"></i>
+                      <span data-design-text-token="label-sm">Verified</span>
+                    </span>
+                  </td>
+                  <td class="px-gutter-md py-3.5 text-right">
+                    <a href="#" class="font-label text-label-md text-light-primary dark:text-dark-primary hover:underline whitespace-nowrap">View detail</a>
+                  </td>
+                </tr>
+
+                <tr class="citizen-row hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-low" data-name="Maria Lurdes Ximenes" data-bi="TL-2023-9104" data-eleitoral="EL-0302-1940" data-municipio="Baucau" data-posto="Baucau Vila" data-suco="Bahu" data-aldeia="Ro-Ulo">
+                  <td class="px-gutter-md py-3.5 font-mono text-mono-md tabular-nums">
+                    <div class="masked-id text-light-on-surface dark:text-dark-on-surface" data-masked="BI: TL-••••-9104" data-unmasked="BI: TL-2023-9104" data-design-text-token="mono-md">BI: TL-••••-9104</div>
+                    <div class="masked-id text-light-on-surface-variant dark:text-dark-on-surface-variant" data-masked="EL: EL-••••-1940" data-unmasked="EL: EL-0302-1940" data-design-text-token="mono-md">EL: EL-••••-1940</div>
+                  </td>
+                  <td class="px-gutter-md py-3.5">
+                    <div data-design-text-token="body-md" class="font-body text-body-md font-medium text-light-on-surface dark:text-dark-on-surface">Maria Lurdes Ximenes</div>
+                    <div data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">DOB: 03 Nov 1994 · Female</div>
+                  </td>
+                  <td class="px-gutter-md py-3.5">
+                    <div data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface dark:text-dark-on-surface">Baucau · Baucau Vila</div>
+                    <div data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Suco Bahu · Aldeia Ro-Ulo</div>
+                  </td>
+                  <td class="px-gutter-md py-3.5 font-mono text-mono-md text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">
+                    <span data-design-text-token="mono-md">HH-BAU-0914</span>
+                  </td>
+                  <td class="px-gutter-md py-3.5">
+                    <span data-component-id="badge-warning" data-component-type="badge" data-component-variant="warning" role="status" class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full whitespace-nowrap bg-light-warning-container dark:bg-dark-warning-container text-light-on-warning-container dark:text-dark-on-warning-container font-label text-label-sm">
+                      <i data-lucide="clock" class="w-3.5 h-3.5" aria-hidden="true"></i>
+                      <span data-design-text-token="label-sm">Pending review</span>
+                    </span>
+                  </td>
+                  <td class="px-gutter-md py-3.5 text-right">
+                    <a href="#" class="font-label text-label-md text-light-primary dark:text-dark-primary hover:underline whitespace-nowrap">View detail</a>
+                  </td>
+                </tr>
+
+                <tr class="citizen-row hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-low" data-name="João Bosco Belo" data-bi="TL-2026-7719" data-eleitoral="EL-0611-7703" data-municipio="Ermera" data-posto="Gleno" data-suco="Poetete" data-aldeia="Biluli">
+                  <td class="px-gutter-md py-3.5 font-mono text-mono-md tabular-nums">
+                    <div class="masked-id text-light-on-surface dark:text-dark-on-surface" data-masked="BI: TL-••••-7719" data-unmasked="BI: TL-2026-7719" data-design-text-token="mono-md">BI: TL-••••-7719</div>
+                    <div class="masked-id text-light-on-surface-variant dark:text-dark-on-surface-variant" data-masked="EL: EL-••••-7703" data-unmasked="EL: EL-0611-7703" data-design-text-token="mono-md">EL: EL-••••-7703</div>
+                  </td>
+                  <td class="px-gutter-md py-3.5">
+                    <div data-design-text-token="body-md" class="font-body text-body-md font-medium text-light-on-surface dark:text-dark-on-surface">João Bosco Belo</div>
+                    <div data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">DOB: 22 Aug 1979 · Male</div>
+                  </td>
+                  <td class="px-gutter-md py-3.5">
+                    <div data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface dark:text-dark-on-surface">Ermera · Gleno</div>
+                    <div data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Suco Poetete · Aldeia Biluli</div>
+                  </td>
+                  <td class="px-gutter-md py-3.5 font-mono text-mono-md text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">
+                    <span data-design-text-token="mono-md">HH-ERM-0388</span>
+                  </td>
+                  <td class="px-gutter-md py-3.5">
+                    <span data-component-id="badge-error" data-component-type="badge" data-component-variant="error" role="status" class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full whitespace-nowrap bg-light-error-container dark:bg-dark-error-container text-light-on-error-container dark:text-dark-on-error-container font-label text-label-sm">
+                      <i data-lucide="alert-triangle" class="w-3.5 h-3.5" aria-hidden="true"></i>
+                      <span data-design-text-token="label-sm">Flagged duplicate</span>
+                    </span>
+                  </td>
+                  <td class="px-gutter-md py-3.5 text-right">
+                    <a href="#" class="font-label text-label-md text-light-primary dark:text-dark-primary hover:underline whitespace-nowrap">View detail</a>
+                  </td>
+                </tr>
+
+                <tr class="citizen-row hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-low" data-name="Domingas Freitas" data-bi="TL-2020-3302" data-eleitoral="EL-0102-3350" data-municipio="Díli" data-posto="Vera Cruz" data-suco="Colmera" data-aldeia="Aldeia 03">
+                  <td class="px-gutter-md py-3.5 font-mono text-mono-md tabular-nums">
+                    <div class="masked-id text-light-on-surface dark:text-dark-on-surface" data-masked="BI: TL-••••-3302" data-unmasked="BI: TL-2020-3302" data-design-text-token="mono-md">BI: TL-••••-3302</div>
+                    <div class="masked-id text-light-on-surface-variant dark:text-dark-on-surface-variant" data-masked="EL: EL-••••-3350" data-unmasked="EL: EL-0102-3350" data-design-text-token="mono-md">EL: EL-••••-3350</div>
+                  </td>
+                  <td class="px-gutter-md py-3.5">
+                    <div data-design-text-token="body-md" class="font-body text-body-md font-medium text-light-on-surface dark:text-dark-on-surface">Domingas Freitas</div>
+                    <div data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">DOB: 19 Jan 2001 · Female</div>
+                  </td>
+                  <td class="px-gutter-md py-3.5">
+                    <div data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface dark:text-dark-on-surface">Díli · Vera Cruz</div>
+                    <div data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Suco Colmera · Aldeia 03</div>
+                  </td>
+                  <td class="px-gutter-md py-3.5 font-mono text-mono-md text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">
+                    <span data-design-text-token="mono-md">HH-DIL-2190</span>
+                  </td>
+                  <td class="px-gutter-md py-3.5">
+                    <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full whitespace-nowrap bg-light-success-container dark:bg-dark-success-container text-light-on-success-container dark:text-dark-on-success-container font-label text-label-sm">
+                      <i data-lucide="check-circle-2" class="w-3.5 h-3.5" aria-hidden="true"></i>
+                      <span data-design-text-token="label-sm">Verified</span>
+                    </span>
+                  </td>
+                  <td class="px-gutter-md py-3.5 text-right">
+                    <a href="#" class="font-label text-label-md text-light-primary dark:text-dark-primary hover:underline whitespace-nowrap">View detail</a>
+                  </td>
+                </tr>
+
+                <tr class="citizen-row hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-low" data-name="António Guterres Moniz" data-bi="TL-2019-5540" data-eleitoral="EL-0408-5518" data-municipio="Bobonaro" data-posto="Maliana" data-suco="Lahomea" data-aldeia="Lahomea Centro">
+                  <td class="px-gutter-md py-3.5 font-mono text-mono-md tabular-nums">
+                    <div class="masked-id text-light-on-surface dark:text-dark-on-surface" data-masked="BI: TL-••••-5540" data-unmasked="BI: TL-2019-5540" data-design-text-token="mono-md">BI: TL-••••-5540</div>
+                    <div class="masked-id text-light-on-surface-variant dark:text-dark-on-surface-variant" data-masked="EL: EL-••••-5518" data-unmasked="EL: EL-0408-5518" data-design-text-token="mono-md">EL: EL-••••-5518</div>
+                  </td>
+                  <td class="px-gutter-md py-3.5">
+                    <div data-design-text-token="body-md" class="font-body text-body-md font-medium text-light-on-surface dark:text-dark-on-surface">António Guterres Moniz</div>
+                    <div data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">DOB: 09 Jul 1984 · Male</div>
+                  </td>
+                  <td class="px-gutter-md py-3.5">
+                    <div data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface dark:text-dark-on-surface">Bobonaro · Maliana</div>
+                    <div data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Suco Lahomea · Aldeia Lahomea Centro</div>
+                  </td>
+                  <td class="px-gutter-md py-3.5 font-mono text-mono-md text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">
+                    <span data-design-text-token="mono-md">HH-BOB-0512</span>
+                  </td>
+                  <td class="px-gutter-md py-3.5">
+                    <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full whitespace-nowrap bg-light-success-container dark:bg-dark-success-container text-light-on-success-container dark:text-dark-on-success-container font-label text-label-sm">
+                      <i data-lucide="check-circle-2" class="w-3.5 h-3.5" aria-hidden="true"></i>
+                      <span data-design-text-token="label-sm">Verified</span>
+                    </span>
+                  </td>
+                  <td class="px-gutter-md py-3.5 text-right">
+                    <a href="#" class="font-label text-label-md text-light-primary dark:text-dark-primary hover:underline whitespace-nowrap">View detail</a>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <!-- Empty State -->
+          <div id="empty-state" hidden class="p-gutter-xl flex flex-col items-center justify-center text-center gap-gutter-sm">
+            <div class="w-12 h-12 rounded-full bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface-variant dark:text-dark-on-surface-variant flex items-center justify-center">
+              <i data-lucide="search-x" class="w-6 h-6" aria-hidden="true"></i>
+            </div>
+            <div data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">No matching citizen records</div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant max-w-md">
+              Try adjusting your Município, Posto Administrativo, Suco, Aldeia filters, or verify the Número Eleitoral / BI number.
+            </p>
+            <button id="empty-reset-btn" type="button" class="mt-1 px-gutter-md py-2 rounded bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-md">
+              Clear all filters
+            </button>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      lucide.createIcons();
+      document.getElementById('theme-toggle-btn')?.addEventListener('click', () => {
+        document.documentElement.classList.toggle('dark');
+      });
+
+      let revealed = false;
+      document.getElementById('toggle-mask-btn')?.addEventListener('click', () => {
+        revealed = !revealed;
+        document.querySelectorAll('.masked-id').forEach((el) => {
+          el.textContent = revealed ? el.dataset.unmasked : el.dataset.masked;
+        });
+        const label = document.getElementById('mask-btn-label');
+        if (label) label.textContent = revealed ? 'Mask sensitive IDs' : 'Reveal masked IDs';
+      });
+
+      const hierarchy = {
+        'Díli': {
+          'Dom Aleixo': { 'Comoro': ['Fomento II', 'Fomento I', '12 de Outubro'], 'Fatuhada': ['Aldeia Bedois'] },
+          'Vera Cruz': { 'Caicoli': ['Sacoco', 'Foho Rai Boot'], 'Colmera': ['Aldeia 03', 'Aldeia 04'] }
+        },
+        'Baucau': {
+          'Baucau Vila': { 'Bahu': ['Ro-Ulo', 'Ana-Ulo'], 'Buibau': ['Buibau Centro'] }
+        },
+        'Ermera': {
+          'Gleno': { 'Poetete': ['Biluli', 'Poetete Centro'] }
+        },
+        'Bobonaro': {
+          'Maliana': { 'Lahomea': ['Lahomea Centro', 'Raifun'] }
+        }
+      };
+
+      const searchInput = document.getElementById('identity-search');
+      const munSel = document.getElementById('filter-municipio');
+      const postoSel = document.getElementById('filter-posto');
+      const sucoSel = document.getElementById('filter-suco');
+      const aldeiaSel = document.getElementById('filter-aldeia');
+      const rows = Array.from(document.querySelectorAll('.citizen-row'));
+      const countEl = document.getElementById('results-count');
+      const emptyEl = document.getElementById('empty-state');
+
+      function setOptions(selectEl, items, defaultLabel) {
+        selectEl.innerHTML = `<option value="">${defaultLabel}</option>`;
+        items.forEach((item) => {
+          const opt = document.createElement('option');
+          opt.value = item;
+          opt.textContent = item;
+          selectEl.appendChild(opt);
+        });
+      }
+
+      function populatePostos() {
+        const mun = munSel.value;
+        const postos = mun && hierarchy[mun]
+          ? Object.keys(hierarchy[mun])
+          : Object.values(hierarchy).flatMap((p) => Object.keys(p));
+        setOptions(postoSel, [...new Set(postos)], 'All Postos');
+        populateSucos();
+      }
+
+      function populateSucos() {
+        const mun = munSel.value;
+        const posto = postoSel.value;
+        let sucos = [];
+        if (mun && posto && hierarchy[mun]?.[posto]) {
+          sucos = Object.keys(hierarchy[mun][posto]);
+        } else if (mun && hierarchy[mun]) {
+          sucos = Object.values(hierarchy[mun]).flatMap((s) => Object.keys(s));
+        } else {
+          sucos = Object.values(hierarchy).flatMap((m) => Object.values(m).flatMap((s) => Object.keys(s)));
+        }
+        setOptions(sucoSel, [...new Set(sucos)], 'All Sucos');
+        populateAldeias();
+      }
+
+      function populateAldeias() {
+        const mun = munSel.value;
+        const posto = postoSel.value;
+        const suco = sucoSel.value;
+        let aldeias = [];
+        if (mun && posto && suco && hierarchy[mun]?.[posto]?.[suco]) {
+          aldeias = hierarchy[mun][posto][suco];
+        } else if (suco) {
+          Object.values(hierarchy).forEach((m) => Object.values(m).forEach((p) => {
+            if (p[suco]) aldeias.push(...p[suco]);
+          }));
+        } else {
+          Object.values(hierarchy).forEach((m) => Object.values(m).forEach((p) => Object.values(p).forEach((a) => aldeias.push(...a))));
+        }
+        setOptions(aldeiaSel, [...new Set(aldeias)], 'All Aldeias');
+        applyFilters();
+      }
+
+      function applyFilters() {
+        const q = (searchInput.value || '').trim().toLowerCase();
+        const mun = munSel.value;
+        const posto = postoSel.value;
+        const suco = sucoSel.value;
+        const aldeia = aldeiaSel.value;
+
+        let visible = 0;
+        rows.forEach((row) => {
+          const matchesQuery = !q ||
+            row.dataset.name.toLowerCase().includes(q) ||
+            row.dataset.bi.toLowerCase().includes(q) ||
+            row.dataset.eleitoral.toLowerCase().includes(q);
+          const matchesMun = !mun || row.dataset.municipio === mun;
+          const matchesPosto = !posto || row.dataset.posto === posto;
+          const matchesSuco = !suco || row.dataset.suco === suco;
+          const matchesAldeia = !aldeia || row.dataset.aldeia === aldeia;
+
+          const show = matchesQuery && matchesMun && matchesPosto && matchesSuco && matchesAldeia;
+          row.hidden = !show;
+          if (show) visible += 1;
+        });
+
+        if (countEl) countEl.textContent = `Showing ${visible} of ${rows.length} citizen records`;
+        if (emptyEl) emptyEl.hidden = visible > 0;
+      }
+
+      function resetAll() {
+        searchInput.value = '';
+        munSel.value = '';
+        populatePostos();
+      }
+
+      munSel.addEventListener('change', populatePostos);
+      postoSel.addEventListener('change', populateSucos);
+      sucoSel.addEventListener('change', populateAldeias);
+      aldeiaSel.addEventListener('change', applyFilters);
+      searchInput.addEventListener('input', applyFilters);
+      document.getElementById('reset-filters-btn')?.addEventListener('click', resetAll);
+      document.getElementById('empty-reset-btn')?.addEventListener('click', resetAll);
+
+      populatePostos();
+    });
+  </script>
+
+
+</body></html>

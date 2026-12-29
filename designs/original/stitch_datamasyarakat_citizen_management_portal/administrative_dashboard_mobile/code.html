@@ -1,0 +1,340 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Administrative Dashboard (Mobile) — DataMasyarakat</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-primary': '#135B91',
+        'brand-secondary': '#172638',
+        'brand-success': '#16A34A',
+        'brand-warning': '#F59E0B',
+        'brand-error': '#DC2626',
+        'light-primary': '#135B91',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#E9F1FF',
+        'light-on-primary-container': '#003256',
+        'light-secondary': '#172638',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D4E4FC',
+        'light-on-secondary-container': '#0D1C2E',
+        'light-background': '#F5F7FA',
+        'light-on-background': '#0B1C30',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#0B1C30',
+        'light-surface-container-low': '#F8FAFC',
+        'light-surface-container': '#EFF4FF',
+        'light-surface-container-high': '#E2E8F0',
+        'light-on-surface-variant': '#64748B',
+        'light-outline': '#94A3B8',
+        'light-outline-variant': '#E2E8F0',
+        'light-success': '#006E2D',
+        'light-on-success': '#FFFFFF',
+        'light-success-container': '#DCFCE7',
+        'light-on-success-container': '#002109',
+        'light-warning': '#855300',
+        'light-on-warning': '#FFFFFF',
+        'light-warning-container': '#FEF3C7',
+        'light-on-warning-container': '#2A1700',
+        'light-error': '#DC2626',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FEE2E2',
+        'light-on-error-container': '#690005',
+        'dark-primary': '#9BCBFF',
+        'dark-on-primary': '#003256',
+        'dark-primary-container': '#135B91',
+        'dark-on-primary-container': '#E9F1FF',
+        'dark-secondary': '#B8C8DF',
+        'dark-on-secondary': '#172638',
+        'dark-secondary-container': '#233144',
+        'dark-on-secondary-container': '#D4E4FC',
+        'dark-background': '#0B1420',
+        'dark-on-background': '#E2E8F0',
+        'dark-surface': '#111D2D',
+        'dark-on-surface': '#F1F5F9',
+        'dark-surface-container-low': '#162436',
+        'dark-surface-container': '#1B2B3F',
+        'dark-surface-container-high': '#23364D',
+        'dark-on-surface-variant': '#94A3B8',
+        'dark-outline': '#64748B',
+        'dark-outline-variant': '#28394F',
+        'dark-success': '#62DF7D',
+        'dark-on-success': '#003914',
+        'dark-success-container': '#005320',
+        'dark-on-success-container': '#C5FFC8',
+        'dark-warning': '#FFB95F',
+        'dark-on-warning': '#472A00',
+        'dark-warning-container': '#653E00',
+        'dark-on-warning-container': '#FFEEDE',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000B',
+        'dark-on-error-container': '#FFDAD6',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '32px',
+        'page-margin': '24px',
+        'page-margin-mobile': '16px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>[hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-background dark:bg-dark-background text-light-on-background dark:text-dark-on-background font-body antialiased">
+  <div class="min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+    <!-- Mobile Top App Bar -->
+    <header class="sticky top-0 z-30 h-14 bg-brand-secondary text-light-on-primary px-page-margin-mobile flex items-center justify-between gap-gutter-sm border-b border-dark-outline-variant">
+      <div class="flex items-center gap-gutter-sm">
+        <button id="mobile-menu-btn" type="button" aria-label="Open navigation menu" class="p-2 -ml-2 rounded text-light-on-primary hover:bg-dark-surface-container">
+          <i data-lucide="menu" class="w-5 h-5"></i>
+        </button>
+        <div class="flex items-center gap-2">
+          <div class="w-7 h-7 rounded bg-brand-primary text-light-on-primary flex items-center justify-center">
+            <i data-lucide="landmark" class="w-4 h-4" aria-hidden="true"></i>
+          </div>
+          <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-primary">DataMasyarakat</span>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-gutter-xs">
+        <button id="mobile-theme-btn" type="button" aria-label="Toggle theme" class="p-2 rounded text-dark-secondary hover:text-light-on-primary hover:bg-dark-surface-container">
+          <i data-lucide="moon" class="w-4 h-4 dark:hidden"></i>
+          <i data-lucide="sun" class="w-4 h-4 hidden dark:inline-block"></i>
+        </button>
+        <div class="w-8 h-8 rounded-full bg-dark-surface-container-high text-light-on-primary flex items-center justify-center font-label text-label-sm">
+          AG
+        </div>
+      </div>
+    </header>
+
+    <!-- Slide-over Mobile Drawer -->
+    <div id="mobile-drawer" class="fixed inset-0 z-40 hidden">
+      <div id="mobile-drawer-backdrop" class="fixed inset-0 bg-dark-background/70"></div>
+      <aside class="relative w-72 max-w-[85vw] min-h-[884px] bg-brand-secondary text-light-on-primary p-gutter-md flex flex-col justify-between z-50" data-stitch-vh="min-h-[884px]===min-h-screen">
+        <div class="flex flex-col gap-gutter-lg">
+          <div class="flex items-center justify-between">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-primary">Menu</span>
+            <button id="mobile-close-btn" type="button" aria-label="Close navigation menu" class="p-1.5 rounded text-dark-secondary hover:text-light-on-primary">
+              <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+          </div>
+          <nav class="flex flex-col gap-gutter-xs">
+            <a href="#" class="flex items-center gap-gutter-sm px-3 py-2.5 rounded bg-brand-primary text-light-on-primary font-label text-label-lg">
+              <i data-lucide="layout-dashboard" class="w-4 h-4"></i>
+              <span data-design-text-token="label-lg">Dashboard</span>
+            </a>
+            <a href="#" class="flex items-center gap-gutter-sm px-3 py-2.5 rounded text-dark-on-background hover:bg-dark-surface-container font-body text-body-md">
+              <i data-lucide="users" class="w-4 h-4"></i>
+              <span data-design-text-token="body-md">Citizens</span>
+            </a>
+            <a href="#" class="flex items-center gap-gutter-sm px-2.5 py-2 rounded text-dark-on-background hover:bg-dark-surface-container font-body text-body-md">
+              <i data-lucide="search" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+              <span data-design-text-token="body-md">Search &amp; lookup</span>
+            </a>
+            <a href="#" class="flex items-center gap-gutter-sm px-3 py-2.5 rounded text-dark-on-background hover:bg-dark-surface-container font-body text-body-md">
+              <i data-lucide="home" class="w-4 h-4"></i>
+              <span data-design-text-token="body-md">Households</span>
+            </a>
+            <a href="#" class="flex items-center justify-between px-3 py-2.5 rounded text-dark-on-background hover:bg-dark-surface-container font-body text-body-md">
+              <span class="flex items-center gap-gutter-sm">
+                <i data-lucide="shield-check" class="w-4 h-4"></i>
+                <span data-design-text-token="body-md">Verification</span>
+              </span>
+              <span class="px-2 py-0.5 rounded-full bg-light-warning-container text-light-on-warning-container font-label text-label-sm tabular-nums">18</span>
+            </a>
+            <a href="#" class="flex items-center gap-gutter-sm px-3 py-2.5 rounded text-dark-on-background hover:bg-dark-surface-container font-body text-body-md">
+              <i data-lucide="map-pin" class="w-4 h-4"></i>
+              <span data-design-text-token="body-md">Regions</span>
+            </a>
+          </nav>
+        </div>
+        <div class="pt-gutter-md border-t border-dark-outline-variant">
+          <div data-design-text-token="label-md" class="font-label text-label-md text-light-on-primary">Ana Maria Gusmão</div>
+          <div data-design-text-token="label-sm" class="font-label text-label-sm text-dark-secondary">Díli Municipal Registrar</div>
+        </div>
+      </aside>
+    </div>
+
+    <!-- Main Mobile Content -->
+    <main class="flex-1 p-page-margin-mobile flex flex-col gap-gutter-md">
+      <!-- Breadcrumb + Primary CTA -->
+      <div class="flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between">
+          <div>
+            <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface dark:text-dark-on-surface">Timor-Leste · National Registry</p>
+            <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface">Dashboard</h1>
+          </div>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface dark:text-dark-on-surface tabular-nums">28 Dec 2026</span>
+        </div>
+
+        <!-- COMPONENT: button-with-icon -->
+        <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-3 rounded bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-lg">
+          <i data-lucide="user-plus" class="w-4 h-4" aria-hidden="true"></i>
+          <span data-design-text-token="label-lg">Register citizen</span>
+        </button>
+      </div>
+
+      <!-- 2x2 KPI Grid -->
+      <section aria-label="Registry metrics" class="grid grid-cols-2 gap-gutter-sm items-stretch">
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant rounded-md p-gutter-md shadow-sm flex flex-col justify-between gap-gutter-sm">
+          <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Total citizens</p>
+          <h2 data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-light-on-surface dark:text-dark-on-surface tabular-nums">1.34M</h2>
+          <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-success dark:text-dark-success">+1,420 / mo</p>
+        </article>
+
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant rounded-md p-gutter-md shadow-sm flex flex-col justify-between gap-gutter-sm">
+          <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Verified</p>
+          <h2 data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-light-on-surface dark:text-dark-on-surface tabular-nums">95.8%</h2>
+          <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">1,284,910</p>
+        </article>
+
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant rounded-md p-gutter-md shadow-sm flex flex-col justify-between gap-gutter-sm">
+          <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Pending</p>
+          <h2 data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-light-on-surface dark:text-dark-on-surface tabular-nums">42,180</h2>
+          <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-warning dark:text-dark-warning tabular-nums">18 flagged</p>
+        </article>
+
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant rounded-md p-gutter-md shadow-sm flex flex-col justify-between gap-gutter-sm">
+          <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Households</p>
+          <h2 data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-light-on-surface dark:text-dark-on-surface tabular-nums">268,450</h2>
+          <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Avg 5.0 / HH</p>
+        </article>
+      </section>
+
+      <!-- Top Municipalities Card -->
+      <section class="bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant rounded-md p-gutter-md shadow-sm flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Top Municípios</h2>
+          <a href="#" class="font-label text-label-sm text-light-primary dark:text-dark-primary">See all 14</a>
+        </div>
+        <div class="flex flex-col gap-gutter-sm">
+          <div class="flex flex-col gap-1">
+            <div class="flex justify-between">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Díli</span>
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">325,735</span>
+            </div>
+            <div class="w-full h-2 rounded-full bg-light-surface-container-high dark:bg-dark-surface-container-high overflow-hidden">
+              <div class="h-full bg-light-primary dark:bg-dark-primary rounded-full" style="width: 86%"></div>
+            </div>
+          </div>
+          <div class="flex flex-col gap-1">
+            <div class="flex justify-between">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Ermera</span>
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">137,750</span>
+            </div>
+            <div class="w-full h-2 rounded-full bg-light-surface-container-high dark:bg-dark-surface-container-high overflow-hidden">
+              <div class="h-full bg-light-primary dark:bg-dark-primary rounded-full" style="width: 56%"></div>
+            </div>
+          </div>
+          <div class="flex flex-col gap-1">
+            <div class="flex justify-between">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Baucau</span>
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">134,873</span>
+            </div>
+            <div class="w-full h-2 rounded-full bg-light-surface-container-high dark:bg-dark-surface-container-high overflow-hidden">
+              <div class="h-full bg-light-primary dark:bg-dark-primary rounded-full" style="width: 54%"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Recent Activity Feed -->
+      <section class="bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant rounded-md divide-y divide-light-outline-variant dark:divide-dark-outline-variant shadow-sm">
+        <div class="p-gutter-md flex items-center justify-between">
+          <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Recent activity</h2>
+          <a href="#" class="font-label text-label-sm text-light-primary dark:text-dark-primary">Audit log</a>
+        </div>
+        <div class="p-gutter-md flex items-start gap-gutter-sm">
+          <div class="w-7 h-7 rounded-full bg-light-success-container dark:bg-dark-success-container text-light-on-success-container dark:text-dark-on-success-container flex items-center justify-center shrink-0">
+            <i data-lucide="check" class="w-3.5 h-3.5" aria-hidden="true"></i>
+          </div>
+          <div class="min-w-0">
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface dark:text-dark-on-surface">Verified <span class="font-mono text-mono-md">TL-••••-4821</span></p>
+            <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Díli · Comoro · 10:42</p>
+          </div>
+        </div>
+        <div class="p-gutter-md flex items-start gap-gutter-sm">
+          <div class="w-7 h-7 rounded-full bg-light-warning-container dark:bg-dark-warning-container text-light-on-warning-container dark:text-dark-on-warning-container flex items-center justify-center shrink-0">
+            <i data-lucide="alert-triangle" class="w-3.5 h-3.5" aria-hidden="true"></i>
+          </div>
+          <div class="min-w-0">
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface dark:text-dark-on-surface">Duplicate flag <span class="font-mono text-mono-md">TL-••••-7719</span></p>
+            <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Ermera · Gleno · Yesterday</p>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      lucide.createIcons();
+      const drawer = document.getElementById('mobile-drawer');
+      document.getElementById('mobile-menu-btn')?.addEventListener('click', () => drawer.classList.remove('hidden'));
+      document.getElementById('mobile-close-btn')?.addEventListener('click', () => drawer.classList.add('hidden'));
+      document.getElementById('mobile-drawer-backdrop')?.addEventListener('click', () => drawer.classList.add('hidden'));
+      document.getElementById('mobile-theme-btn')?.addEventListener('click', () => document.documentElement.classList.toggle('dark'));
+    });
+  </script>
+
+
+</body></html>

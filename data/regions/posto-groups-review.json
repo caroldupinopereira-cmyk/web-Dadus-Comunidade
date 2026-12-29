@@ -1,0 +1,755 @@
+[
+  {
+    "municipality": "Aileu",
+    "labels": [
+      "AILEU"
+    ],
+    "label_pages": [
+      4
+    ],
+    "aldeia_first": 1,
+    "aldeia_last": 69
+  },
+  {
+    "municipality": "Aileu",
+    "labels": [
+      "REMIXIO"
+    ],
+    "label_pages": [
+      5
+    ],
+    "aldeia_first": 70,
+    "aldeia_last": 101
+  },
+  {
+    "municipality": "Aileu",
+    "labels": [
+      "LIQUIDOE"
+    ],
+    "label_pages": [
+      6
+    ],
+    "aldeia_first": 102,
+    "aldeia_last": 123
+  },
+  {
+    "municipality": "Aileu",
+    "labels": [
+      "LAULARA"
+    ],
+    "label_pages": [
+      7
+    ],
+    "aldeia_first": 124,
+    "aldeia_last": 148
+  },
+  {
+    "municipality": "Ainaro",
+    "labels": [
+      "AINARO"
+    ],
+    "label_pages": [
+      8
+    ],
+    "aldeia_first": 149,
+    "aldeia_last": 180
+  },
+  {
+    "municipality": "Ainaro",
+    "labels": [
+      "MAUBISSE"
+    ],
+    "label_pages": [
+      9
+    ],
+    "aldeia_first": 181,
+    "aldeia_last": 242
+  },
+  {
+    "municipality": "Ainaro",
+    "labels": [
+      "HATU-BUILICO"
+    ],
+    "label_pages": [
+      11
+    ],
+    "aldeia_first": 243,
+    "aldeia_last": 263
+  },
+  {
+    "municipality": "Ainaro",
+    "labels": [
+      "HATO-UDO"
+    ],
+    "label_pages": [
+      11
+    ],
+    "aldeia_first": 264,
+    "aldeia_last": 279
+  },
+  {
+    "municipality": "Ataúro",
+    "labels": [],
+    "label_pages": [],
+    "aldeia_first": 280,
+    "aldeia_last": 298
+  },
+  {
+    "municipality": "Baucau",
+    "labels": [
+      "BAGUIA"
+    ],
+    "label_pages": [
+      13
+    ],
+    "aldeia_first": 299,
+    "aldeia_last": 345
+  },
+  {
+    "municipality": "Baucau",
+    "labels": [
+      "BAUCAU"
+    ],
+    "label_pages": [
+      15
+    ],
+    "aldeia_first": 346,
+    "aldeia_last": 410
+  },
+  {
+    "municipality": "Baucau",
+    "labels": [
+      "LAGA"
+    ],
+    "label_pages": [
+      17
+    ],
+    "aldeia_first": 411,
+    "aldeia_last": 467
+  },
+  {
+    "municipality": "Baucau",
+    "labels": [
+      "QUELICAI"
+    ],
+    "label_pages": [
+      18
+    ],
+    "aldeia_first": 468,
+    "aldeia_last": 491
+  },
+  {
+    "municipality": "Baucau",
+    "labels": [
+      "QUELICAI ANTIGU"
+    ],
+    "label_pages": [
+      18
+    ],
+    "aldeia_first": 492,
+    "aldeia_last": 503
+  },
+  {
+    "municipality": "Baucau",
+    "labels": [
+      "MATEBIAN"
+    ],
+    "label_pages": [
+      19
+    ],
+    "aldeia_first": 504,
+    "aldeia_last": 522
+  },
+  {
+    "municipality": "Baucau",
+    "labels": [
+      "VEMASSE"
+    ],
+    "label_pages": [
+      19
+    ],
+    "aldeia_first": 523,
+    "aldeia_last": 544
+  },
+  {
+    "municipality": "Baucau",
+    "labels": [
+      "VENILALE"
+    ],
+    "label_pages": [
+      20
+    ],
+    "aldeia_first": 545,
+    "aldeia_last": 579
+  },
+  {
+    "municipality": "Bobonaro",
+    "labels": [
+      "ATABAE"
+    ],
+    "label_pages": [
+      22
+    ],
+    "aldeia_first": 580,
+    "aldeia_last": 599
+  },
+  {
+    "municipality": "Bobonaro",
+    "labels": [
+      "BOBONARO"
+    ],
+    "label_pages": [
+      23
+    ],
+    "aldeia_first": 600,
+    "aldeia_last": 662
+  },
+  {
+    "municipality": "Bobonaro",
+    "labels": [
+      "MALIANA"
+    ],
+    "label_pages": [
+      25
+    ],
+    "aldeia_first": 663,
+    "aldeia_last": 701
+  },
+  {
+    "municipality": "Bobonaro",
+    "labels": [
+      "CAILACO"
+    ],
+    "label_pages": [
+      26
+    ],
+    "aldeia_first": 702,
+    "aldeia_last": 725
+  },
+  {
+    "municipality": "Bobonaro",
+    "labels": [
+      "LOLOTOE"
+    ],
+    "label_pages": [
+      26
+    ],
+    "aldeia_first": 726,
+    "aldeia_last": 745
+  },
+  {
+    "municipality": "Bobonaro",
+    "labels": [
+      "BALIBO"
+    ],
+    "label_pages": [
+      27
+    ],
+    "aldeia_first": 746,
+    "aldeia_last": 772
+  },
+  {
+    "municipality": "Covalima",
+    "labels": [
+      "SUAI"
+    ],
+    "label_pages": [
+      28
+    ],
+    "aldeia_first": 773,
+    "aldeia_last": 806
+  },
+  {
+    "municipality": "Covalima",
+    "labels": [
+      "TILOMAR"
+    ],
+    "label_pages": [
+      29
+    ],
+    "aldeia_first": 807,
+    "aldeia_last": 829
+  },
+  {
+    "municipality": "Covalima",
+    "labels": [
+      "FATUMEAN"
+    ],
+    "label_pages": [
+      29
+    ],
+    "aldeia_first": 830,
+    "aldeia_last": 841
+  },
+  {
+    "municipality": "Covalima",
+    "labels": [
+      "FOHOREM"
+    ],
+    "label_pages": [
+      30
+    ],
+    "aldeia_first": 842,
+    "aldeia_last": 856
+  },
+  {
+    "municipality": "Covalima",
+    "labels": [
+      "MAUCÁTAR"
+    ],
+    "label_pages": [
+      30
+    ],
+    "aldeia_first": 857,
+    "aldeia_last": 878
+  },
+  {
+    "municipality": "Covalima",
+    "labels": [
+      "ZUMALAI"
+    ],
+    "label_pages": [
+      31
+    ],
+    "aldeia_first": 879,
+    "aldeia_last": 912
+  },
+  {
+    "municipality": "Covalima",
+    "labels": [
+      "FATULULIC"
+    ],
+    "label_pages": [
+      32
+    ],
+    "aldeia_first": 913,
+    "aldeia_last": 920
+  },
+  {
+    "municipality": "Díli",
+    "labels": [
+      "VERA CRUZ"
+    ],
+    "label_pages": [
+      33
+    ],
+    "aldeia_first": 921,
+    "aldeia_last": 968
+  },
+  {
+    "municipality": "Díli",
+    "labels": [
+      "METINARO"
+    ],
+    "label_pages": [
+      34
+    ],
+    "aldeia_first": 969,
+    "aldeia_last": 982
+  },
+  {
+    "municipality": "Díli",
+    "labels": [
+      "NAIN FETO"
+    ],
+    "label_pages": [
+      36
+    ],
+    "aldeia_first": 983,
+    "aldeia_last": 1020
+  },
+  {
+    "municipality": "Díli",
+    "labels": [
+      "CRISTO REI"
+    ],
+    "label_pages": [
+      38
+    ],
+    "aldeia_first": 1021,
+    "aldeia_last": 1071
+  },
+  {
+    "municipality": "Díli",
+    "labels": [
+      "DOM ALEIXO"
+    ],
+    "label_pages": [
+      41
+    ],
+    "aldeia_first": 1072,
+    "aldeia_last": 1142
+  },
+  {
+    "municipality": "Ermera",
+    "labels": [
+      "ERMERA"
+    ],
+    "label_pages": [
+      44
+    ],
+    "aldeia_first": 1143,
+    "aldeia_last": 1204
+  },
+  {
+    "municipality": "Ermera",
+    "labels": [
+      "ATSABE"
+    ],
+    "label_pages": [
+      46
+    ],
+    "aldeia_first": 1205,
+    "aldeia_last": 1263
+  },
+  {
+    "municipality": "Ermera",
+    "labels": [
+      "HATULIA A"
+    ],
+    "label_pages": [
+      47
+    ],
+    "aldeia_first": 1264,
+    "aldeia_last": 1296
+  },
+  {
+    "municipality": "Ermera",
+    "labels": [
+      "HATULIA B"
+    ],
+    "label_pages": [
+      48
+    ],
+    "aldeia_first": 1297,
+    "aldeia_last": 1322
+  },
+  {
+    "municipality": "Ermera",
+    "labels": [
+      "RAILACO"
+    ],
+    "label_pages": [
+      49
+    ],
+    "aldeia_first": 1323,
+    "aldeia_last": 1351
+  },
+  {
+    "municipality": "Ermera",
+    "labels": [
+      "LETEFOHO"
+    ],
+    "label_pages": [
+      51
+    ],
+    "aldeia_first": 1352,
+    "aldeia_last": 1418
+  },
+  {
+    "municipality": "Lautém",
+    "labels": [
+      "ILÍOMAR"
+    ],
+    "label_pages": [
+      53
+    ],
+    "aldeia_first": 1419,
+    "aldeia_last": 1443
+  },
+  {
+    "municipality": "Lautém",
+    "labels": [],
+    "label_pages": [],
+    "aldeia_first": 1444,
+    "aldeia_last": 1489
+  },
+  {
+    "municipality": "Lautém",
+    "labels": [
+      "LOSPALOS"
+    ],
+    "label_pages": [
+      58
+    ],
+    "aldeia_first": 1490,
+    "aldeia_last": 1532
+  },
+  {
+    "municipality": "Lautém",
+    "labels": [
+      "LORÉ"
+    ],
+    "label_pages": [
+      59
+    ],
+    "aldeia_first": 1533,
+    "aldeia_last": 1541
+  },
+  {
+    "municipality": "Lautém",
+    "labels": [
+      "LURO"
+    ],
+    "label_pages": [
+      59
+    ],
+    "aldeia_first": 1542,
+    "aldeia_last": 1562
+  },
+  {
+    "municipality": "Lautém",
+    "labels": [
+      "TUTUALA"
+    ],
+    "label_pages": [
+      60
+    ],
+    "aldeia_first": 1563,
+    "aldeia_last": 1569
+  },
+  {
+    "municipality": "Liquiçá",
+    "labels": [
+      "BAZARTETE"
+    ],
+    "label_pages": [
+      61
+    ],
+    "aldeia_first": 1570,
+    "aldeia_last": 1617
+  },
+  {
+    "municipality": "Liquiçá",
+    "labels": [
+      "LIQUICA",
+      "MAUBARA"
+    ],
+    "label_pages": [
+      63,
+      64
+    ],
+    "aldeia_first": 1618,
+    "aldeia_last": 1689
+  },
+  {
+    "municipality": "Liquiçá",
+    "labels": [
+      "LOES"
+    ],
+    "label_pages": [
+      65
+    ],
+    "aldeia_first": 1690,
+    "aldeia_last": 1706
+  },
+  {
+    "municipality": "Manatuto",
+    "labels": [
+      "MANATUTO"
+    ],
+    "label_pages": [
+      66
+    ],
+    "aldeia_first": 1707,
+    "aldeia_last": 1725
+  },
+  {
+    "municipality": "Manatuto",
+    "labels": [
+      "LALEIA"
+    ],
+    "label_pages": [
+      66
+    ],
+    "aldeia_first": 1726,
+    "aldeia_last": 1738
+  },
+  {
+    "municipality": "Manatuto",
+    "labels": [
+      "LACLO"
+    ],
+    "label_pages": [
+      67
+    ],
+    "aldeia_first": 1739,
+    "aldeia_last": 1759
+  },
+  {
+    "municipality": "Manatuto",
+    "labels": [
+      "LACLUBAR"
+    ],
+    "label_pages": [
+      68
+    ],
+    "aldeia_first": 1760,
+    "aldeia_last": 1788
+  },
+  {
+    "municipality": "Manatuto",
+    "labels": [
+      "SOIBADA"
+    ],
+    "label_pages": [
+      68
+    ],
+    "aldeia_first": 1789,
+    "aldeia_last": 1798
+  },
+  {
+    "municipality": "Manatuto",
+    "labels": [
+      "BARIQUE"
+    ],
+    "label_pages": [
+      69
+    ],
+    "aldeia_first": 1799,
+    "aldeia_last": 1811
+  },
+  {
+    "municipality": "Manufahi",
+    "labels": [
+      "SAME"
+    ],
+    "label_pages": [
+      71
+    ],
+    "aldeia_first": 1812,
+    "aldeia_last": 1868
+  },
+  {
+    "municipality": "Manufahi",
+    "labels": [
+      "FATUBERLIU"
+    ],
+    "label_pages": [
+      72
+    ],
+    "aldeia_first": 1869,
+    "aldeia_last": 1891
+  },
+  {
+    "municipality": "Manufahi",
+    "labels": [
+      "TURISCAI"
+    ],
+    "label_pages": [
+      73
+    ],
+    "aldeia_first": 1892,
+    "aldeia_last": 1931
+  },
+  {
+    "municipality": "Manufahi",
+    "labels": [
+      "ALAS"
+    ],
+    "label_pages": [
+      74
+    ],
+    "aldeia_first": 1932,
+    "aldeia_last": 1952
+  },
+  {
+    "municipality": "Oe-Cusse Ambeno",
+    "labels": [
+      "PANTE MACASSAR"
+    ],
+    "label_pages": [
+      75
+    ],
+    "aldeia_first": 1953,
+    "aldeia_last": 1982
+  },
+  {
+    "municipality": "Oe-Cusse Ambeno",
+    "labels": [
+      "NITIBE"
+    ],
+    "label_pages": [
+      76
+    ],
+    "aldeia_first": 1983,
+    "aldeia_last": 1999
+  },
+  {
+    "municipality": "Oe-Cusse Ambeno",
+    "labels": [
+      "OESILO"
+    ],
+    "label_pages": [
+      76
+    ],
+    "aldeia_first": 2000,
+    "aldeia_last": 2012
+  },
+  {
+    "municipality": "Oe-Cusse Ambeno",
+    "labels": [
+      "PASABE"
+    ],
+    "label_pages": [
+      76
+    ],
+    "aldeia_first": 2013,
+    "aldeia_last": 2016
+  },
+  {
+    "municipality": "Viqueque",
+    "labels": [
+      "VIQUEQUE"
+    ],
+    "label_pages": [
+      77
+    ],
+    "aldeia_first": 2017,
+    "aldeia_last": 2078
+  },
+  {
+    "municipality": "Viqueque",
+    "labels": [
+      "OSSU"
+    ],
+    "label_pages": [
+      79
+    ],
+    "aldeia_first": 2079,
+    "aldeia_last": 2137
+  },
+  {
+    "municipality": "Viqueque",
+    "labels": [
+      "UATULARI"
+    ],
+    "label_pages": [
+      82
+    ],
+    "aldeia_first": 2138,
+    "aldeia_last": 2200
+  },
+  {
+    "municipality": "Viqueque",
+    "labels": [
+      "UATUCARBAU"
+    ],
+    "label_pages": [
+      85
+    ],
+    "aldeia_first": 2201,
+    "aldeia_last": 2230
+  },
+  {
+    "municipality": "Viqueque",
+    "labels": [
+      "LACLUTA"
+    ],
+    "label_pages": [
+      86
+    ],
+    "aldeia_first": 2231,
+    "aldeia_last": 2250
+  }
+]

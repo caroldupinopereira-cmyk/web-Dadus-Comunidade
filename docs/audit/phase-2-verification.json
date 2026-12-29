@@ -1,0 +1,19 @@
+{
+  "phase": 2,
+  "source_files_checked": 35,
+  "source_mismatches": [],
+  "broken_local_links": [],
+  "functional_requirements": 24,
+  "nonfunctional_requirements": 12,
+  "unique_requirement_ids": true,
+  "confirmed_user_decisions": [
+    "Phase 2 authorized",
+    "Tetum default with Portuguese and English",
+    "Six initial roles",
+    "Online and offline v1"
+  ],
+  "detailed_baseline_approval": "Pending user review",
+  "phase_3_authorized": false,
+  "application_tests": "Not run: documentation-only phase",
+  "browser_offline_security_tests": "Not run: requirements only"
+}

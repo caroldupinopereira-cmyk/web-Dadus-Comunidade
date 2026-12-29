@@ -1,0 +1,177 @@
+[
+  {
+    "path": "administrative_dashboard_desktop/code.html",
+    "bytes": 45256,
+    "sha256": "a7e6619b7b343b8266d3858222f1285561d1c7be02d37f6c31fdc1931c87b392"
+  },
+  {
+    "path": "administrative_dashboard_desktop/screen.png",
+    "bytes": 189245,
+    "sha256": "230879b9a88b3d8f3150fa6cb93bbfd12e4b710fe92156cc02c3ae5e3b87578f"
+  },
+  {
+    "path": "administrative_dashboard_mobile/code.html",
+    "bytes": 21745,
+    "sha256": "0d389d34cd0f091cea7b27c2fe9ed29edb6498f2e9d03e10bd07b67a9fe335a7"
+  },
+  {
+    "path": "administrative_dashboard_mobile/screen.png",
+    "bytes": 59579,
+    "sha256": "6ec322f78cb0271af5fe03b96d08b9a041ab00cc7dff39ace28dad0091eb94f5"
+  },
+  {
+    "path": "administrative_region_management_desktop/code.html",
+    "bytes": 26025,
+    "sha256": "3a7eae3dfaa4e7acdb18115e126f04d7ee14b9f36ca335d7be90c3b443e94b2b"
+  },
+  {
+    "path": "administrative_region_management_desktop/screen.png",
+    "bytes": 91331,
+    "sha256": "fd3b34fb8829dacf878622f32f5ebd58dba59c77242f9246f167cd055f63da28"
+  },
+  {
+    "path": "audit_logs_desktop/code.html",
+    "bytes": 21035,
+    "sha256": "7c08b11f6143a926fdbb1ff052bbcdc95bc68ec949ae2def1d6af0f16e7b3e8a"
+  },
+  {
+    "path": "audit_logs_desktop/screen.png",
+    "bytes": 83808,
+    "sha256": "f24218683a5ae82522eeaeeb7969b7f5580bd407ee03ecde2722acf5e1cf7cbc"
+  },
+  {
+    "path": "citizen_detail_edit_desktop/code.html",
+    "bytes": 43277,
+    "sha256": "8f895ffa296b0daf3f6abfd93d3db463264641086a11284d64fe4eae7bb32062"
+  },
+  {
+    "path": "citizen_detail_edit_desktop/screen.png",
+    "bytes": 173696,
+    "sha256": "b380842699f24030f713c5984afc864ed4cebde77d7f566e0e30dcebbc45fdc5"
+  },
+  {
+    "path": "citizen_management_desktop/code.html",
+    "bytes": 36253,
+    "sha256": "01f663c233674355f523d224864e570b28b83578331575cb48dc37031daeac71"
+  },
+  {
+    "path": "citizen_management_desktop/screen.png",
+    "bytes": 129869,
+    "sha256": "32165987e5404edddcb9745276ffd49ab1641d6cce963cc3fa4afe3bb6de6bb7"
+  },
+  {
+    "path": "citizen_registration_form_desktop/code.html",
+    "bytes": 19799,
+    "sha256": "11776e40a4ffd121db3b090f02f09e7cd668cde6ba0b7278722bb0296a09df06"
+  },
+  {
+    "path": "citizen_registration_form_desktop/screen.png",
+    "bytes": 97308,
+    "sha256": "b33e4639309f367fdfae93725032ddb01b96b049e89cca7def7ca0c6b2d2bbaa"
+  },
+  {
+    "path": "citizen_search_lookup_desktop/code.html",
+    "bytes": 49960,
+    "sha256": "3d655a058a043afda7632ec17da4a654278f5cb4d00da3c5e1dc279d7ad2ac3c"
+  },
+  {
+    "path": "citizen_search_lookup_desktop/screen.png",
+    "bytes": 189533,
+    "sha256": "6c4a46e637cba8de2117fc599408e0f8961cce5fb9abc6888bf6e2a6b76c92ee"
+  },
+  {
+    "path": "data_export_templates_desktop/code.html",
+    "bytes": 49758,
+    "sha256": "39efc2859e3d84c1fa41546d78c15e37c173edb81e4fcafd28fec366d9816f29"
+  },
+  {
+    "path": "data_export_templates_desktop/screen.png",
+    "bytes": 181259,
+    "sha256": "8fd42a913e3917b5700710f45bfd233bd809576f211055d0cb2fdeb3c99dcbdd"
+  },
+  {
+    "path": "data_verification_review_desktop/code.html",
+    "bytes": 26330,
+    "sha256": "afd05fa8eaa3fab928354635c7566b1ea5422ee5031e41079a835d170b1f0724"
+  },
+  {
+    "path": "data_verification_review_desktop/screen.png",
+    "bytes": 111678,
+    "sha256": "2d16aa9935ff376b7198f08e5dab484c333120a3d0e3900f24cb0a825df2ef51"
+  },
+  {
+    "path": "datamasyarakat_design_system.md",
+    "bytes": 9554,
+    "sha256": "b253ce07a5a163cf8fb61843eb02592c1aa9ac3034cc33e9b40196fb379524a7"
+  },
+  {
+    "path": "excel_data_template.xlsx/code.html",
+    "bytes": 16617,
+    "sha256": "78c62d4d8d7f0bdb8ece076b549f28747409fca811c10d4d9f40f3f5f20e44c9"
+  },
+  {
+    "path": "excel_data_template.xlsx/screen.png",
+    "bytes": 77772,
+    "sha256": "6873b03f061d4645dfe44856cd5dbdd145591d1c9c99740dac301e03ace99df8"
+  },
+  {
+    "path": "household_management_desktop/code.html",
+    "bytes": 28945,
+    "sha256": "1fdfb61590be5e3a999d2ccbfc7cba51a745b9fbcc86b86171368fde67d41254"
+  },
+  {
+    "path": "household_management_desktop/screen.png",
+    "bytes": 117639,
+    "sha256": "8b0c831ef86e63d5460130683ca1fab39fe64cd2be64a6f276cffa087d595eaf"
+  },
+  {
+    "path": "login_desktop/code.html",
+    "bytes": 17187,
+    "sha256": "21ea1f84472d445473a23c3ebc372d14f50506360728315c36926b942b9dda88"
+  },
+  {
+    "path": "login_desktop/screen.png",
+    "bytes": 97903,
+    "sha256": "8d0af7d44bdd3da54077f27e49bcf13203b37f65509a345ec4ce3c53dcc57dcb"
+  },
+  {
+    "path": "pdf_report_template_a4/code.html",
+    "bytes": 32424,
+    "sha256": "77450328ec259f30d35fd242b1ef5a1faed843b03594dc307cf1f9acf8e2c74d"
+  },
+  {
+    "path": "pdf_report_template_a4/screen.png",
+    "bytes": 261071,
+    "sha256": "44654d670d20855aa38336b23f458f9a2d7f9a6918b58ce74b2783273a61abe6"
+  },
+  {
+    "path": "reports_analytics_desktop/code.html",
+    "bytes": 23498,
+    "sha256": "21c26d8299c09110dff5a20c3742d490e5cf2361d07d55608733eff44037b121"
+  },
+  {
+    "path": "reports_analytics_desktop/screen.png",
+    "bytes": 96208,
+    "sha256": "d076725fe4c14f25a0daf374a22c0c756598f99dce15b9f55d99e1308ccbe2b2"
+  },
+  {
+    "path": "system_settings_desktop/code.html",
+    "bytes": 21854,
+    "sha256": "ec5a150ca847c3bec6cdaa7a9f2cc14d43acaad5baaa9663087587620578054d"
+  },
+  {
+    "path": "system_settings_desktop/screen.png",
+    "bytes": 101493,
+    "sha256": "c81ee17a9574c611b1dd43937bd6ac0d86bf638c229ac71050fd2368a9faf92b"
+  },
+  {
+    "path": "user_management_roles_desktop/code.html",
+    "bytes": 23097,
+    "sha256": "1d80d92508116192dc5637ab230ee52c500ab8f86861f57939c893be01836e2d"
+  },
+  {
+    "path": "user_management_roles_desktop/screen.png",
+    "bytes": 103053,
+    "sha256": "2276f010e8a964263bfd8ca2e16adec57b99fae7e5cd180713807b31c4e16e86"
+  }
+]

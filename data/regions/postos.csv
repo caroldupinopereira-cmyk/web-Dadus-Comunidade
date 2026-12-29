@@ -1,0 +1,70 @@
+﻿candidate_id,municipality_id,name_source,source_url,source_page,review_status
+P001,M01,AILEU,https://www.mj.gov.tl/jornal/public/docs/2026/serie_1/SERIE_I_NO_29_B.pdf,4,candidate_pending_review
+P002,M01,REMIXIO,https://www.mj.gov.tl/jornal/public/docs/2026/serie_1/SERIE_I_NO_29_B.pdf,5,candidate_pending_review
+P003,M01,LIQUIDOE,https://www.mj.gov.tl/jornal/public/docs/2026/serie_1/SERIE_I_NO_29_B.pdf,6,candidate_pending_review
+P004,M01,LAULARA,https://www.mj.gov.tl/jornal/public/docs/2026/serie_1/SERIE_I_NO_29_B.pdf,7,candidate_pending_review
+P005,M02,AINARO,https://www.mj.gov.tl/jornal/public/docs/2026/serie_1/SERIE_I_NO_29_B.pdf,8,candidate_pending_review
+P006,M02,MAUBISSE,https://www.mj.gov.tl/jornal/public/docs/2026/serie_1/SERIE_I_NO_29_B.pdf,9,candidate_pending_review
+P007,M02,HATU-BUILICO,https://www.mj.gov.tl/jornal/public/docs/2026/serie_1/SERIE_I_NO_29_B.pdf,11,candidate_pending_review
+P008,M02,HATO-UDO,https://www.mj.gov.tl/jornal/public/docs/2026/serie_1/SERIE_I_NO_29_B.pdf,11,candidate_pending_review
+P009,M04,BAGUIA,https://www.mj.gov.tl/jornal/public/docs/2026/serie_1/SERIE_I_NO_29_B.pdf,13,candidate_pending_review
+P010,M04,BAUCAU,https://www.mj.gov.tl/jornal/public/docs/2026/serie_1/SERIE_I_NO_29_B.pdf,15,candidate_pending_review
+P011,M04,LAGA,https://www.mj.gov.tl/jornal/public/docs/2026/serie_1/SERIE_I_NO_29_B.pdf,17,candidate_pending_review
+P012,M04,QUELICAI,https://www.mj.gov.tl/jornal/public/docs/2026/serie_1/SERIE_I_NO_29_B.pdf,18,candidate_pending_review
+P013,M04,QUELICAI ANTIGU,https://www.mj.gov.tl/jornal/public/docs/2026/serie_1/SERIE_I_NO_29_B.pdf,18,candidate_pending_review
+P014,M04,MATEBIAN,https://www.mj.gov.tl/jornal/public/docs/2026/serie_1/SERIE_I_NO_29_B.pdf,19,candidate_pending_review
+P015,M04,VEMASSE,https://www.mj.gov.tl/jornal/public/docs/2026/serie_1/SERIE_I_NO_29_B.pdf,19,candidate_pending_review
+P016,M04,VENILALE,https://www.mj.gov.tl/jornal/public/docs/2026/serie_1/SERIE_I_NO_29_B.pdf,20,candidate_pending_review
+P017,M05,ATABAE,https://www.mj.gov.tl/jornal/public/docs/2026/serie_1/SERIE_I_NO_29_B.pdf,22,candidate_pending_review
+P018,M05,BOBONARO,https://www.mj.gov.tl/jornal/public/docs/2026/serie_1/SERIE_I_NO_29_B.pdf,23,candidate_pending_review
+P019,M05,MALIANA,https://www.mj.gov.tl/jornal/public/docs/2026/serie_1/SERIE_I_NO_29_B.pdf,25,candidate_pending_review
+P020,M05,CAILACO,https://www.mj.gov.tl/jornal/public/docs/2026/serie_1/SERIE_I_NO_29_B.pdf,26,candidate_pending_review
+P021,M05,LOLOTOE,https://www.mj.gov.tl/jornal/public/docs/2026/serie_1/SERIE_I_NO_29_B.pdf,26,candidate_pending_review
+P022,M05,BALIBO,https://www.mj.gov.tl/jornal/public/docs/2026/serie_1/SERIE_I_NO_29_B.pdf,27,candidate_pending_review
+P023,M06,SUAI,https://www.mj.gov.tl/jornal/public/docs/2026/serie_1/SERIE_I_NO_29_B.pdf,28,candidate_pending_review
+P024,M06,TILOMAR,https://www.mj.gov.tl/jornal/public/docs/2026/serie_1/SERIE_I_NO_29_B.pdf,29,candidate_pending_review
+P025,M06,FATUMEAN,https://www.mj.gov.tl/jornal/public/docs/2026/serie_1/SERIE_I_NO_29_B.pdf,29,candidate_pending_review
+P026,M06,FOHOREM,https://www.mj.gov.tl/jornal/public/docs/2026/serie_1/SERIE_I_NO_29_B.pdf,30,candidate_pending_review
+P027,M06,MAUCÁTAR,https://www.mj.gov.tl/jornal/public/docs/2026/serie_1/SERIE_I_NO_29_B.pdf,30,candidate_pending_review
+P028,M06,ZUMALAI,https://www.mj.gov.tl/jornal/public/docs/2026/serie_1/SERIE_I_NO_29_B.pdf,31,candidate_pending_review
+P029,M06,FATULULIC,https://www.mj.gov.tl/jornal/public/docs/2026/serie_1/SERIE_I_NO_29_B.pdf,32,candidate_pending_review
+P030,M07,VERA CRUZ,https://www.mj.gov.tl/jornal/public/docs/2026/serie_1/SERIE_I_NO_29_B.pdf,33,candidate_pending_review
+P031,M07,METINARO,https://www.mj.gov.tl/jornal/public/docs/2026/serie_1/SERIE_I_NO_29_B.pdf,34,candidate_pending_review
+P032,M07,NAIN FETO,https://www.mj.gov.tl/jornal/public/docs/2026/serie_1/SERIE_I_NO_29_B.pdf,36,candidate_pending_review
+P033,M07,CRISTO REI,https://www.mj.gov.tl/jornal/public/docs/2026/serie_1/SERIE_I_NO_29_B.pdf,38,candidate_pending_review
+P034,M07,DOM ALEIXO,https://www.mj.gov.tl/jornal/public/docs/2026/serie_1/SERIE_I_NO_29_B.pdf,41,candidate_pending_review
+P035,M08,ERMERA,https://www.mj.gov.tl/jornal/public/docs/2026/serie_1/SERIE_I_NO_29_B.pdf,44,candidate_pending_review
+P036,M08,ATSABE,https://www.mj.gov.tl/jornal/public/docs/2026/serie_1/SERIE_I_NO_29_B.pdf,46,candidate_pending_review
+P037,M08,HATULIA A,https://www.mj.gov.tl/jornal/public/docs/2026/serie_1/SERIE_I_NO_29_B.pdf,47,candidate_pending_review
+P038,M08,HATULIA B,https://www.mj.gov.tl/jornal/public/docs/2026/serie_1/SERIE_I_NO_29_B.pdf,48,candidate_pending_review
+P039,M08,RAILACO,https://www.mj.gov.tl/jornal/public/docs/2026/serie_1/SERIE_I_NO_29_B.pdf,49,candidate_pending_review
+P040,M08,LETEFOHO,https://www.mj.gov.tl/jornal/public/docs/2026/serie_1/SERIE_I_NO_29_B.pdf,51,candidate_pending_review
+P041,M09,ILÍOMAR,https://www.mj.gov.tl/jornal/public/docs/2026/serie_1/SERIE_I_NO_29_B.pdf,53,candidate_pending_review
+P042,M09,LOSPALOS,https://www.mj.gov.tl/jornal/public/docs/2026/serie_1/SERIE_I_NO_29_B.pdf,58,candidate_pending_review
+P043,M09,LORÉ,https://www.mj.gov.tl/jornal/public/docs/2026/serie_1/SERIE_I_NO_29_B.pdf,59,candidate_pending_review
+P044,M09,LURO,https://www.mj.gov.tl/jornal/public/docs/2026/serie_1/SERIE_I_NO_29_B.pdf,59,candidate_pending_review
+P045,M09,TUTUALA,https://www.mj.gov.tl/jornal/public/docs/2026/serie_1/SERIE_I_NO_29_B.pdf,60,candidate_pending_review
+P046,M10,BAZARTETE,https://www.mj.gov.tl/jornal/public/docs/2026/serie_1/SERIE_I_NO_29_B.pdf,61,candidate_pending_review
+P047,M10,LIQUICA,https://www.mj.gov.tl/jornal/public/docs/2026/serie_1/SERIE_I_NO_29_B.pdf,63,candidate_pending_review
+P048,M10,MAUBARA,https://www.mj.gov.tl/jornal/public/docs/2026/serie_1/SERIE_I_NO_29_B.pdf,64,candidate_pending_review
+P049,M10,LOES,https://www.mj.gov.tl/jornal/public/docs/2026/serie_1/SERIE_I_NO_29_B.pdf,65,candidate_pending_review
+P050,M11,MANATUTO,https://www.mj.gov.tl/jornal/public/docs/2026/serie_1/SERIE_I_NO_29_B.pdf,66,candidate_pending_review
+P051,M11,LALEIA,https://www.mj.gov.tl/jornal/public/docs/2026/serie_1/SERIE_I_NO_29_B.pdf,66,candidate_pending_review
+P052,M11,LACLO,https://www.mj.gov.tl/jornal/public/docs/2026/serie_1/SERIE_I_NO_29_B.pdf,67,candidate_pending_review
+P053,M11,LACLUBAR,https://www.mj.gov.tl/jornal/public/docs/2026/serie_1/SERIE_I_NO_29_B.pdf,68,candidate_pending_review
+P054,M11,SOIBADA,https://www.mj.gov.tl/jornal/public/docs/2026/serie_1/SERIE_I_NO_29_B.pdf,68,candidate_pending_review
+P055,M11,BARIQUE,https://www.mj.gov.tl/jornal/public/docs/2026/serie_1/SERIE_I_NO_29_B.pdf,69,candidate_pending_review
+P056,M12,SAME,https://www.mj.gov.tl/jornal/public/docs/2026/serie_1/SERIE_I_NO_29_B.pdf,71,candidate_pending_review
+P057,M12,FATUBERLIU,https://www.mj.gov.tl/jornal/public/docs/2026/serie_1/SERIE_I_NO_29_B.pdf,72,candidate_pending_review
+P058,M12,TURISCAI,https://www.mj.gov.tl/jornal/public/docs/2026/serie_1/SERIE_I_NO_29_B.pdf,73,candidate_pending_review
+P059,M12,ALAS,https://www.mj.gov.tl/jornal/public/docs/2026/serie_1/SERIE_I_NO_29_B.pdf,74,candidate_pending_review
+P060,M13,PANTE MACASSAR,https://www.mj.gov.tl/jornal/public/docs/2026/serie_1/SERIE_I_NO_29_B.pdf,75,candidate_pending_review
+P061,M13,NITIBE,https://www.mj.gov.tl/jornal/public/docs/2026/serie_1/SERIE_I_NO_29_B.pdf,76,candidate_pending_review
+P062,M13,OESILO,https://www.mj.gov.tl/jornal/public/docs/2026/serie_1/SERIE_I_NO_29_B.pdf,76,candidate_pending_review
+P063,M13,PASABE,https://www.mj.gov.tl/jornal/public/docs/2026/serie_1/SERIE_I_NO_29_B.pdf,76,candidate_pending_review
+P064,M14,VIQUEQUE,https://www.mj.gov.tl/jornal/public/docs/2026/serie_1/SERIE_I_NO_29_B.pdf,77,candidate_pending_review
+P065,M14,OSSU,https://www.mj.gov.tl/jornal/public/docs/2026/serie_1/SERIE_I_NO_29_B.pdf,79,candidate_pending_review
+P066,M14,UATULARI,https://www.mj.gov.tl/jornal/public/docs/2026/serie_1/SERIE_I_NO_29_B.pdf,82,candidate_pending_review
+P067,M14,UATUCARBAU,https://www.mj.gov.tl/jornal/public/docs/2026/serie_1/SERIE_I_NO_29_B.pdf,85,candidate_pending_review
+P068,M14,LACLUTA,https://www.mj.gov.tl/jornal/public/docs/2026/serie_1/SERIE_I_NO_29_B.pdf,86,candidate_pending_review
+P069,M09,Lautém,https://www.mj.gov.tl/jornal/public/docs/2023/serie_1/SERIE_I_NO_49_D.pdf,38,supplementary_source_candidate

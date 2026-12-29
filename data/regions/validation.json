@@ -1,0 +1,149 @@
+{
+  "status": "structural_checks_passed_with_review_items",
+  "counts": {
+    "top_level_units": 14,
+    "named_postos": 69,
+    "sucos": 472,
+    "aldeias": 2250
+  },
+  "declared_sucos": 472,
+  "declared_aldeias": 2250,
+  "extraction_issues": [],
+  "aldeia_ordinals_exactly_1_to_2250": true,
+  "all_aldeias_have_one_suco": true,
+  "all_sucos_declared_counts_match": true,
+  "duplicate_printed_suco_ordinals": [
+    354
+  ],
+  "missing_printed_suco_ordinals": [
+    344
+  ],
+  "sucos_with_blank_posto": 5,
+  "aldeias_with_blank_posto": 19,
+  "source_pdfs": [
+    {
+      "file": "jornal-2023-49-d-postos.pdf",
+      "bytes": 374644,
+      "sha256": "d7d47842f0fd3b37179df0996c63c619494ba62edf9653747e65b50001837091"
+    },
+    {
+      "file": "jornal-2026-26-d.pdf",
+      "bytes": 313665,
+      "sha256": "e90d703c7068fc8188830fdc8e6bc7211f174bb5b68be95ce23ad6f1a1302799"
+    },
+    {
+      "file": "jornal-2026-29-b-corrected.pdf",
+      "bytes": 341394,
+      "sha256": "c54bb10ffc3b1275c2d28957e296e9402fa79a399c8e1dd8cfaa3f83c5ce77f1"
+    }
+  ],
+  "summary": [
+    {
+      "municipality": "Aileu",
+      "posto_names_found": 4,
+      "sucos": 37,
+      "aldeias": 148,
+      "sucos_with_blank_posto": 0
+    },
+    {
+      "municipality": "Ainaro",
+      "posto_names_found": 4,
+      "sucos": 21,
+      "aldeias": 131,
+      "sucos_with_blank_posto": 0
+    },
+    {
+      "municipality": "Ataúro",
+      "posto_names_found": 0,
+      "sucos": 5,
+      "aldeias": 19,
+      "sucos_with_blank_posto": 5
+    },
+    {
+      "municipality": "Baucau",
+      "posto_names_found": 8,
+      "sucos": 62,
+      "aldeias": 281,
+      "sucos_with_blank_posto": 0
+    },
+    {
+      "municipality": "Bobonaro",
+      "posto_names_found": 6,
+      "sucos": 50,
+      "aldeias": 193,
+      "sucos_with_blank_posto": 0
+    },
+    {
+      "municipality": "Covalima",
+      "posto_names_found": 7,
+      "sucos": 30,
+      "aldeias": 148,
+      "sucos_with_blank_posto": 0
+    },
+    {
+      "municipality": "Díli",
+      "posto_names_found": 5,
+      "sucos": 31,
+      "aldeias": 222,
+      "sucos_with_blank_posto": 0
+    },
+    {
+      "municipality": "Ermera",
+      "posto_names_found": 6,
+      "sucos": 56,
+      "aldeias": 276,
+      "sucos_with_blank_posto": 0
+    },
+    {
+      "municipality": "Lautém",
+      "posto_names_found": 6,
+      "sucos": 34,
+      "aldeias": 151,
+      "sucos_with_blank_posto": 0
+    },
+    {
+      "municipality": "Liquiçá",
+      "posto_names_found": 4,
+      "sucos": 24,
+      "aldeias": 137,
+      "sucos_with_blank_posto": 0
+    },
+    {
+      "municipality": "Manatuto",
+      "posto_names_found": 6,
+      "sucos": 32,
+      "aldeias": 105,
+      "sucos_with_blank_posto": 0
+    },
+    {
+      "municipality": "Manufahi",
+      "posto_names_found": 4,
+      "sucos": 32,
+      "aldeias": 141,
+      "sucos_with_blank_posto": 0
+    },
+    {
+      "municipality": "Oe-Cusse Ambeno",
+      "posto_names_found": 4,
+      "sucos": 20,
+      "aldeias": 64,
+      "sucos_with_blank_posto": 0
+    },
+    {
+      "municipality": "Viqueque",
+      "posto_names_found": 5,
+      "sucos": 38,
+      "aldeias": 234,
+      "sucos_with_blank_posto": 0
+    }
+  ],
+  "production_import_approved": false,
+  "geographic_names_only": true,
+  "application_or_database_changed": false,
+  "independent_foreign_key_checks_passed": true,
+  "candidate_id_uniqueness_passed": true,
+  "csv_json_agreement_passed": true,
+  "original_35_design_files_unchanged": true,
+  "local_document_links_passed": true,
+  "duplicate_names_within_parent": []
+}

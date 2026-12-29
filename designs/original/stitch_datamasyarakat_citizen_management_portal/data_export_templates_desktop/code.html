@@ -1,0 +1,653 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Export Center — DataMasyarakat Timor-Leste</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-primary': '#135B91',
+        'brand-secondary': '#172638',
+        'brand-success': '#16A34A',
+        'brand-warning': '#F59E0B',
+        'brand-error': '#DC2626',
+        'light-primary': '#135B91',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#E9F1FF',
+        'light-on-primary-container': '#003256',
+        'light-secondary': '#172638',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D4E4FC',
+        'light-on-secondary-container': '#0D1C2E',
+        'light-background': '#F5F7FA',
+        'light-on-background': '#0B1C30',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#0B1C30',
+        'light-surface-container-low': '#F8FAFC',
+        'light-surface-container': '#EFF4FF',
+        'light-surface-container-high': '#E2E8F0',
+        'light-on-surface-variant': '#64748B',
+        'light-outline': '#94A3B8',
+        'light-outline-variant': '#E2E8F0',
+        'light-success': '#006E2D',
+        'light-on-success': '#FFFFFF',
+        'light-success-container': '#DCFCE7',
+        'light-on-success-container': '#002109',
+        'light-warning': '#855300',
+        'light-on-warning': '#FFFFFF',
+        'light-warning-container': '#FEF3C7',
+        'light-on-warning-container': '#2A1700',
+        'light-error': '#DC2626',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FEE2E2',
+        'light-on-error-container': '#690005',
+        'dark-primary': '#9BCBFF',
+        'dark-on-primary': '#003256',
+        'dark-primary-container': '#135B91',
+        'dark-on-primary-container': '#E9F1FF',
+        'dark-secondary': '#B8C8DF',
+        'dark-on-secondary': '#172638',
+        'dark-secondary-container': '#233144',
+        'dark-on-secondary-container': '#D4E4FC',
+        'dark-background': '#0B1420',
+        'dark-on-background': '#E2E8F0',
+        'dark-surface': '#111D2D',
+        'dark-on-surface': '#F1F5F9',
+        'dark-surface-container-low': '#162436',
+        'dark-surface-container': '#1B2B3F',
+        'dark-surface-container-high': '#23364D',
+        'dark-on-surface-variant': '#94A3B8',
+        'dark-outline': '#64748B',
+        'dark-outline-variant': '#28394F',
+        'dark-success': '#62DF7D',
+        'dark-on-success': '#003914',
+        'dark-success-container': '#005320',
+        'dark-on-success-container': '#C5FFC8',
+        'dark-warning': '#FFB95F',
+        'dark-on-warning': '#472A00',
+        'dark-warning-container': '#653E00',
+        'dark-on-warning-container': '#FFEEDE',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000B',
+        'dark-on-error-container': '#FFDAD6',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '32px',
+        'page-margin': '24px',
+        'page-margin-mobile': '16px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>[hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-background dark:bg-dark-background text-light-on-background dark:text-dark-on-background font-body antialiased">
+  <div class="min-h-[1024px] flex" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Persistent Collapsible Sidebar (Shell Parity) -->
+    <aside id="sidebar" class="hidden lg:flex w-64 shrink-0 bg-brand-secondary text-light-on-secondary flex-col justify-between min-h-[1024px] border-r border-dark-outline-variant" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div class="flex flex-col gap-gutter-lg p-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm px-2 pt-1">
+          <div class="flex items-center gap-gutter-sm min-w-0">
+            <div class="w-9 h-9 rounded bg-brand-primary text-light-on-primary flex items-center justify-center shrink-0">
+              <i data-lucide="landmark" class="w-5 h-5" aria-hidden="true"></i>
+            </div>
+            <div class="min-w-0">
+              <div data-design-text-token="title-md" class="font-title text-title-md text-light-on-primary">DataMasyarakat</div>
+              <div data-design-text-token="label-sm" class="font-label text-label-sm text-dark-secondary">Timor-Leste</div>
+            </div>
+          </div>
+          <button type="button" aria-label="Toggle sidebar" class="p-1.5 rounded text-dark-secondary hover:text-light-on-primary hover:bg-dark-surface-container shrink-0">
+            <i data-lucide="panel-left-close" class="w-4 h-4"></i>
+          </button>
+        </div>
+
+        <nav aria-label="Primary navigation" class="flex flex-col gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="px-2.5 font-label text-label-sm text-dark-on-surface-variant">Overview</span>
+            <a href="#" class="flex items-center gap-gutter-sm px-2.5 py-2 rounded text-dark-on-background hover:bg-dark-surface-container font-body text-body-md">
+              <i data-lucide="layout-dashboard" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+              <span data-design-text-token="body-md">Dashboard</span>
+            </a>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="px-2.5 font-label text-label-sm text-dark-on-surface-variant">Registry</span>
+            <a href="#" class="flex items-center gap-gutter-sm px-2.5 py-2 rounded text-dark-on-background hover:bg-dark-surface-container font-body text-body-md">
+              <i data-lucide="users" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+              <span data-design-text-token="body-md">Citizens</span>
+            </a>
+            <a href="#" class="flex items-center gap-gutter-sm px-2.5 py-2 rounded text-dark-on-background hover:bg-dark-surface-container font-body text-body-md">
+              <i data-lucide="search" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+              <span data-design-text-token="body-md">Search &amp; lookup</span>
+            </a>
+            <a href="#" class="flex items-center gap-gutter-sm px-2.5 py-2 rounded text-dark-on-background hover:bg-dark-surface-container font-body text-body-md">
+              <i data-lucide="home" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+              <span data-design-text-token="body-md">Households</span>
+            </a>
+            <a href="#" class="flex items-center justify-between gap-gutter-sm px-2.5 py-2 rounded text-dark-on-background hover:bg-dark-surface-container font-body text-body-md">
+              <span class="flex items-center gap-gutter-sm">
+                <i data-lucide="shield-check" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+                <span data-design-text-token="body-md">Verification</span>
+              </span>
+              <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center justify-center min-w-5 h-5 px-1.5 rounded-full bg-light-warning-container text-light-on-warning-container font-label text-label-sm tabular-nums">
+                <span data-design-text-token="label-sm">18</span>
+              </span>
+            </a>
+            <a href="#" class="flex items-center gap-gutter-sm px-2.5 py-2 rounded text-dark-on-background hover:bg-dark-surface-container font-body text-body-md">
+              <i data-lucide="map-pin" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+              <span data-design-text-token="body-md">Regions</span>
+            </a>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="px-2.5 font-label text-label-sm text-dark-on-surface-variant">Governance</span>
+            <a href="#" class="flex items-center gap-gutter-sm px-2.5 py-2 rounded text-dark-on-background hover:bg-dark-surface-container font-body text-body-md">
+              <i data-lucide="bar-chart-3" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+              <span data-design-text-token="body-md">Reports</span>
+            </a>
+            <a href="#" aria-current="page" class="flex items-center gap-gutter-sm px-2.5 py-2 rounded bg-brand-primary text-light-on-primary font-label text-label-lg">
+              <i data-lucide="file-spreadsheet" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+              <span data-design-text-token="label-lg">Export center</span>
+            </a>
+            <a href="#" class="flex items-center gap-gutter-sm px-2.5 py-2 rounded text-dark-on-background hover:bg-dark-surface-container font-body text-body-md">
+              <i data-lucide="user-cog" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+              <span data-design-text-token="body-md">Users &amp; roles</span>
+            </a>
+            <a href="#" class="flex items-center gap-gutter-sm px-2.5 py-2 rounded text-dark-on-background hover:bg-dark-surface-container font-body text-body-md">
+              <i data-lucide="file-clock" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+              <span data-design-text-token="body-md">Audit logs</span>
+            </a>
+            <a href="#" class="flex items-center gap-gutter-sm px-2.5 py-2 rounded text-dark-on-background hover:bg-dark-surface-container font-body text-body-md">
+              <i data-lucide="settings" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+              <span data-design-text-token="body-md">Settings</span>
+            </a>
+          </div>
+        </nav>
+      </div>
+
+      <div class="p-gutter-md border-t border-dark-outline-variant">
+        <div class="flex items-center gap-gutter-sm">
+          <div class="w-9 h-9 rounded-full bg-dark-surface-container-high text-light-on-primary flex items-center justify-center shrink-0 font-label text-label-md">AG</div>
+          <div class="min-w-0">
+            <div data-design-text-token="label-md" class="font-label text-label-md text-light-on-primary truncate">Ana Maria Gusmão</div>
+            <div data-design-text-token="label-sm" class="font-label text-label-sm text-dark-secondary truncate">Díli Municipal Registrar</div>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <div class="flex-1 flex flex-col min-w-0">
+      <!-- Sticky Top Header (Shell Parity) -->
+      <header class="sticky top-0 z-20 min-h-16 bg-light-surface dark:bg-dark-surface border-b border-light-outline-variant dark:border-dark-outline-variant px-page-margin-mobile lg:px-page-margin py-2 flex flex-wrap items-center justify-between gap-gutter-sm">
+        <nav aria-label="Breadcrumb" class="flex items-center gap-gutter-sm">
+          <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Timor-Leste</span>
+          <i data-lucide="chevron-right" class="w-4 h-4 text-light-on-surface-variant dark:text-dark-on-surface-variant" aria-hidden="true"></i>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">Export center</span>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <div class="hidden md:flex items-center gap-gutter-xs px-3 py-1.5 rounded bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant">
+            <i data-lucide="calendar" class="w-4 h-4 text-light-on-surface-variant dark:text-dark-on-surface-variant" aria-hidden="true"></i>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">28 Dec 2026</span>
+          </div>
+
+          <button id="theme-toggle-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle light or dark mode" class="inline-flex items-center justify-center w-9 h-9 rounded bg-light-surface dark:bg-dark-surface text-light-on-surface-variant dark:text-dark-on-surface-variant border border-light-outline-variant dark:border-dark-outline-variant hover:text-light-on-surface dark:hover:text-dark-on-surface">
+            <i data-lucide="moon" class="w-4 h-4 dark:hidden"></i>
+            <i data-lucide="sun" class="w-4 h-4 hidden dark:inline-block"></i>
+          </button>
+
+          <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2 rounded bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-lg whitespace-nowrap">
+            <i data-lucide="user-plus" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+            <span data-design-text-token="label-lg">Register citizen</span>
+          </button>
+        </div>
+      </header>
+
+      <main class="flex-1 p-page-margin-mobile lg:p-page-margin max-w-7xl w-full mx-auto flex flex-col gap-gutter-lg">
+        <!-- Page Header -->
+        <div class="flex flex-col gap-gutter-xs">
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface">Data export &amp; report templates</h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface dark:text-dark-on-surface">
+            Generate standardized PDF administrative reports and structured Excel (.xlsx) datasets filtered by Timor-Leste administrative region.
+          </p>
+        </div>
+
+        <!-- Export Scope & Privacy Parameters -->
+        <section aria-label="Export parameters" class="bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant rounded-md p-gutter-md shadow-sm flex flex-col gap-gutter-md">
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-sm">
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Município scope</span>
+              <select id="export-municipio" class="w-full rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface px-3 py-2 font-body text-body-md text-light-on-surface dark:text-dark-on-surface">
+                <option value="All Municípios" selected>All Municípios (National)</option>
+                <option value="Díli">Díli</option>
+                <option value="Baucau">Baucau</option>
+                <option value="Ermera">Ermera</option>
+                <option value="Bobonaro">Bobonaro</option>
+              </select>
+            </label>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Posto Administrativo</span>
+              <select id="export-posto" class="w-full rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface px-3 py-2 font-body text-body-md text-light-on-surface dark:text-dark-on-surface">
+                <option value="All Postos" selected>All Postos</option>
+                <option value="Dom Aleixo">Dom Aleixo</option>
+                <option value="Vera Cruz">Vera Cruz</option>
+                <option value="Baucau Vila">Baucau Vila</option>
+              </select>
+            </label>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Reporting period</span>
+              <select id="export-period" class="w-full rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface px-3 py-2 font-body text-body-md text-light-on-surface dark:text-dark-on-surface">
+                <option value="Q4 2026" selected>Q4 2026 (Oct – Dec 2026)</option>
+                <option value="Full Year 2026">Full Year 2026</option>
+                <option value="December 2026">December 2026</option>
+              </select>
+            </label>
+
+            <div class="flex flex-col justify-end pb-1">
+              <label class="inline-flex items-center gap-gutter-sm cursor-pointer">
+                <input id="export-mask-pii" type="checkbox" checked class="rounded border-light-outline dark:border-dark-outline text-light-primary dark:text-dark-primary bg-light-surface dark:bg-dark-surface">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Mask BI &amp; Número Eleitoral</span>
+              </label>
+            </div>
+          </div>
+        </section>
+
+        <!-- Queued Notification Banner -->
+        <div id="export-banner" hidden role="status" class="bg-light-success-container dark:bg-dark-success-container text-light-on-success-container dark:text-dark-on-success-container border border-light-success dark:border-dark-success rounded-md px-gutter-md py-3 flex items-center justify-between gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm">
+            <i data-lucide="check-circle-2" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+            <span id="export-banner-text" data-design-text-token="label-lg" class="font-label text-label-lg">Template prepared for export.</span>
+          </div>
+          <button id="dismiss-export-banner" type="button" class="font-label text-label-sm underline">Dismiss</button>
+        </div>
+
+        <!-- Custom Report & Data Export Builders: PDF vs Excel -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-lg items-stretch">
+          <!-- Custom PDF Report Builder -->
+          <section aria-label="Custom PDF report builder" class="bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant rounded-md p-gutter-md lg:p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between gap-gutter-sm border-b border-light-outline-variant dark:border-dark-outline-variant pb-3">
+                <div class="flex items-center gap-gutter-sm">
+                  <div class="w-9 h-9 rounded bg-light-error-container dark:bg-dark-error-container text-light-on-error-container dark:text-dark-on-error-container flex items-center justify-center shrink-0">
+                    <i data-lucide="file-text" class="w-5 h-5" aria-hidden="true"></i>
+                  </div>
+                  <div>
+                    <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Custom PDF report builder</h2>
+                    <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Choose sections and layout for your PDF report</p>
+                  </div>
+                </div>
+                <span data-design-text-token="label-sm" class="px-2.5 py-0.5 rounded-full bg-light-error-container dark:bg-dark-error-container text-light-on-error-container dark:text-dark-on-error-container font-label text-label-sm whitespace-nowrap">PDF · A4</span>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-sm">
+                <label class="sm:col-span-2 flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Report title</span>
+                  <input id="pdf-report-title" type="text" value="Q4 2026 Municipal Population &amp; Verification Report" class="w-full rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface px-3 py-2 font-body text-body-md text-light-on-surface dark:text-dark-on-surface">
+                </label>
+                <label class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Orientation</span>
+                  <select id="pdf-orientation" class="w-full rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface px-3 py-2 font-body text-body-md text-light-on-surface dark:text-dark-on-surface">
+                    <option value="Portrait A4" selected>Portrait A4</option>
+                    <option value="Landscape A4">Landscape A4</option>
+                  </select>
+                </label>
+              </div>
+
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Include report sections</span>
+                  <span id="pdf-section-count" data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary dark:text-dark-primary tabular-nums">3 of 4 sections</span>
+                </div>
+                <div class="grid grid-cols-1 gap-gutter-xs">
+                  <label class="p-2.5 rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-low flex items-start gap-gutter-sm cursor-pointer">
+                    <input type="checkbox" checked value="Executive KPI Summary" class="pdf-section-cb mt-0.5 rounded border-light-outline dark:border-dark-outline text-light-primary dark:text-dark-primary">
+                    <span class="flex flex-col">
+                      <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Executive KPI summary</span>
+                      <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Total citizens, households, and verification rate</span>
+                    </span>
+                  </label>
+
+                  <label class="p-2.5 rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-low flex items-start gap-gutter-sm cursor-pointer">
+                    <input type="checkbox" checked value="Município to Suco Breakdown" class="pdf-section-cb mt-0.5 rounded border-light-outline dark:border-dark-outline text-light-primary dark:text-dark-primary">
+                    <span class="flex flex-col">
+                      <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Município → Posto → Suco breakdown</span>
+                      <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Neutral demographic totals without political profiling</span>
+                    </span>
+                  </label>
+
+                  <label class="p-2.5 rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-low flex items-start gap-gutter-sm cursor-pointer">
+                    <input type="checkbox" checked value="Verification &amp; Duplicate Audit" class="pdf-section-cb mt-0.5 rounded border-light-outline dark:border-dark-outline text-light-primary dark:text-dark-primary">
+                    <span class="flex flex-col">
+                      <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Verification &amp; duplicate resolution audit</span>
+                      <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Verified vs. pending records and officer activity</span>
+                    </span>
+                  </label>
+
+                  <label class="p-2.5 rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-low flex items-start gap-gutter-sm cursor-pointer">
+                    <input type="checkbox" value="Aldeia Household Density" class="pdf-section-cb mt-0.5 rounded border-light-outline dark:border-dark-outline text-light-primary dark:text-dark-primary">
+                    <span class="flex flex-col">
+                      <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Aldeia-level household density table</span>
+                      <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Detailed appendix with average household size per Aldeia</span>
+                    </span>
+                  </label>
+                </div>
+              </div>
+            </div>
+
+            <div class="pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between gap-gutter-sm">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Includes Ministry header &amp; signature block</span>
+              <button id="generate-custom-pdf-btn" type="button" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-md whitespace-nowrap shrink-0">
+                <i data-lucide="file-down" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+                <span data-design-text-token="label-md">Generate custom PDF</span>
+              </button>
+            </div>
+          </section>
+
+          <!-- Custom Excel Data Column Builder -->
+          <section aria-label="Custom Excel data builder" class="bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant rounded-md p-gutter-md lg:p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between gap-gutter-sm border-b border-light-outline-variant dark:border-dark-outline-variant pb-3">
+                <div class="flex items-center gap-gutter-sm">
+                  <div class="w-9 h-9 rounded bg-light-success-container dark:bg-dark-success-container text-light-on-success-container dark:text-dark-on-success-container flex items-center justify-center shrink-0">
+                    <i data-lucide="sheet" class="w-5 h-5" aria-hidden="true"></i>
+                  </div>
+                  <div>
+                    <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Custom Excel (.xlsx) data builder</h2>
+                    <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Pick the dataset and exact columns to export</p>
+                  </div>
+                </div>
+                <span data-design-text-token="label-sm" class="px-2.5 py-0.5 rounded-full bg-light-success-container dark:bg-dark-success-container text-light-on-success-container dark:text-dark-on-success-container font-label text-label-sm whitespace-nowrap">Excel · XLSX</span>
+              </div>
+
+              <label class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Source dataset</span>
+                <select id="xlsx-dataset" class="w-full rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface px-3 py-2 font-body text-body-md text-light-on-surface dark:text-dark-on-surface">
+                  <option value="Citizen Registry" selected>Citizen Registry (Individuals)</option>
+                  <option value="Household Directory">Household Master Directory</option>
+                  <option value="Verification Queue">Verification &amp; Audit Queue</option>
+                </select>
+              </label>
+
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Select columns to export</span>
+                  <span id="xlsx-col-count" data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary dark:text-dark-primary tabular-nums">6 of 8 columns</span>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-xs">
+                  <label class="p-2.5 rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-low flex items-center gap-gutter-sm cursor-pointer">
+                    <input type="checkbox" checked value="Full Name" class="xlsx-col-cb rounded border-light-outline dark:border-dark-outline text-light-primary dark:text-dark-primary">
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Full name</span>
+                  </label>
+
+                  <label class="p-2.5 rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-low flex items-center gap-gutter-sm cursor-pointer">
+                    <input type="checkbox" checked value="BI Number" class="xlsx-col-cb rounded border-light-outline dark:border-dark-outline text-light-primary dark:text-dark-primary">
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Bilhete de Identidade</span>
+                  </label>
+
+                  <label class="p-2.5 rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-low flex items-center gap-gutter-sm cursor-pointer">
+                    <input type="checkbox" checked value="Número Eleitoral" class="xlsx-col-cb rounded border-light-outline dark:border-dark-outline text-light-primary dark:text-dark-primary">
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Número Eleitoral</span>
+                  </label>
+
+                  <label class="p-2.5 rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-low flex items-center gap-gutter-sm cursor-pointer">
+                    <input type="checkbox" checked value="DOB &amp; Gender" class="xlsx-col-cb rounded border-light-outline dark:border-dark-outline text-light-primary dark:text-dark-primary">
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Date of birth &amp; gender</span>
+                  </label>
+
+                  <label class="p-2.5 rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-low flex items-center gap-gutter-sm cursor-pointer">
+                    <input type="checkbox" checked value="Município &amp; Posto" class="xlsx-col-cb rounded border-light-outline dark:border-dark-outline text-light-primary dark:text-dark-primary">
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Município &amp; Posto</span>
+                  </label>
+
+                  <label class="p-2.5 rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-low flex items-center gap-gutter-sm cursor-pointer">
+                    <input type="checkbox" checked value="Suco &amp; Aldeia" class="xlsx-col-cb rounded border-light-outline dark:border-dark-outline text-light-primary dark:text-dark-primary">
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Suco &amp; Aldeia</span>
+                  </label>
+
+                  <label class="p-2.5 rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-low flex items-center gap-gutter-sm cursor-pointer">
+                    <input type="checkbox" value="Household ID" class="xlsx-col-cb rounded border-light-outline dark:border-dark-outline text-light-primary dark:text-dark-primary">
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Household ID &amp; role</span>
+                  </label>
+
+                  <label class="p-2.5 rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-low flex items-center gap-gutter-sm cursor-pointer">
+                    <input type="checkbox" value="Verification Status" class="xlsx-col-cb rounded border-light-outline dark:border-dark-outline text-light-primary dark:text-dark-primary">
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Verification status</span>
+                  </label>
+                </div>
+              </div>
+            </div>
+
+            <div class="pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between gap-gutter-sm">
+              <button id="select-all-cols-btn" type="button" class="font-label text-label-sm text-light-primary dark:text-dark-primary hover:underline">Toggle all columns</button>
+              <button id="generate-custom-xlsx-btn" type="button" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-md hover:bg-light-surface-container whitespace-nowrap shrink-0">
+                <i data-lucide="file-spreadsheet" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+                <span data-design-text-token="label-md">Export custom Excel</span>
+              </button>
+            </div>
+          </section>
+        </div>
+
+        <!-- Recent Export History Table -->
+        <section data-component-id="table-interactive" data-component-type="table" data-component-variant="interactive" class="bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant rounded-md overflow-hidden shadow-sm">
+          <div class="px-gutter-md py-3 bg-light-surface-container-low dark:bg-dark-surface-container-low border-b border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between gap-gutter-sm">
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Recent export log</h2>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Audited under data governance policy</span>
+          </div>
+
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead class="bg-light-surface-container-low dark:bg-dark-surface-container-low border-b border-light-outline-variant dark:border-dark-outline-variant">
+                <tr>
+                  <th scope="col" class="px-gutter-md py-3 font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                    <span data-design-text-token="label-md">Template</span>
+                  </th>
+                  <th scope="col" class="px-gutter-md py-3 font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                    <span data-design-text-token="label-md">Format</span>
+                  </th>
+                  <th scope="col" class="px-gutter-md py-3 font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                    <span data-design-text-token="label-md">Scope</span>
+                  </th>
+                  <th scope="col" class="px-gutter-md py-3 font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                    <span data-design-text-token="label-md">Generated</span>
+                  </th>
+                  <th scope="col" class="px-gutter-md py-3 font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                    <span data-design-text-token="label-md">Status</span>
+                  </th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-light-outline-variant dark:divide-dark-outline-variant">
+                <tr class="hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-low">
+                  <td class="px-gutter-md py-3 font-body text-body-md text-light-on-surface dark:text-dark-on-surface">
+                    <span data-design-text-token="body-md">Municipal Population &amp; Household Summary</span>
+                  </td>
+                  <td class="px-gutter-md py-3">
+                    <span data-design-text-token="label-sm" class="px-2 py-0.5 rounded bg-light-error-container dark:bg-dark-error-container text-light-on-error-container dark:text-dark-on-error-container font-label text-label-sm">PDF</span>
+                  </td>
+                  <td class="px-gutter-md py-3 font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                    <span data-design-text-token="body-md">Díli · Q4 2026</span>
+                  </td>
+                  <td class="px-gutter-md py-3 font-mono text-mono-md text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">
+                    <span data-design-text-token="mono-md">28 Dec 2026, 09:14</span>
+                  </td>
+                  <td class="px-gutter-md py-3">
+                    <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full whitespace-nowrap bg-light-success-container dark:bg-dark-success-container text-light-on-success-container dark:text-dark-on-success-container font-label text-label-sm">
+                      <i data-lucide="check-circle-2" class="w-3.5 h-3.5" aria-hidden="true"></i>
+                      <span data-design-text-token="label-sm">Ready</span>
+                    </span>
+                  </td>
+                </tr>
+
+                <tr class="hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-low">
+                  <td class="px-gutter-md py-3 font-body text-body-md text-light-on-surface dark:text-dark-on-surface">
+                    <span data-design-text-token="body-md">Citizen Registry Dataset (Masked PII)</span>
+                  </td>
+                  <td class="px-gutter-md py-3">
+                    <span data-design-text-token="label-sm" class="px-2 py-0.5 rounded bg-light-success-container dark:bg-dark-success-container text-light-on-success-container dark:text-dark-on-success-container font-label text-label-sm">XLSX</span>
+                  </td>
+                  <td class="px-gutter-md py-3 font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                    <span data-design-text-token="body-md">All Municípios · Q4 2026</span>
+                  </td>
+                  <td class="px-gutter-md py-3 font-mono text-mono-md text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">
+                    <span data-design-text-token="mono-md">27 Dec 2026, 16:42</span>
+                  </td>
+                  <td class="px-gutter-md py-3">
+                    <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full whitespace-nowrap bg-light-success-container dark:bg-dark-success-container text-light-on-success-container dark:text-dark-on-success-container font-label text-label-sm">
+                      <i data-lucide="check-circle-2" class="w-3.5 h-3.5" aria-hidden="true"></i>
+                      <span data-design-text-token="label-sm">Ready</span>
+                    </span>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      lucide.createIcons();
+      document.getElementById('theme-toggle-btn')?.addEventListener('click', () => {
+        document.documentElement.classList.toggle('dark');
+      });
+
+      const banner = document.getElementById('export-banner');
+      const bannerText = document.getElementById('export-banner-text');
+      const pdfCbs = Array.from(document.querySelectorAll('.pdf-section-cb'));
+      const xlsxCbs = Array.from(document.querySelectorAll('.xlsx-col-cb'));
+      const pdfCountEl = document.getElementById('pdf-section-count');
+      const xlsxCountEl = document.getElementById('xlsx-col-count');
+      const logTbody = document.querySelector('tbody');
+
+      function updateCounts() {
+        const pdfChecked = pdfCbs.filter((cb) => cb.checked).length;
+        const xlsxChecked = xlsxCbs.filter((cb) => cb.checked).length;
+        if (pdfCountEl) pdfCountEl.textContent = `${pdfChecked} of ${pdfCbs.length} sections`;
+        if (xlsxCountEl) xlsxCountEl.textContent = `${xlsxChecked} of ${xlsxCbs.length} columns`;
+      }
+
+      pdfCbs.forEach((cb) => cb.addEventListener('change', updateCounts));
+      xlsxCbs.forEach((cb) => cb.addEventListener('change', updateCounts));
+
+      document.getElementById('select-all-cols-btn')?.addEventListener('click', () => {
+        const allChecked = xlsxCbs.every((cb) => cb.checked);
+        xlsxCbs.forEach((cb) => { cb.checked = !allChecked; });
+        updateCounts();
+      });
+
+      function addLogRow(title, format, scope) {
+        if (!logTbody) return;
+        const isPdf = format === 'PDF';
+        const badgeCls = isPdf
+          ? 'bg-light-error-container dark:bg-dark-error-container text-light-on-error-container dark:text-dark-on-error-container'
+          : 'bg-light-success-container dark:bg-dark-success-container text-light-on-success-container dark:text-dark-on-success-container';
+        const tr = document.createElement('tr');
+        tr.className = 'hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-low';
+        tr.innerHTML = `
+          <td class="px-gutter-md py-3 font-body text-body-md text-light-on-surface dark:text-dark-on-surface"><span data-design-text-token="body-md">${title}</span></td>
+          <td class="px-gutter-md py-3"><span data-design-text-token="label-sm" class="px-2 py-0.5 rounded ${badgeCls} font-label text-label-sm">${format}</span></td>
+          <td class="px-gutter-md py-3 font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant"><span data-design-text-token="body-md">${scope}</span></td>
+          <td class="px-gutter-md py-3 font-mono text-mono-md text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums"><span data-design-text-token="mono-md">Just now</span></td>
+          <td class="px-gutter-md py-3"><span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full whitespace-nowrap bg-light-success-container dark:bg-dark-success-container text-light-on-success-container dark:text-dark-on-success-container font-label text-label-sm">Ready</span></td>
+        `;
+        logTbody.prepend(tr);
+      }
+
+      document.getElementById('generate-custom-pdf-btn')?.addEventListener('click', () => {
+        const selected = pdfCbs.filter((cb) => cb.checked).map((cb) => cb.value);
+        const title = document.getElementById('pdf-report-title')?.value || 'Custom PDF Report';
+        const orient = document.getElementById('pdf-orientation')?.value || 'Portrait A4';
+        const mun = document.getElementById('export-municipio')?.value || 'All Municípios';
+        if (bannerText) {
+          bannerText.textContent = selected.length
+            ? `Custom PDF "${title}" (${orient}) compiled with ${selected.length} section(s): ${selected.join(', ')}.`
+            : 'Please select at least one section for the PDF report.';
+        }
+        banner?.removeAttribute('hidden');
+        if (selected.length) addLogRow(title, 'PDF', `${mun} · ${selected.length} sections`);
+      });
+
+      document.getElementById('generate-custom-xlsx-btn')?.addEventListener('click', () => {
+        const selected = xlsxCbs.filter((cb) => cb.checked).map((cb) => cb.value);
+        const dataset = document.getElementById('xlsx-dataset')?.value || 'Citizen Registry';
+        const mun = document.getElementById('export-municipio')?.value || 'All Municípios';
+        if (bannerText) {
+          bannerText.textContent = selected.length
+            ? `Custom Excel (.xlsx) for ${dataset} exported with ${selected.length} column(s): ${selected.join(', ')}.`
+            : 'Please select at least one data column to export.';
+        }
+        banner?.removeAttribute('hidden');
+        if (selected.length) addLogRow(`${dataset} (Custom)`, 'XLSX', `${mun} · ${selected.length} cols`);
+      });
+
+      document.getElementById('dismiss-export-banner')?.addEventListener('click', () => {
+        banner?.setAttribute('hidden', '');
+      });
+    });
+  </script>
+
+
+</body></html>

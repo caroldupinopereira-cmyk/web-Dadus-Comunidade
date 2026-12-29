@@ -1,0 +1,12 @@
+{
+  "source_file_count": 35,
+  "extracted_file_count": 35,
+  "html_count": 17,
+  "png_count": 17,
+  "markdown_count": 1,
+  "byte_comparison_passed": true,
+  "mismatched_files": [],
+  "broken_document_links": [],
+  "application_tests": "Not run: Phase 1 only; no application exists.",
+  "browser_runtime_tests": "Not run: static source and supplied screenshot review only."
+}
