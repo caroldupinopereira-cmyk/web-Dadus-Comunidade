@@ -10,11 +10,11 @@
             <table class="min-w-full divide-y divide-slate-200 dark:divide-[#28394F] text-sm">
                 <thead class="bg-slate-50 dark:bg-[#162436] text-xs uppercase text-slate-500 dark:text-slate-400">
                     <tr>
-                        <th class="px-4 py-3 text-left">Kodigu Agregadu</th>
-                        <th class="px-4 py-3 text-left">Xefe Família</th>
-                        <th class="px-4 py-3 text-left">Rejiaun</th>
-                        <th class="px-4 py-3 text-left">Membru Ativu</th>
-                        <th class="px-4 py-3 text-left">Status</th>
+                        <th class="px-4 py-3 text-left">{{ __('ui.household_code') }}</th>
+                        <th class="px-4 py-3 text-left">{{ __('ui.household_head') }}</th>
+                        <th class="px-4 py-3 text-left">{{ __('ui.region') }}</th>
+                        <th class="px-4 py-3 text-left">{{ __('ui.active_members') }}</th>
+                        <th class="px-4 py-3 text-left">{{ __('ui.status') }}</th>
                     </tr>
                 </thead>
                 <tbody class="divide-y divide-slate-200 dark:divide-[#28394F]">

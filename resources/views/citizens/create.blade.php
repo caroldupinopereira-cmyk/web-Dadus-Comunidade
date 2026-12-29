@@ -5,9 +5,8 @@
 
 @section('content')
 <div class="max-w-3xl mx-auto rounded-xl bg-white dark:bg-[#111D2D] border border-slate-200 dark:border-[#28394F] p-6 space-y-6">
-    <!-- 4-Stage Step Indicator -->
     <ol class="grid grid-cols-4 gap-2 text-xs font-medium" aria-label="Registration stages">
-        @foreach ([1 => '1. Identidade', 2 => '2. Rejiaun', 3 => '3. Agregadu', 4 => '4. Revizaun'] as $idx => $label)
+        @foreach ([1 => __('ui.stage_identity'), 2 => __('ui.stage_region'), 3 => __('ui.stage_household'), 4 => __('ui.stage_review')] as $idx => $label)
             <li data-step-pill="{{ $idx }}" class="rounded-lg px-3 py-2 text-center border {{ $idx === 1 ? 'bg-[#135B91] text-white border-[#135B91]' : 'border-slate-200 dark:border-[#28394F] text-slate-500' }}">
                 {{ $label }}
             </li>
@@ -17,89 +16,86 @@
     <form id="citizen-wizard-form" method="POST" action="{{ route('citizens.store') }}" class="space-y-6">
         @csrf
 
-        <!-- Stage 1: Identity -->
         <section data-step="1" class="space-y-4">
-            <h2 class="text-base font-semibold">1. Dadus Identidade</h2>
+            <h2 class="text-base font-semibold">{{ __('ui.identity_data') }}</h2>
             <div>
-                <label for="legal_name" class="block text-sm font-medium mb-1">Naran Legál *</label>
+                <label for="legal_name" class="block text-sm font-medium mb-1">{{ __('ui.legal_name') }} *</label>
                 <input id="legal_name" name="legal_name" type="text" value="{{ old('legal_name') }}" required class="w-full rounded-lg border border-slate-300 dark:border-[#28394F] bg-white dark:bg-[#162436] px-3 py-2 text-sm">
             </div>
             <div class="grid sm:grid-cols-2 gap-4">
                 <div>
-                    <label for="dob" class="block text-sm font-medium mb-1">Data Moris (DOB)</label>
+                    <label for="dob" class="block text-sm font-medium mb-1">{{ __('ui.dob_label') }}</label>
                     <input id="dob" name="dob" type="date" value="{{ old('dob') }}" class="w-full rounded-lg border border-slate-300 dark:border-[#28394F] bg-white dark:bg-[#162436] px-3 py-2 text-sm">
                 </div>
                 <div>
-                    <label for="gender" class="block text-sm font-medium mb-1">Jéneru (Opsionál)</label>
+                    <label for="gender" class="block text-sm font-medium mb-1">{{ __('ui.gender_optional') }}</label>
                     <select id="gender" name="gender" class="w-full rounded-lg border border-slate-300 dark:border-[#28394F] bg-white dark:bg-[#162436] px-3 py-2 text-sm">
                         <option value="">—</option>
-                        <option value="M" @selected(old('gender') === 'M')>Mane</option>
-                        <option value="F" @selected(old('gender') === 'F')>Feto</option>
-                        <option value="unknown" @selected(old('gender') === 'unknown')>La hatene</option>
+                        <option value="M" @selected(old('gender') === 'M')>{{ __('ui.gender_male') }}</option>
+                        <option value="F" @selected(old('gender') === 'F')>{{ __('ui.gender_female') }}</option>
+                        <option value="unknown" @selected(old('gender') === 'unknown')>{{ __('ui.gender_unknown') }}</option>
                     </select>
                 </div>
             </div>
             <div class="flex items-center gap-2">
                 <input id="dob_unknown" name="dob_unknown" type="checkbox" value="1" @checked(old('dob_unknown')) class="rounded border-slate-300">
-                <label for="dob_unknown" class="text-sm">Data moris la hatene (presiza razaun)</label>
+                <label for="dob_unknown" class="text-sm">{{ __('ui.dob_unknown_check') }}</label>
             </div>
             <div>
-                <label for="dob_unknown_reason" class="block text-sm font-medium mb-1">Razaun DOB la hatene</label>
+                <label for="dob_unknown_reason" class="block text-sm font-medium mb-1">{{ __('ui.dob_unknown_reason') }}</label>
                 <input id="dob_unknown_reason" name="dob_unknown_reason" type="text" value="{{ old('dob_unknown_reason') }}" class="w-full rounded-lg border border-slate-300 dark:border-[#28394F] bg-white dark:bg-[#162436] px-3 py-2 text-sm">
             </div>
             <div class="grid sm:grid-cols-2 gap-4">
                 <div>
-                    <label for="bi_number" class="block text-sm font-medium mb-1">BI (Se iha)</label>
+                    <label for="bi_number" class="block text-sm font-medium mb-1">{{ __('ui.bi_if_available') }}</label>
                     <input id="bi_number" name="bi_number" type="text" value="{{ old('bi_number') }}" class="w-full rounded-lg border border-slate-300 dark:border-[#28394F] bg-white dark:bg-[#162436] px-3 py-2 text-sm font-mono-code">
                 </div>
                 <div>
-                    <label for="phone" class="block text-sm font-medium mb-1">Telefone (Opsionál)</label>
+                    <label for="phone" class="block text-sm font-medium mb-1">{{ __('ui.phone_optional') }}</label>
                     <input id="phone" name="phone" type="text" value="{{ old('phone') }}" class="w-full rounded-lg border border-slate-300 dark:border-[#28394F] bg-white dark:bg-[#162436] px-3 py-2 text-sm">
                 </div>
             </div>
         </section>
 
-        <!-- Stage 2: Region Hierarchy -->
         <section data-step="2" class="hidden space-y-4">
-            <h2 class="text-base font-semibold">2. Rejiaun Administrativa</h2>
+            <h2 class="text-base font-semibold">{{ __('ui.region_data') }}</h2>
             <div class="grid sm:grid-cols-2 gap-4">
                 <div>
-                    <label for="wiz_municipality" class="block text-sm font-medium mb-1">Município / Otoritas *</label>
+                    <label for="wiz_municipality" class="block text-sm font-medium mb-1">{{ __('ui.municipality_authority') }} *</label>
                     <select id="wiz_municipality" name="municipality_id" required class="w-full rounded-lg border border-slate-300 dark:border-[#28394F] bg-white dark:bg-[#162436] px-3 py-2 text-sm">
-                        <option value="">Hili Município...</option>
+                        <option value="">{{ __('ui.select_municipality') }}</option>
                         @foreach ($municipalities as $m)
                             <option value="{{ $m->id }}">{{ $m->name_source }}</option>
                         @endforeach
                     </select>
                 </div>
                 <div>
-                    <label for="wiz_posto" class="block text-sm font-medium mb-1">Posto Administrativo (mamuk ba Ataúro)</label>
+                    <label for="wiz_posto" class="block text-sm font-medium mb-1">{{ __('ui.posto_blank_atauro') }}</label>
                     <select id="wiz_posto" name="posto_id" class="w-full rounded-lg border border-slate-300 dark:border-[#28394F] bg-white dark:bg-[#162436] px-3 py-2 text-sm">
                         <option value="">—</option>
                     </select>
                 </div>
                 <div>
-                    <label for="wiz_suco" class="block text-sm font-medium mb-1">Suco *</label>
+                    <label for="wiz_suco" class="block text-sm font-medium mb-1">{{ __('ui.suco') }} *</label>
                     <select id="wiz_suco" name="suco_id" required class="w-full rounded-lg border border-slate-300 dark:border-[#28394F] bg-white dark:bg-[#162436] px-3 py-2 text-sm">
-                        <option value="">Hili Suco...</option>
+                        <option value="">{{ __('ui.select_suco') }}</option>
                     </select>
                 </div>
                 <div>
-                    <label for="wiz_aldeia" class="block text-sm font-medium mb-1">Aldeia *</label>
+                    <label for="wiz_aldeia" class="block text-sm font-medium mb-1">{{ __('ui.aldeia') }} *</label>
                     <select id="wiz_aldeia" name="aldeia_id" required class="w-full rounded-lg border border-slate-300 dark:border-[#28394F] bg-white dark:bg-[#162436] px-3 py-2 text-sm">
-                        <option value="">Hili Aldeia...</option>
+                        <option value="">{{ __('ui.select_aldeia') }}</option>
                     </select>
                 </div>
             </div>
         </section>
 
-        <!-- Stage 3: Household -->
         <section data-step="3" class="hidden space-y-4">
-            <h2 class="text-base font-semibold">3. Agregadu Familiár</h2>
+            <h2 class="text-base font-semibold">{{ __('ui.household_data') }}</h2>
             <div>
-                <label for="household_id" class="block text-sm font-medium mb-1">Asosia ba Agregadu Ezistente (Opsionál)</label>
+                <label for="household_id" class="block text-sm font-medium mb-1">{{ __('ui.associate_household') }}</label>
                 <select id="household_id" name="household_id" class="w-full rounded-lg border border-slate-300 dark:border-[#28394F] bg-white dark:bg-[#162436] px-3 py-2 text-sm">
-                    <option value="">— La hili —</option>
+                    <option value="">{{ __('ui.not_selected') }}</option>
                     @foreach ($households as $hh)
                         <option value="{{ $hh->id }}">{{ $hh->household_code }}</option>
                     @endforeach
@@ -107,29 +103,28 @@
             </div>
             <div class="flex items-center gap-2">
                 <input id="create_household" name="create_household" type="checkbox" value="1" class="rounded border-slate-300">
-                <label for="create_household" class="text-sm">Kria agregadu foun nu'udar Xefe Família</label>
+                <label for="create_household" class="text-sm">{{ __('ui.create_new_household_head') }}</label>
             </div>
             <div>
-                <label for="role_in_household" class="block text-sm font-medium mb-1">Papél iha Agregadu</label>
+                <label for="role_in_household" class="block text-sm font-medium mb-1">{{ __('ui.role_in_household') }}</label>
                 <select id="role_in_household" name="role_in_household" class="w-full rounded-lg border border-slate-300 dark:border-[#28394F] bg-white dark:bg-[#162436] px-3 py-2 text-sm">
-                    <option value="other">Membru Seluk</option>
-                    <option value="head">Xefe Família</option>
-                    <option value="spouse">Kaben-na'in</option>
-                    <option value="child">Oan</option>
+                    <option value="other">{{ __('ui.role_other') }}</option>
+                    <option value="head">{{ __('ui.role_head') }}</option>
+                    <option value="spouse">{{ __('ui.role_spouse') }}</option>
+                    <option value="child">{{ __('ui.role_child') }}</option>
                 </select>
             </div>
         </section>
 
-        <!-- Stage 4: Review -->
         <section data-step="4" class="hidden space-y-4">
-            <h2 class="text-base font-semibold">4. Revizaun molok Submete</h2>
+            <h2 class="text-base font-semibold">{{ __('ui.review_before_submit') }}</h2>
             <div id="wizard-summary" class="rounded-lg bg-slate-50 dark:bg-[#162436] p-4 text-sm space-y-2"></div>
         </section>
 
         <div class="flex items-center justify-between pt-4 border-t border-slate-200 dark:border-[#28394F]">
-            <button type="button" id="wiz-prev" class="hidden rounded-lg border border-slate-300 dark:border-[#28394F] px-4 py-2 text-sm">Fila</button>
+            <button type="button" id="wiz-prev" class="hidden rounded-lg border border-slate-300 dark:border-[#28394F] px-4 py-2 text-sm">{{ __('ui.back') }}</button>
             <div class="ml-auto flex gap-2">
-                <button type="button" id="wiz-next" class="rounded-lg bg-[#135B91] text-white px-4 py-2 text-sm font-medium">Kontinua</button>
+                <button type="button" id="wiz-next" class="rounded-lg bg-[#135B91] text-white px-4 py-2 text-sm font-medium">{{ __('ui.continue') }}</button>
                 <button type="submit" id="wiz-submit" class="hidden rounded-lg bg-[#006E2D] text-white px-4 py-2 text-sm font-medium">{{ __('ui.submit') }}</button>
             </div>
         </div>
@@ -163,11 +158,11 @@
             const summary = document.getElementById('wizard-summary');
             summary.replaceChildren();
             const rows = [
-                ['Naran', document.getElementById('legal_name').value],
-                ['DOB', document.getElementById('dob_unknown').checked ? 'Unknown' : document.getElementById('dob').value],
-                ['Município', document.getElementById('wiz_municipality').selectedOptions[0]?.text || '—'],
-                ['Suco', document.getElementById('wiz_suco').selectedOptions[0]?.text || '—'],
-                ['Aldeia', document.getElementById('wiz_aldeia').selectedOptions[0]?.text || '—'],
+                [@json(__('ui.legal_name')), document.getElementById('legal_name').value],
+                [@json(__('ui.dob_label')), document.getElementById('dob_unknown').checked ? @json(__('ui.gender_unknown')) : document.getElementById('dob').value],
+                [@json(__('ui.municipality_authority')), document.getElementById('wiz_municipality').selectedOptions[0]?.text || '—'],
+                [@json(__('ui.suco')), document.getElementById('wiz_suco').selectedOptions[0]?.text || '—'],
+                [@json(__('ui.aldeia')), document.getElementById('wiz_aldeia').selectedOptions[0]?.text || '—'],
             ];
             rows.forEach(([k, v]) => {
                 const p = document.createElement('p');
@@ -196,8 +191,8 @@
     }
 
     async function loadSucos(munId, postoId) {
-        resetSelect(sucoSel, 'Hili Suco...');
-        resetSelect(aldeiaSel, 'Hili Aldeia...');
+        resetSelect(sucoSel, @json(__('ui.select_suco')));
+        resetSelect(aldeiaSel, @json(__('ui.select_aldeia')));
         if (!munId) return;
         const url = `/regions/${munId}/sucos` + (postoId ? `?posto_id=${postoId}` : '');
         const res = await fetch(url);
@@ -230,7 +225,7 @@
     postoSel?.addEventListener('change', () => loadSucos(munSel.value, postoSel.value));
 
     sucoSel?.addEventListener('change', async () => {
-        resetSelect(aldeiaSel, 'Hili Aldeia...');
+        resetSelect(aldeiaSel, @json(__('ui.select_aldeia')));
         if (!sucoSel.value) return;
         const res = await fetch(`/regions/sucos/${sucoSel.value}/aldeias`);
         const data = await res.json();

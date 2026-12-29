@@ -9,22 +9,22 @@
         <form method="GET" action="{{ route('citizens.index') }}" class="flex flex-wrap items-end gap-3">
             <div class="flex-1 min-w-[200px]">
                 <label for="q" class="block text-xs font-medium text-slate-600 dark:text-slate-300 mb-1">{{ __('ui.search') }}</label>
-                <input id="q" name="q" type="text" value="{{ $search }}" placeholder="Nama atau kodigu internu..."
+                <input id="q" name="q" type="text" value="{{ $search }}" placeholder="{{ __('ui.search_citizen_placeholder') }}"
                        class="w-full rounded-lg border border-slate-300 dark:border-[#28394F] bg-white dark:bg-[#162436] px-3 py-2 text-sm">
             </div>
             <div>
-                <label for="review_status" class="block text-xs font-medium text-slate-600 dark:text-slate-300 mb-1">Status Verifikasaun</label>
+                <label for="review_status" class="block text-xs font-medium text-slate-600 dark:text-slate-300 mb-1">{{ __('ui.verification_status') }}</label>
                 <select id="review_status" name="review_status" class="rounded-lg border border-slate-300 dark:border-[#28394F] bg-white dark:bg-[#162436] px-3 py-2 text-sm">
-                    <option value="">Hotu-hotu</option>
+                    <option value="">{{ __('ui.all') }}</option>
                     @foreach (['submitted', 'pending_review', 'needs_correction', 'verified', 'rejected'] as $st)
                         <option value="{{ $st }}" @selected($status === $st)>{{ $st }}</option>
                     @endforeach
                 </select>
             </div>
             <div>
-                <label for="municipality_id" class="block text-xs font-medium text-slate-600 dark:text-slate-300 mb-1">Município</label>
+                <label for="municipality_id" class="block text-xs font-medium text-slate-600 dark:text-slate-300 mb-1">{{ __('ui.municipality_authority') }}</label>
                 <select id="municipality_id" name="municipality_id" class="rounded-lg border border-slate-300 dark:border-[#28394F] bg-white dark:bg-[#162436] px-3 py-2 text-sm">
-                    <option value="">Hotu-hotu</option>
+                    <option value="">{{ __('ui.all') }}</option>
                     @foreach ($municipalities as $m)
                         <option value="{{ $m->id }}" @selected($municipalityId === $m->id)>{{ $m->name_source }}</option>
                     @endforeach
@@ -40,13 +40,13 @@
             <table class="min-w-full divide-y divide-slate-200 dark:divide-[#28394F] text-sm">
                 <thead class="bg-slate-50 dark:bg-[#162436] text-xs uppercase text-slate-500 dark:text-slate-400">
                     <tr>
-                        <th class="px-4 py-3 text-left">Kodigu</th>
-                        <th class="px-4 py-3 text-left">Naran Legál</th>
-                        <th class="px-4 py-3 text-left">BI (Tersamar)</th>
-                        <th class="px-4 py-3 text-left">Rejiaun</th>
-                        <th class="px-4 py-3 text-left">Verifikasaun</th>
-                        <th class="px-4 py-3 text-left">Duplikadu</th>
-                        <th class="px-4 py-3 text-right">Asaun</th>
+                        <th class="px-4 py-3 text-left">{{ __('ui.code') }}</th>
+                        <th class="px-4 py-3 text-left">{{ __('ui.legal_name') }}</th>
+                        <th class="px-4 py-3 text-left">{{ __('ui.bi_masked') }}</th>
+                        <th class="px-4 py-3 text-left">{{ __('ui.region') }}</th>
+                        <th class="px-4 py-3 text-left">{{ __('ui.verification_status') }}</th>
+                        <th class="px-4 py-3 text-left">{{ __('ui.duplicate') }}</th>
+                        <th class="px-4 py-3 text-right">{{ __('ui.actions') }}</th>
                     </tr>
                 </thead>
                 <tbody class="divide-y divide-slate-200 dark:divide-[#28394F]">
@@ -61,7 +61,7 @@
                             <td class="px-4 py-3"><x-status-badge :status="$c->review_status" /></td>
                             <td class="px-4 py-3"><x-status-badge :status="$c->duplicate_flag" /></td>
                             <td class="px-4 py-3 text-right">
-                                <a href="{{ route('citizens.show', $c) }}" class="text-[#135B91] dark:text-[#9BCBFF] hover:underline font-medium text-xs">Detallu</a>
+                                <a href="{{ route('citizens.show', $c) }}" class="text-[#135B91] dark:text-[#9BCBFF] hover:underline font-medium text-xs">{{ __('ui.detail') }}</a>
                             </td>
                         </tr>
                     @empty

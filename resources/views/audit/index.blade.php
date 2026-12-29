@@ -9,18 +9,18 @@
         <table class="min-w-full divide-y divide-slate-200 dark:divide-[#28394F] text-sm">
             <thead class="bg-slate-50 dark:bg-[#162436] text-xs uppercase text-slate-500">
                 <tr>
-                    <th class="px-4 py-3 text-left">Tempu (Asia/Dili)</th>
-                    <th class="px-4 py-3 text-left">Ator</th>
-                    <th class="px-4 py-3 text-left">Asaun</th>
-                    <th class="px-4 py-3 text-left">Alvu</th>
-                    <th class="px-4 py-3 text-left">Rezultadu</th>
+                    <th class="px-4 py-3 text-left">{{ __('ui.time_dili') }}</th>
+                    <th class="px-4 py-3 text-left">{{ __('ui.actor') }}</th>
+                    <th class="px-4 py-3 text-left">{{ __('ui.action') }}</th>
+                    <th class="px-4 py-3 text-left">{{ __('ui.target') }}</th>
+                    <th class="px-4 py-3 text-left">{{ __('ui.outcome') }}</th>
                 </tr>
             </thead>
             <tbody class="divide-y divide-slate-200 dark:divide-[#28394F]">
                 @forelse ($logs as $log)
                     <tr>
                         <td class="px-4 py-3 font-mono-code text-xs">{{ $log->created_at?->timezone(config('app.display_timezone', 'Asia/Dili'))->format('Y-m-d H:i:s') }}</td>
-                        <td class="px-4 py-3 text-xs">{{ $log->actor?->name ?? 'Sistema' }} ({{ $log->actor_role_code ?? '—' }})</td>
+                        <td class="px-4 py-3 text-xs">{{ $log->actor?->name ?? __('ui.system_actor') }} ({{ $log->actor_role_code ?? '—' }})</td>
                         <td class="px-4 py-3 font-mono-code text-xs">{{ $log->action }}</td>
                         <td class="px-4 py-3 font-mono-code text-xs">{{ $log->target_type }}#{{ $log->target_id }}</td>
                         <td class="px-4 py-3"><x-status-badge :status="$log->outcome === 'success' ? 'verified' : 'rejected'" :label="$log->outcome" /></td>

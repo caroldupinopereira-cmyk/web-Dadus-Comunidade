@@ -21,21 +21,21 @@
 
             <dl class="grid sm:grid-cols-2 gap-4 text-sm pt-2">
                 <div>
-                    <dt class="text-xs text-slate-500">Data Moris</dt>
-                    <dd class="font-medium">{{ $citizen->dob_unknown ? 'Unknown (' . ($citizen->dob_unknown_reason ?? '-') . ')' : ($citizen->dob?->format('Y-m-d') ?? '—') }}</dd>
+                    <dt class="text-xs text-slate-500">{{ __('ui.dob_label') }}</dt>
+                    <dd class="font-medium">{{ $citizen->dob_unknown ? __('ui.gender_unknown') . ' (' . ($citizen->dob_unknown_reason ?? '-') . ')' : ($citizen->dob?->format('Y-m-d') ?? '—') }}</dd>
                 </div>
                 <div>
-                    <dt class="text-xs text-slate-500">Rejiaun</dt>
+                    <dt class="text-xs text-slate-500">{{ __('ui.region') }}</dt>
                     <dd class="font-medium">
                         {{ $citizen->municipality?->name_source }} / {{ $citizen->posto?->name_source ?? '—' }} / {{ $citizen->suco?->name_source }} / {{ $citizen->aldeia?->name_source }}
                     </dd>
                 </div>
                 <div>
-                    <dt class="text-xs text-slate-500">BI (Tersamar)</dt>
+                    <dt class="text-xs text-slate-500">{{ __('ui.bi_masked') }}</dt>
                     <dd id="bi-display" class="font-mono-code font-medium">{{ $citizen->bi_masked ?? '—' }}</dd>
                 </div>
                 <div>
-                    <dt class="text-xs text-slate-500">Agregadu Ativu</dt>
+                    <dt class="text-xs text-slate-500">{{ __('ui.active_household') }}</dt>
                     <dd class="font-mono-code font-medium">{{ $citizen->activeMembership?->household?->household_code ?? '—' }}</dd>
                 </div>
             </dl>
@@ -43,9 +43,10 @@
             @if ($canReveal)
                 <div class="pt-4 border-t border-slate-200 dark:border-[#28394F]">
                     <form id="reveal-form" class="flex flex-wrap items-center gap-2">
-                        <input type="text" id="reveal-reason" placeholder="Razaun reveal (obrigatóriu)..." required minlength="3"
+                        <label for="reveal-reason" class="sr-only">{{ __('ui.reveal_reason_placeholder') }}</label>
+                        <input type="text" id="reveal-reason" placeholder="{{ __('ui.reveal_reason_placeholder') }}" required minlength="3"
                                class="flex-1 min-w-[200px] rounded-lg border border-slate-300 dark:border-[#28394F] bg-white dark:bg-[#162436] px-3 py-1.5 text-sm">
-                        <button type="submit" class="rounded-lg bg-amber-600 text-white px-3.5 py-1.5 text-xs font-medium">Reveal Identidade</button>
+                        <button type="submit" class="rounded-lg bg-amber-600 text-white px-3.5 py-1.5 text-xs font-medium">{{ __('ui.reveal_identity') }}</button>
                     </form>
                 </div>
             @endif
@@ -53,18 +54,18 @@
 
         @if ($canEdit && $citizen->lifecycle_status === 'active')
             <div class="rounded-xl bg-white dark:bg-[#111D2D] border border-slate-200 dark:border-[#28394F] p-6 space-y-4">
-                <h3 class="text-sm font-semibold">Koreksaun Dadus</h3>
+                <h3 class="text-sm font-semibold">{{ __('ui.edit_data') }}</h3>
                 <form method="POST" action="{{ route('citizens.update', $citizen) }}" class="space-y-4">
                     @csrf
                     @method('PUT')
                     <input type="hidden" name="lock_version" value="{{ $citizen->lock_version }}">
                     <div class="grid sm:grid-cols-2 gap-4">
                         <div>
-                            <label for="edit_legal_name" class="block text-xs font-medium mb-1">Naran Legál</label>
+                            <label for="edit_legal_name" class="block text-xs font-medium mb-1">{{ __('ui.legal_name') }}</label>
                             <input id="edit_legal_name" name="legal_name" type="text" value="{{ $citizen->legal_name }}" required class="w-full rounded-lg border border-slate-300 dark:border-[#28394F] bg-white dark:bg-[#162436] px-3 py-2 text-sm">
                         </div>
                         <div>
-                            <label for="edit_dob" class="block text-xs font-medium mb-1">DOB</label>
+                            <label for="edit_dob" class="block text-xs font-medium mb-1">{{ __('ui.dob_label') }}</label>
                             <input id="edit_dob" name="dob" type="date" value="{{ $citizen->dob?->format('Y-m-d') }}" class="w-full rounded-lg border border-slate-300 dark:border-[#28394F] bg-white dark:bg-[#162436] px-3 py-2 text-sm">
                         </div>
                     </div>
@@ -76,7 +77,7 @@
 
     <div class="space-y-6">
         <div class="rounded-xl bg-white dark:bg-[#111D2D] border border-slate-200 dark:border-[#28394F] p-5 space-y-3">
-            <h3 class="text-sm font-semibold">Istória Verifikasaun</h3>
+            <h3 class="text-sm font-semibold">{{ __('ui.verification_history') }}</h3>
             <ul class="space-y-2 text-xs">
                 @forelse ($citizen->verificationCases as $vc)
                     <li class="border-l-2 border-[#135B91] pl-3 py-1">
@@ -94,11 +95,12 @@
 
         @if ($canArchive && $citizen->lifecycle_status === 'active')
             <div class="rounded-xl bg-white dark:bg-[#111D2D] border border-red-200 dark:border-red-900/50 p-5 space-y-3">
-                <h3 class="text-sm font-semibold text-red-700 dark:text-red-400">Arkiva Rejistu</h3>
+                <h3 class="text-sm font-semibold text-red-700 dark:text-red-400">{{ __('ui.archive_record') }}</h3>
                 <form method="POST" action="{{ route('citizens.archive', $citizen) }}" class="space-y-3">
                     @csrf
-                    <input type="text" name="reason" required minlength="5" placeholder="Razaun arkivamentu..." class="w-full rounded-lg border border-slate-300 dark:border-[#28394F] bg-white dark:bg-[#162436] px-3 py-1.5 text-sm">
-                    <button type="submit" class="w-full rounded-lg bg-red-600 text-white py-2 text-xs font-medium">Arkiva</button>
+                    <label for="archive-reason" class="sr-only">{{ __('ui.archive_reason_placeholder') }}</label>
+                    <input id="archive-reason" type="text" name="reason" required minlength="5" placeholder="{{ __('ui.archive_reason_placeholder') }}" class="w-full rounded-lg border border-slate-300 dark:border-[#28394F] bg-white dark:bg-[#162436] px-3 py-1.5 text-sm">
+                    <button type="submit" class="w-full rounded-lg bg-red-600 text-white py-2 text-xs font-medium">{{ __('ui.archive_button') }}</button>
                 </form>
             </div>
         @endif

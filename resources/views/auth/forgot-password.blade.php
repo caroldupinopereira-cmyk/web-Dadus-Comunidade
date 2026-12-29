@@ -27,7 +27,7 @@
                 @enderror
             </div>
             <button type="submit" class="w-full rounded-lg bg-[#135B91] text-white py-2.5 text-sm font-medium">
-                Send Reset Link
+                {{ __('ui.send_reset_link') }}
             </button>
         </form>
         <a href="{{ route('login') }}" class="block text-center text-sm text-[#135B91] hover:underline">{{ __('auth.login_button') }}</a>
