@@ -173,4 +173,22 @@ return [
     'activate_device' => 'Ativar Dispositivo',
     'registered_devices' => 'Dispositivos Registados',
     'expires_at' => 'Expira',
+
+    // Public Portal
+    'public_portal_title' => 'Registo Público de Cidadãos',
+    'public_portal_subtitle' => 'Preencha os seus dados pessoais e de região com exatidão. A submissão será verificada pelos oficiais do Suco/Município.',
+    'officer_login_link' => 'Acesso de Oficiais (Login)',
+    'submit_registration' => 'Submeter Registo',
+    'receipt_title' => 'Submissão Recebida',
+    'receipt_message' => 'Os seus dados foram registados na fila de verificação. Guarde este código de referência:',
+    'reference_code' => 'Código de Referência',
+    'register_another' => 'Registar Outro',
+    'portal_subtitle' => 'Portal Oficial de Registo Populacional de Timor-Leste',
+    'card_citizen_title' => 'Registo de Cidadão (Público)',
+    'card_citizen_desc' => 'Para os cidadãos preencherem e submeterem os seus dados pessoais e de região diretamente no portal, sem login.',
+    'card_citizen_cta' => 'Iniciar Registo',
+    'card_officer_title' => 'Administração e Oficiais',
+    'card_officer_desc' => 'Acesso restrito a administradores e oficiais autorizados para verificação, gestão de agregados e relatórios.',
+    'card_officer_cta' => 'Entrar como Oficial',
+    'back_to_portal' => 'Voltar ao Portal',
 ];

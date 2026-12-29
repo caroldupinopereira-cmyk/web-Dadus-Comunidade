@@ -44,8 +44,8 @@ class DatabaseIntegrationTest extends TestCase
         $this->assertTrue($regions->searchSucos('Lequidoe')->isNotEmpty());
 
         // Scoped dashboard summary matches seeded dummy citizens
-        $nat = User::where('email', 'national@DadosComunidade.test')->firstOrFail();
-        $regDili = User::where('email', 'registrar@DadosComunidade.test')->firstOrFail();
+        $nat = User::where('email', 'national@dadoscomunidade.test')->firstOrFail();
+        $regDili = User::where('email', 'registrar@dadoscomunidade.test')->firstOrFail();
         $reports = app(ReportService::class);
 
         $natSummary = $reports->dashboardSummary($nat);

@@ -31,7 +31,7 @@ class CitizenService
      *
      * @param  array<string, mixed>  $data
      */
-    public function register(array $data, User $actor, ?string $deviceClaimedAt = null): Citizen
+    public function register(array $data, ?User $actor = null, ?string $deviceClaimedAt = null): Citizen
     {
         $chain = $this->regions->validateChain(
             (int) $data['municipality_id'],
@@ -71,8 +71,9 @@ class CitizenService
                 'lifecycle_status' => 'active',
                 'review_status' => 'submitted',
                 'duplicate_flag' => 'none',
-                'submitted_by' => $actor->id,
-                'last_updated_by' => $actor->id,
+                'submission_source' => $actor ? 'officer' : 'public_portal',
+                'submitted_by' => $actor?->id,
+                'last_updated_by' => $actor?->id,
                 'lock_version' => 1,
                 'device_claimed_at' => $deviceClaimedAt,
                 'server_received_at' => now(),
@@ -94,14 +95,21 @@ class CitizenService
             VerificationCase::create([
                 'citizen_id' => $citizen->id,
                 'action' => 'submit',
-                'actor_id' => $actor->id,
-                'reason' => null,
+                'actor_id' => $actor?->id,
+                'reason' => $actor ? null : 'Public portal self-registration',
                 'citizen_lock_version' => 1,
             ]);
 
             $this->duplicates->detectForCitizen($citizen);
 
-            $this->audit->log('citizen.registered', $actor, 'success', 'citizen', $citizen->id, $citizen->municipality_id);
+            $this->audit->log(
+                $actor ? 'citizen.registered' : 'citizen.public_submitted',
+                $actor,
+                'success',
+                'citizen',
+                $citizen->id,
+                $citizen->municipality_id
+            );
 
             return $citizen->fresh();
         });

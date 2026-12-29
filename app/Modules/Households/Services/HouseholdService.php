@@ -17,7 +17,7 @@ class HouseholdService
     {
     }
 
-    public function createHousehold(array $region, User $actor, ?int $headCitizenId = null): Household
+    public function createHousehold(array $region, ?User $actor = null, ?int $headCitizenId = null): Household
     {
         return DB::transaction(function () use ($region, $actor, $headCitizenId): Household {
             $household = Household::create([
@@ -29,8 +29,8 @@ class HouseholdService
                 'head_citizen_id' => $headCitizenId,
                 'status' => $headCitizenId ? 'active' : 'incomplete',
                 'lock_version' => 1,
-                'created_by' => $actor->id,
-                'updated_by' => $actor->id,
+                'created_by' => $actor?->id,
+                'updated_by' => $actor?->id,
             ]);
 
             $this->audit->log('household.created', $actor, 'success', 'household', $household->id, $household->municipality_id);
@@ -43,7 +43,7 @@ class HouseholdService
         Household $targetHousehold,
         Citizen $citizen,
         string $roleInHousehold,
-        User $actor,
+        ?User $actor = null,
         ?int $replacementHeadId = null,
     ): HouseholdMembership {
         return DB::transaction(function () use ($targetHousehold, $citizen, $roleInHousehold, $actor, $replacementHeadId): HouseholdMembership {
@@ -77,9 +77,9 @@ class HouseholdService
                             throw new InvalidArgumentException('Replacement head must be an active member of the source household.');
                         }
                         $validReplacement->update(['role_in_household' => 'head']);
-                        $sourceHousehold->update(['head_citizen_id' => $replacementHeadId, 'updated_by' => $actor->id]);
+                        $sourceHousehold->update(['head_citizen_id' => $replacementHeadId, 'updated_by' => $actor?->id]);
                     } else {
-                        $sourceHousehold->update(['head_citizen_id' => null, 'status' => 'archived', 'updated_by' => $actor->id]);
+                        $sourceHousehold->update(['head_citizen_id' => null, 'status' => 'archived', 'updated_by' => $actor?->id]);
                     }
                 }
 
@@ -96,14 +96,14 @@ class HouseholdService
                 'role_in_household' => $roleInHousehold,
                 'status' => 'active',
                 'started_at' => now(),
-                'created_by' => $actor->id,
+                'created_by' => $actor?->id,
             ]);
 
             if ($roleInHousehold === 'head' || $targetHousehold->head_citizen_id === null) {
                 $targetHousehold->update([
                     'head_citizen_id' => $citizen->id,
                     'status' => 'active',
-                    'updated_by' => $actor->id,
+                    'updated_by' => $actor?->id,
                     'lock_version' => $targetHousehold->lock_version + 1,
                 ]);
             }

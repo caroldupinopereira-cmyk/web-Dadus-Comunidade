@@ -2,13 +2,20 @@
 
 namespace Tests\Feature;
 
+use Illuminate\Foundation\Testing\RefreshDatabase;
 use Tests\TestCase;
 
 class ExampleTest extends TestCase
 {
-    public function test_root_redirects_to_login_and_login_page_is_accessible(): void
+    use RefreshDatabase;
+
+    public function test_public_portal_and_officer_login_page_are_accessible(): void
     {
-        $this->get('/')->assertRedirect('/login');
+        $this->get('/')
+            ->assertOk()
+            ->assertSee('Hahu Rejistu')
+            ->assertSee("Tama nu'udar Ofisiál");
+        $this->get('/register')->assertOk();
         $this->get('/login')->assertOk();
     }
 }

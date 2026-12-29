@@ -173,4 +173,22 @@ return [
     'activate_device' => 'Ativa Dispozitivu',
     'registered_devices' => 'Dispozitivu Rejistadu',
     'expires_at' => 'Espira',
+
+    // Public Portal
+    'public_portal_title' => 'Rejistu Públiku Sidadaun',
+    'public_portal_subtitle' => 'Preenxe ita-nia dadus pesoál no rejiaun ho loos. Submisaun sei verifika husi ofisiál Suco/Município.',
+    'officer_login_link' => 'Acesu Ofisiál (Login)',
+    'submit_registration' => 'Submete Rejistu',
+    'receipt_title' => 'Submisaun Simu Tiha Ona',
+    'receipt_message' => 'Ita-nia dadus rejista tiha ona iha fila verifikasaun. Rai kódigu referénsia ida-ne\'e ba referénsia:',
+    'reference_code' => 'Kódigu Referénsia',
+    'register_another' => 'Rejista Fali',
+    'portal_subtitle' => 'Portál Ofisiál Rejistu Populasaun Timor-Leste',
+    'card_citizen_title' => 'Rejistu Sidadaun (Públiku)',
+    'card_citizen_desc' => 'Ba sidadaun sira atu preenxe no submete dadus pesoál no rejiaun diretu husi website la presiza login.',
+    'card_citizen_cta' => 'Hahu Rejistu',
+    'card_officer_title' => 'Admin & Ofisiál Autorizadu',
+    'card_officer_desc' => 'Asesu restritu ba administradór no ofisiál sira atu verifika dadus, jere agregadu, no haree relatóriu.',
+    'card_officer_cta' => 'Tama nu\'udar Ofisiál',
+    'back_to_portal' => 'Fila ba Portál',
 ];

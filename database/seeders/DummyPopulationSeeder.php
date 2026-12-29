@@ -27,12 +27,12 @@ class DummyPopulationSeeder extends Seeder
         $atauroAldeia = Aldeia::where('suco_id', $atauroSuco->id)->firstOrFail();
 
         $accounts = [
-            ['email' => 'sysadmin@DadosComunidade.test', 'name' => 'Dummy SYS Admin', 'role' => 'SYS', 'scope' => 'national', 'mun' => null, 'suco' => null],
-            ['email' => 'national@DadosComunidade.test', 'name' => 'Dummy NAT Admin', 'role' => 'NAT', 'scope' => 'national', 'mun' => null, 'suco' => null],
-            ['email' => 'registrar@DadosComunidade.test', 'name' => 'Dummy REG Díli', 'role' => 'REG', 'scope' => 'municipality', 'mun' => $dili->id, 'suco' => null],
-            ['email' => 'operator@DadosComunidade.test', 'name' => 'Dummy OPR Díli', 'role' => 'OPR', 'scope' => 'suco', 'mun' => $dili->id, 'suco' => $diliSuco],
-            ['email' => 'verifikator@DadosComunidade.test', 'name' => 'Dummy VER Ataúro', 'role' => 'VER', 'scope' => 'suco', 'mun' => $atauro->id, 'suco' => $atauroSuco],
-            ['email' => 'auditor@DadosComunidade.test', 'name' => 'Dummy AUD Nasional', 'role' => 'AUD', 'scope' => 'national', 'mun' => null, 'suco' => null],
+            ['email' => 'sysadmin@dadoscomunidade.test', 'name' => 'Dummy SYS Admin', 'role' => 'SYS', 'scope' => 'national', 'mun' => null, 'suco' => null],
+            ['email' => 'national@dadoscomunidade.test', 'name' => 'Dummy NAT Admin', 'role' => 'NAT', 'scope' => 'national', 'mun' => null, 'suco' => null],
+            ['email' => 'registrar@dadoscomunidade.test', 'name' => 'Dummy REG Díli', 'role' => 'REG', 'scope' => 'municipality', 'mun' => $dili->id, 'suco' => null],
+            ['email' => 'operator@dadoscomunidade.test', 'name' => 'Dummy OPR Díli', 'role' => 'OPR', 'scope' => 'suco', 'mun' => $dili->id, 'suco' => $diliSuco],
+            ['email' => 'verifikator@dadoscomunidade.test', 'name' => 'Dummy VER Ataúro', 'role' => 'VER', 'scope' => 'suco', 'mun' => $atauro->id, 'suco' => $atauroSuco],
+            ['email' => 'auditor@dadoscomunidade.test', 'name' => 'Dummy AUD Nasional', 'role' => 'AUD', 'scope' => 'national', 'mun' => null, 'suco' => null],
         ];
 
         $users = [];

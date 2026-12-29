@@ -11,6 +11,7 @@ Tanggal: 29 Desember 2026. Referensi utama: [SRS](PHASE_2_SYSTEM_REQUIREMENTS.md
 | D-04 | Versi pertama mencakup online dan offline | Jawaban “bisa juga oline dan offline” |
 | D-05 | Cari dan siapkan kandidat master nama wilayah sebelum membangun sistem | Permintaan pengguna setelah penyerahan dokumen Phase 2; belum menyetujui data hasil ekstraksi sebagai master produksi |
 | D-06 | Baseline Phase 2 (`Q-01` s.d. `Q-12`) dan kelanjutan ke Phase 3 disetujui sebagai dasar perancangan proses bisnis & algoritme | Pesan pengguna “okey lanjut” setelah ringkasan review wilayah dan usulan baseline Phase 2; `MAUBARALISSA` dan konfirmasi final kode resmi tetap ditandai sebagai catatan verifikasi sebelum seed produksi |
+| D-07 | Pemisahan Portal Pendataan Publik (`/`) tanpa login untuk masyarakat dan Login (`/login`) khusus admin/petugas berizin | Klarifikasi pengguna: masyarakat dapat mengisi pendataan langsung dari website, sedangkan login hanya untuk admin/petugas yang diberi akses; publik tidak dapat melihat data penduduk lain |
 
 Persetujuan D-03 hanya mencakup pembagian peran awal, belum setiap sel matriks izin SRS. D-04 belum menetapkan semua operasi dapat dilakukan offline.
 

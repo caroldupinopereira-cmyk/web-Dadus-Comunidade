@@ -20,7 +20,7 @@ class Citizen extends Model
         'bi_encrypted', 'bi_masked', 'bi_hmac', 'electoral_number_encrypted', 'electoral_number_masked',
         'phone_encrypted', 'address_landmark',
         'municipality_id', 'posto_id', 'suco_id', 'aldeia_id',
-        'lifecycle_status', 'review_status', 'duplicate_flag', 'merged_into_id',
+        'lifecycle_status', 'review_status', 'duplicate_flag', 'submission_source', 'merged_into_id',
         'submitted_by', 'last_updated_by', 'verified_by', 'verified_at',
         'archived_by', 'archived_at', 'archive_reason',
         'lock_version', 'device_claimed_at', 'server_received_at',

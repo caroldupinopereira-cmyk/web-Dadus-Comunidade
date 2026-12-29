@@ -173,4 +173,22 @@ return [
     'activate_device' => 'Activate Device',
     'registered_devices' => 'Registered Devices',
     'expires_at' => 'Expires',
+
+    // Public Portal
+    'public_portal_title' => 'Public Citizen Registration',
+    'public_portal_subtitle' => 'Complete your personal and region details accurately. Submissions will be verified by Suco/Municipality officers.',
+    'officer_login_link' => 'Officer Access (Login)',
+    'submit_registration' => 'Submit Registration',
+    'receipt_title' => 'Submission Received',
+    'receipt_message' => 'Your details have been placed in the verification queue. Keep this reference code for your records:',
+    'reference_code' => 'Reference Code',
+    'register_another' => 'Register Another',
+    'portal_subtitle' => 'Official Timor-Leste Population Registry Portal',
+    'card_citizen_title' => 'Citizen Registration (Public)',
+    'card_citizen_desc' => 'For citizens to fill in and submit personal and regional details directly from the website without logging in.',
+    'card_citizen_cta' => 'Start Registration',
+    'card_officer_title' => 'Admin & Authorized Officers',
+    'card_officer_desc' => 'Restricted access for administrators and authorized officers to verify records, manage households, and view reports.',
+    'card_officer_cta' => 'Officer Sign In',
+    'back_to_portal' => 'Back to Portal',
 ];

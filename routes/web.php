@@ -6,6 +6,7 @@ use App\Modules\Auth\Http\Controllers\LoginController;
 use App\Modules\Auth\Http\Controllers\PasswordResetController;
 use App\Modules\Auth\Http\Controllers\UserManagementController;
 use App\Modules\Citizens\Http\Controllers\CitizenController;
+use App\Modules\Citizens\Http\Controllers\PublicRegistrationController;
 use App\Modules\Households\Http\Controllers\HouseholdController;
 use App\Modules\Offline\Http\Controllers\OfflineController;
 use App\Modules\Regions\Http\Controllers\RegionController;
@@ -15,7 +16,15 @@ use App\Modules\Settings\Http\Controllers\SettingsController;
 use App\Modules\Verification\Http\Controllers\VerificationController;
 use Illuminate\Support\Facades\Route;
 
-Route::get('/', fn () => redirect()->route('login'));
+Route::get('/', [PublicRegistrationController::class, 'portal'])->name('public.portal');
+Route::get('/register', [PublicRegistrationController::class, 'show'])->name('public.register');
+Route::post('/register', [PublicRegistrationController::class, 'store'])->name('public.register.store');
+Route::get('/register/receipt', [PublicRegistrationController::class, 'receipt'])->name('public.receipt');
+
+// Public administrative region cascade (non-sensitive region names only)
+Route::get('/regions/{municipality}/postos', [RegionController::class, 'postos'])->name('regions.postos');
+Route::get('/regions/{municipality}/sucos', [RegionController::class, 'sucos'])->name('regions.sucos');
+Route::get('/regions/sucos/{suco}/aldeias', [RegionController::class, 'aldeias'])->name('regions.aldeias');
 
 Route::post('/locale', [LocaleController::class, 'switch'])->name('locale.switch');
 
@@ -35,9 +44,6 @@ Route::middleware(['auth', 'active.user'])->group(function (): void {
 
     // Regions
     Route::get('/regions', [RegionController::class, 'index'])->name('regions.index');
-    Route::get('/regions/{municipality}/postos', [RegionController::class, 'postos'])->name('regions.postos');
-    Route::get('/regions/{municipality}/sucos', [RegionController::class, 'sucos'])->name('regions.sucos');
-    Route::get('/regions/sucos/{suco}/aldeias', [RegionController::class, 'aldeias'])->name('regions.aldeias');
 
     // Citizens
     Route::get('/citizens', [CitizenController::class, 'index'])->name('citizens.index');

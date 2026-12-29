@@ -57,9 +57,9 @@ class AccessPolicy
      *
      * @param  array{municipality_id?: int|null, posto_id?: int|null, suco_id?: int|null, aldeia_id?: int|null}  $region
      */
-    public function verifyCitizen(User $actor, array $region, int $submittedByUserId): bool
+    public function verifyCitizen(User $actor, array $region, ?int $submittedByUserId): bool
     {
-        if ($actor->id === $submittedByUserId) {
+        if ($submittedByUserId !== null && $actor->id === $submittedByUserId) {
             return false;
         }
 

@@ -59,7 +59,7 @@ class DemoPreviewSeeder extends Seeder
         $sysRole = Role::where('code', 'SYS')->firstOrFail();
 
         $registrar = User::firstOrCreate(
-            ['email' => 'registrar@DadosComunidade.test'],
+            ['email' => 'registrar@dadoscomunidade.test'],
             [
                 'name' => 'Demo Registrar Díli',
                 'password' => Hash::make('DemoPass123!'),
@@ -78,7 +78,7 @@ class DemoPreviewSeeder extends Seeder
         );
 
         $sysAdmin = User::firstOrCreate(
-            ['email' => 'sysadmin@DadosComunidade.test'],
+            ['email' => 'sysadmin@dadoscomunidade.test'],
             [
                 'name' => 'Demo System Admin',
                 'password' => Hash::make('DemoPass123!'),
