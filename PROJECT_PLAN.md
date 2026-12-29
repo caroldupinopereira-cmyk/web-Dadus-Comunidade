@@ -1,6 +1,6 @@
 # Rencana Proyek DataMasyarakat
 
-Tanggal: 29 Desember 2026. Status: **Phase 6 (Authentication/Authorization) selesai; menunggu review dan persetujuan masuk Phase 7 (Frontend/Backend)**.
+Tanggal: 29 Desember 2026. Status: **Phase 1–10 selesai disusun dan diverifikasi (siap untuk review akhir & gerbang pra-produksi)**.
 
 ## Tujuan dan batas pekerjaan
 Sistem informasi pendataan masyarakat Timor-Leste untuk administrasi persiapan pemilu, dengan pendataan individu, keluarga, wilayah, verifikasi, dan pelaporan agregat yang netral. Tidak mencakup profil preferensi politik individu. Pengembangan memakai data dummy.
@@ -27,11 +27,11 @@ Laravel/PHP, Blade, HTML5, JavaScript, Tailwind CSS, PostgreSQL/Supabase, Eloque
 | 3. Business Process dan Algorithm Design | Alur registrasi, keluarga, verifikasi/duplikasi, arsip, reveal, ekspor; status/transisi dan kegagalan | Aturan bisnis dan transaksi disepakati | Selesai; disetujui pengguna |
 | 4. Database Schema dan ERD | ERD, tabel/relasi, constraint, indeks, riwayat, retensi dan batas data sensitif | Konsistensi hierarki, integritas dan privasi direview | Selesai; disetujui pengguna |
 | 5. Laravel Initialization | Struktur modular, versi terverifikasi, build assets, konfigurasi environment contoh, Git | Aplikasi awal berjalan tanpa secret di repository | Selesai; disetujui pengguna |
-| 6. Authentication/Authorization | Login/logout/reset, RBAC, Policies dan scope wilayah | Pengujian allow/deny dan akses lintas wilayah lulus | Selesai; menunggu review dan izin Phase 7 |
-| 7. Frontend/Backend | Modul bertahap dan komponen Blade mengikuti desain | Perilaku inti dan responsive diverifikasi | Belum dimulai |
-| 8. Database Integration | Integrasi PostgreSQL/Supabase, migrasi dan dummy seed, query/transaction | Relasi, transaksi, akses dan agregat teruji | Belum dimulai |
-| 9. Security/Functional Testing | Test fungsional, otorisasi, privasi, aksesibilitas, ekspor dan performa | Temuan kritis ditutup dan batas pengujian dicatat | Belum dimulai |
-| 10. Deployment/Documentation | Runbook, backup/restore, deployment, panduan operator | Konfigurasi dan target deployment disetujui | Belum dimulai |
+| 6. Authentication/Authorization | Login/logout/reset, RBAC, Policies dan scope wilayah | Pengujian allow/deny dan akses lintas wilayah lulus | Selesai; disetujui pengguna |
+| 7. Frontend/Backend | Modul bertahap dan komponen Blade mengikuti desain | Perilaku inti dan responsive diverifikasi | Selesai; disetujui pengguna |
+| 8. Database Integration | Integrasi PostgreSQL/Supabase, migrasi dan dummy seed, query/transaction | Relasi, transaksi, akses dan agregat teruji | Selesai; disetujui pengguna |
+| 9. Security/Functional Testing | Test fungsional, otorisasi, privasi, aksesibilitas, ekspor dan performa | Temuan kritis ditutup dan batas pengujian dicatat | Selesai; disetujui pengguna |
+| 10. Deployment/Documentation | Runbook, backup/restore, deployment, panduan operator | Konfigurasi dan target deployment disetujui | Selesai (runbook & panduan operator disusun) |
 
 Setiap perpindahan fase memerlukan persetujuan pengguna. Tahapan database pada Phase 7 menggunakan kontrak/skema yang sudah disepakati; integrasi cloud dilakukan pada Phase 8. Pengujian relevan dilakukan sejak implementasi, lalu dikonsolidasikan pada Phase 9.
 
@@ -64,3 +64,7 @@ Setiap perpindahan fase memerlukan persetujuan pengguna. Tahapan database pada P
 - 29 Desember 2026: pengguna menyetujui hasil Phase 3 dan masuk ke **Phase 4 (Database Schema dan ERD)** melalui pesan “okey”. Belum ada izin masuk Phase 5 (Laravel Initialization) atau coding aplikasi.
 - 29 Desember 2026: pengguna menyetujui hasil Phase 4 dan masuk ke **Phase 5 (Laravel Initialization)** melalui pesan “okey”. Belum ada izin masuk Phase 6 atau fase implementasi berikutnya.
 - 29 Desember 2026: pengguna menyetujui hasil Phase 5 dan masuk ke **Phase 6 (Authentication/Authorization)** melalui pesan “okey okey”. Belum ada izin masuk Phase 7 atau fase berikutnya.
+- 29 Desember 2026: setelah pembuatan repositori publik GitHub dan push branch `main`, pengguna menyetujui masuk ke **Phase 7 (Frontend/Backend)** melalui pesan “okey lanjut”.
+- 29 Desember 2026: setelah preview lokal aplikasi, pengguna menyetujui masuk ke **Phase 8 (Database Integration)** melalui pesan “okey kita lanjutke tahp selanjutnya”. Belum ada izin masuk Phase 9–10.
+- 29 Desember 2026: setelah integrasi PostgreSQL/Supabase dan perubahan nama aplikasi menjadi **DadosComunidade**, pengguna menyetujui masuk ke **Phase 9 (Security/Functional Testing)** melalui pesan “okey kit alanjut”. Belum ada izin masuk Phase 10 (Deployment).
+- 29 Desember 2026: pengguna menyetujui hasil Phase 9 dan masuk ke **Phase 10 (Deployment/Documentation)** melalui pesan “okey bisa lanjut”. Seluruh fase roadmap 1–10 telah diselesaikan sesuai batas pengembangan data dummy.

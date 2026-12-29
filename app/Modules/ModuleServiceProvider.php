@@ -7,7 +7,7 @@ use Illuminate\Support\ServiceProvider;
 class ModuleServiceProvider extends ServiceProvider
 {
     /**
-     * Core domain modules for the DataMasyarakat modular monolith.
+     * Core domain modules for the DadosComunidade modular monolith.
      *
      * @var array<int, string>
      */

@@ -1,0 +1,27 @@
+<?php
+
+return [
+    'nav_dashboard' => 'Dashboard',
+    'nav_citizens' => 'Citizens',
+    'nav_register' => 'Register Citizen',
+    'nav_households' => 'Households',
+    'nav_regions' => 'Administrative Regions',
+    'nav_verification' => 'Verification Review',
+    'nav_reports' => 'Reports & Exports',
+    'nav_offline' => 'Offline Drafts',
+    'nav_governance' => 'Governance',
+    'nav_users' => 'Users & Roles',
+    'nav_audit' => 'Audit Logs',
+    'nav_settings' => 'System Settings',
+    'logout' => 'Sign Out',
+    'search' => 'Search',
+    'filter' => 'Filter',
+    'reset' => 'Reset',
+    'save' => 'Save',
+    'submit' => 'Submit',
+    'cancel' => 'Cancel',
+    'online' => 'Online',
+    'offline' => 'Offline',
+    'empty_state' => 'No records found.',
+    'neutrality_notice' => 'Neutral administrative registry — no individual political preference profiling.',
+];

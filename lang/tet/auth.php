@@ -6,7 +6,7 @@ return [
     'throttle' => 'Koko tama barak liu. Favor koko fali iha segundu :seconds.',
     'inactive' => 'Ita-nia konta la ativu. Kontakta Administradór Sistema.',
     'reset_link_generic' => 'Se email ne\'e rejistadu no ativu, ligasaun atu muda sena haruka tiha ona.',
-    'login_title' => 'Tama ba DataMasyarakat',
+    'login_title' => 'Tama ba DadosComunidade',
     'email_label' => 'Email Ofisiál',
     'password_label' => 'Sena',
     'remember_label' => 'Hanoin ha\'u iha dispozitivu ida-ne\'e',

@@ -6,7 +6,7 @@ return [
     'throttle' => 'Too many login attempts. Please try again in :seconds seconds.',
     'inactive' => 'Your account is inactive. Contact the System Administrator.',
     'reset_link_generic' => 'If this email is registered and active, a password reset link has been sent.',
-    'login_title' => 'Sign in to DataMasyarakat',
+    'login_title' => 'Sign in to DadosComunidade',
     'email_label' => 'Officer Email',
     'password_label' => 'Password',
     'remember_label' => 'Remember me on this device',

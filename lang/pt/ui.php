@@ -1,0 +1,27 @@
+<?php
+
+return [
+    'nav_dashboard' => 'Painel Administrativo',
+    'nav_citizens' => 'Cidadãos',
+    'nav_register' => 'Registar Cidadão',
+    'nav_households' => 'Agregados Familiares',
+    'nav_regions' => 'Regiões Administrativas',
+    'nav_verification' => 'Revisão e Verificação',
+    'nav_reports' => 'Relatórios e Exportações',
+    'nav_offline' => 'Rascunhos Offline',
+    'nav_governance' => 'Governança',
+    'nav_users' => 'Utilizadores e Perfis',
+    'nav_audit' => 'Registos de Auditoria',
+    'nav_settings' => 'Definições do Sistema',
+    'logout' => 'Sair',
+    'search' => 'Pesquisar',
+    'filter' => 'Filtrar',
+    'reset' => 'Limpar',
+    'save' => 'Guardar',
+    'submit' => 'Submeter',
+    'cancel' => 'Cancelar',
+    'online' => 'Online',
+    'offline' => 'Offline',
+    'empty_state' => 'Sem registos para apresentar.',
+    'neutrality_notice' => 'Sistema administrativo neutro — sem recolha de preferências políticas individuais.',
+];

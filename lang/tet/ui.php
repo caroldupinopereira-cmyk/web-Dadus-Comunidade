@@ -1,0 +1,27 @@
+<?php
+
+return [
+    'nav_dashboard' => 'Painél Kontrolu',
+    'nav_citizens' => 'Dadus Sidadaun',
+    'nav_register' => 'Rejistu Sidadaun',
+    'nav_households' => 'Agregadu Familiár',
+    'nav_regions' => 'Rejiaun Administrativa',
+    'nav_verification' => 'Verifikasaun Dadus',
+    'nav_reports' => 'Relatóriu no Esportasaun',
+    'nav_offline' => 'Raskuñu Offline',
+    'nav_governance' => 'Governasaun',
+    'nav_users' => 'Uzuáriu no Papél',
+    'nav_audit' => 'Rejistu Auditoria',
+    'nav_settings' => 'Konfigurasaun Sistema',
+    'logout' => 'Sai',
+    'search' => 'Buka',
+    'filter' => 'Filtru',
+    'reset' => 'Hamoos',
+    'save' => 'Rai',
+    'submit' => 'Submete',
+    'cancel' => 'Kansela',
+    'online' => 'Online',
+    'offline' => 'Offline',
+    'empty_state' => 'La iha dadus atu hatudu.',
+    'neutrality_notice' => 'Sistema administrativu neutrál — la halibur preferénsia polítika individuál.',
+];
